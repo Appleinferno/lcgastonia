@@ -9,9 +9,9 @@ FORESTRY_PILLAR_DATA = {
     "city_slug": "gastonia-nc",
     "silo_key": "forestry",
     "form_option": "Forestry Mulching",
-    "title": "Forestry Mulching in Gastonia, NC | Brush & Woods Mulching",
+    "title": "Forestry Mulching Gastonia NC | Brush Removal & Site Prep",
     "meta_desc": (
-        "Single-machine forestry mulching in Gastonia, NC for underbrush, trails, pastures & woods. "
+        "Single-machine forestry mulching in Gastonia, NC for brush removal, trails, pastures & light site prep. "
         "No burning or haul-off. Free estimates: (704) 397-3652."
     ),
     "og_image": "forestry-mulcher-active",
@@ -21,10 +21,10 @@ FORESTRY_PILLAR_DATA = {
         ("Forestry Mulching in Gastonia, NC", "forestry-mulching-gastonia-nc"),
     ],
     "eyebrow": "SINGLE-MACHINE MASTICATION IN GASTON COUNTY",
-    "h1": "Forestry Mulching in Gastonia, NC",
+    "h1": "Forestry Mulching Gastonia NC",
     "hero_lead": [
-        "When pine saplings, sweetgum thickets, privet, and thorny greenbrier swallow your woods in Gastonia, you do not need a bulldozer scraping away your topsoil or weeks of smoldering brush piles. Forestry mulching uses one high-flow tracked machine to cut, grind, and shred unwanted undergrowth right where it stands, leaving a clean carpet of wood mulch that holds Piedmont red clay in place.",
-        "From wooded residential acreage along New Hope Road and Union Road to twenty-acre tracts near Crowders Creek, Pasour Mountain, and the South Fork Catawba River, we walk the property with you first, flag every mature hardwood you want to keep, and give you a firm written price.",
+        "When pine saplings, sweetgum thickets, privet, and thorny greenbrier swallow your woods in Gastonia, you do not need a bulldozer scraping away your topsoil or weeks of smoldering brush piles. Forestry mulching uses one high-flow tracked machine to handle heavy brush removal and vegetation management right where it stands, leaving a clean carpet of wood mulch that holds Piedmont red clay in place with zero separate debris removal.",
+        "From clearing overgrown residential acreage along New Hope Road and Union Road to twenty-acre tracts near Crowders Creek, Pasour Mountain, and the South Fork Catawba River, we walk the property with you first, flag every mature hardwood tree you want to keep, and give you a firm written free quote.",
     ],
     "hero_checks": [
         "No burn piles, smoke, or haul-off trucks",
@@ -84,39 +84,40 @@ FORESTRY_PILLAR_DATA = {
             <p>Traditional land clearing pushes trees and brush into huge dirt-filled windrows that either have to be burned for days or loaded into dump trucks and hauled away. Forestry mulching works completely differently. A dedicated rotary drum head mounted on a compact tracked carrier feeds standing saplings, thickets, and felled limbs into carbide teeth spinning at high speed. Within seconds, an impenetrable wall of sweetgum, privet, young loblolly pine, and briars is turned into a three-to-four-inch layer of shredded bark and wood fibers sitting directly on the forest floor.</p>
             <p>For property owners in Gastonia &mdash; from wooded neighborhoods off Garrison Boulevard and Robinwood to larger rural tracts along Robinson Road and Chapel Grove &mdash; that single-machine approach means no topsoil is scraped away, no feeder roots on mature shade trees are ripped up by a root rake, and you can walk or drive a utility vehicle across the ground the same afternoon we finish.</p>
 
-            <h3>When to Choose Forestry Mulching vs. Full Lot Clearing</h3>
-            <p>The right method comes down to what happens on the ground next. If you are pouring a concrete slab, digging house footers, or cutting a graded driveway where buried wood cannot stay in the soil, you need full land clearing with stump and root-ball extraction. If your goal is to open up the understory beneath mature hardwoods, reclaim an old pasture, cut walking or hunting trails, clear survey lines, or clean up five acres so you can actually see the lay of your land, forestry mulching is almost always the smarter and more economical choice.</p>
-            <p>We also use a clear diameter rule on every Gastonia job: saplings, brush, and scrub trees under 8 inches in diameter are ideal for the mulching head. <strong>Trees 8 inches in diameter and wider get a different approach.</strong> Rather than spending hours grinding large trunks from the top down, we either leave mature 8-inch-plus hardwoods standing as part of a park-like canopy or, if you need heavy timber removed, we bring in an excavator to take those trees down and haul them off.</p>
+            <h3>Forestry Mulching vs. Full Lot Clearing, Bush Hogging &amp; Site Prep</h3>
+            <p>The right method comes down to what happens on the ground next. If you are pouring a concrete slab, digging house footers, or cutting a graded driveway where buried wood cannot stay in the soil, you need full land clearing with stump and root-ball extraction rather than surface mulching. If your goal is light surface site prep for a pole barn or fence line, opening up the understory beneath mature hardwoods, reclaiming an old pasture, cutting walking or hunting trails, or clearing overgrown five-acre tracts so you can actually see the lay of your land, forestry mulching is almost always the smarter and more economical choice.</p>
+            <p>Compared to standard bush hogging &mdash; which handles tall grass, weeds, and light woody stems up to an inch or two &mdash; a high-flow forestry mulcher chews through dense saplings, briar walls, and heavy woody vegetation in one pass without leaving jagged stalks or windrows behind. That means no separate debris removal crew and no dump trucks tearing up your driveway.</p>
+            <p>We also use a clear tree diameter rule on every Gastonia job: saplings, brush, and scrub trees under 8 inches in diameter are ideal for the mulching head. <strong>Trees 8 inches in diameter and wider get a different approach.</strong> Rather than spending hours grinding large trunks from the top down, we either leave mature 8-inch-plus hardwood trees standing as part of a park-like canopy or, if you need heavy timber removal, we bring in an excavator to take those trees down and haul them off.</p>
 
-            <h3>Specialized Forestry Mulching Services in Gastonia</h3>
-            <p>Every wooded parcel in Gaston County grows back differently depending on sunlight, moisture, and past timber cuts. Our forestry mulching work covers eight distinct property needs:</p>
+            <h3>Specialized Forestry Mulching, Brush Removal &amp; Tree Clearing in Gastonia</h3>
+            <p>Every wooded parcel in Gaston County grows back differently depending on sunlight, moisture, and past timber cuts. Our forestry mulching and brush removal work covers eight distinct property needs:</p>
             <ul>
-              <li><strong>Underbrush Clearing:</strong> Removing the tangled mid-story and ground layer beneath established oaks, poplars, and pines so you get open sightlines, airflow, and a walkable park-like woods.</li>
-              <li><strong>Pasture &amp; Field Reclamation:</strong> Taking back old fescue pastures and hayfields north and west of Gastonia that have been invaded by sweetgum sprouts, eastern red cedar, sumac, and volunteer pines.</li>
-              <li><strong>Trail Cutting:</strong> Mulching smooth, four-to-twelve-foot-wide paths for walking, ATVs, side-by-sides, horses, and property maintenance access across sloped or creek-cut acreage.</li>
-              <li><strong>Hunting Land &amp; Food Plot Clearing:</strong> Opening shooting lanes, bedding edges, and sun-lit food plot clearings on rural Gaston County timber tracts without disturbing adjacent cover.</li>
-              <li><strong>Right-of-Way &amp; Easement Clearing:</strong> Clearing private driveway easements and shared access lanes directly for landowners, and supporting prime contractors as a subcontractor on utility, water, sewer, and pipeline corridors.</li>
-              <li><strong>Survey Line Clearing:</strong> Cutting clean line-of-sight corridors along boundary bearings so licensed surveyors and fence crews can set pins and string wire without fighting briars.</li>
-              <li><strong>Woodland Thinning:</strong> Selectively mulching crowded, stunted pine and sapling stands so the strongest timber gets the water, sunlight, and root space to mature.</li>
-              <li><strong>Firebreak &amp; Fuel Reduction:</strong> Reducing dense ladder fuels, deadfall, and pine-needle-draped brush around rural home sites, barns, and timber stands. While fuel reduction lowers surface brush loads, no clearing method can guarantee fire protection.</li>
+              <li><span class="ui-strong">Underbrush &amp; Brush Removal:</span> Removing the tangled mid-story and ground layer beneath established oaks, poplars, and pines so you get open sightlines, airflow, and a walkable park-like woods.</li>
+              <li><span class="ui-strong">Pasture &amp; Field Reclamation:</span> Taking back old fescue pastures and hayfields north and west of Gastonia that have been invaded by sweetgum sprouts, eastern red cedar, sumac, and volunteer pine trees.</li>
+              <li><span class="ui-strong">Trail Cutting &amp; Trail Clearing:</span> Mulching smooth, four-to-twelve-foot-wide paths for walking, ATVs, side-by-sides, horses, and property maintenance access across sloped or creek-cut acreage.</li>
+              <li><span class="ui-strong">Hunting Land &amp; Food Plot Clearing:</span> Opening shooting lanes, bedding edges, and sun-lit food plot clearings on rural Gaston County timber tracts without disturbing adjacent cover.</li>
+              <li><span class="ui-strong">Right-of-Way &amp; Easement Clearing:</span> Clearing private driveway easements and shared access lanes directly for landowners, and supporting prime contractors as a subcontractor on utility, water, sewer, and pipeline corridors.</li>
+              <li><span class="ui-strong">Survey Line &amp; Boundary Clearing:</span> Cutting clean line-of-sight corridors along boundary bearings so licensed surveyors and fence crews can set pins and string wire without fighting briars.</li>
+              <li><span class="ui-strong">Woodland Thinning &amp; Vegetation Management:</span> Selectively mulching crowded, stunted pine and sapling stands so the strongest keeper trees get the water, sunlight, and root space to mature.</li>
+              <li><span class="ui-strong">Firebreak &amp; Fuel Reduction:</span> Reducing dense ladder fuels, deadfall, and pine-needle-draped brush around rural home sites, barns, and timber stands. While fuel reduction lowers surface brush loads, no clearing method can guarantee fire protection.</li>
             </ul>
 
-            <h3>Protecting Gastonia Red Clay &amp; South Fork Slopes</h3>
+            <h3>Vegetation Management on Gastonia Red Clay &amp; South Fork Slopes</h3>
             <p>Gaston County terrain rarely stays flat for long. Parcels near Crowders Mountain, the South Fork Catawba River, Duharts Creek, and Long Creek drop steeply down to water over erodible Cecil red clay. When a bulldozer blades those slopes bare, the very first summer downpour cuts ruts and washes red silt straight toward the creek.</p>
-            <p>Forestry mulching keeps the living root mat of your keeper trees intact in the ground while laying down an immediate interlocking blanket of coarse wood shreds. That mulch layer breaks the impact of heavy rain, slows surface sheet flow, holds moisture in the soil during dry spells, and gradually breaks down into organic matter. Because our machines run on wide rubber tracks with low ground pressure &mdash; and because we wait out saturated ground after heavy rains &mdash; your slopes stay stable.</p>
+            <p>Forestry mulching handles heavy vegetation management while keeping the living root mat of your keeper trees intact in the ground and laying down an immediate interlocking blanket of coarse wood shreds. That mulch layer breaks the impact of heavy rain, slows surface sheet flow, holds moisture in the soil during dry spells, and gradually breaks down into organic matter. Because our machines run on wide rubber tracks with low ground pressure &mdash; and because we wait out saturated ground after heavy rains &mdash; your slopes stay stable.</p>
 
-            <h3>Local Burning Rules, Erosion Plans &amp; Stream Buffers (Confirm Locally)</h3>
-            <p>One of the biggest headaches with conventional clearing inside and around Gastonia is dealing with woody debris. Always confirm the current rules for your specific parcel with the city or county before starting work:</p>
+            <h3>Local Burning Permits, Erosion Plans &amp; Stream Buffers (Confirm Locally)</h3>
+            <p>One of the biggest headaches with conventional clearing and debris removal inside and around Gastonia is dealing with woody piles and burn permit rules. Always confirm the current permit requirements for your specific parcel with the city or county before starting work:</p>
             <ul>
-              <li><strong>No Open-Burning Hassles:</strong> Open burning of land-clearing debris is tightly restricted inside <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a> limits and subject to air-quality and <a href="https://www.ncforestservice.gov/" target="_blank" rel="noopener">NC Forest Service</a> permit rules in unincorporated <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a>. Forestry mulching eliminates burn piles and smoke completely.</li>
-              <li><strong>Erosion &amp; Sedimentation Thresholds:</strong> Under <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a> rules, bare-earth land disturbance over one acre generally requires an approved erosion and sedimentation control plan. Because forestry mulching leaves stumps, root systems, and a protective mulch layer in place rather than turning soil, it is far gentler on the ground &mdash; though you should always verify local permitting if your project connects to construction.</li>
-              <li><strong>Catawba &amp; Creek Buffers:</strong> Properties bordering the South Fork Catawba River, Catawba mainstem coves, or perennial streams must respect riparian buffer zones and <a href="https://www.duke-energy.com/community/lakes/services" target="_blank" rel="noopener">Duke Energy Lake Services</a> rules where applicable.</li>
-              <li><strong>Underground Utilities:</strong> Even though forestry mulching works at the surface, any stump grinding or subsurface work requires a locate call to <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> first.</li>
+              <li><span class="ui-strong">No Open-Burning Hassles:</span> Open burning of land-clearing debris is tightly restricted inside <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a> limits and subject to air-quality and <a href="https://www.ncforestservice.gov/" target="_blank" rel="noopener">NC Forest Service</a> burn permit rules in unincorporated <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a>. Forestry mulching eliminates burn piles and smoke completely.</li>
+              <li><span class="ui-strong">Erosion &amp; Sedimentation Thresholds:</span> Under <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a> rules, bare-earth land disturbance over one acre generally requires an approved erosion and sedimentation control plan. Because forestry mulching leaves stumps, root systems, and a protective mulch layer in place rather than turning soil, it is far gentler on the ground &mdash; though you should always verify local permit requirements if your site prep connects to construction.</li>
+              <li><span class="ui-strong">Catawba &amp; Creek Buffers:</span> Properties bordering the South Fork Catawba River, Catawba mainstem coves, or perennial streams must respect riparian buffer zones and <a href="https://www.duke-energy.com/community/lakes/services" target="_blank" rel="noopener">Duke Energy Lake Services</a> rules where applicable.</li>
+              <li><span class="ui-strong">Underground Utilities:</span> Even though forestry mulching works at the surface, any stump grinding or subsurface work requires a locate call to <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> first.</li>
             </ul>
 
-            <h3>What Is Included &mdash; and What We Do Not Do</h3>
-            <p>Every forestry mulching estimate in Gastonia includes an on-site walk-through with the operator, flagging of keeper trees and boundaries, mobilization of our tracked mulcher (no pre-cleared access lane required), 100% mechanical cutting and mulching to ground level, and a final inspection walk with you.</p>
-            <p>We keep our scope honest: we do not perform finish grading, house pad prep, or foundation excavation; we do not offer invasive species or kudzu eradication programs; and we never apply herbicides or chemical treatments. Everything we do is 100% mechanical cutting and mulching.</p>""",
+            <h3>What Is Included in Your Site Prep &amp; Debris Removal Quote</h3>
+            <p>Every forestry mulching free quote in Gastonia includes an on-site walk-through with the operator, flagging of keeper trees and boundaries, mobilization of our tracked mulcher (no pre-cleared access lane required), <strong>100% mechanical cutting and mulching &mdash; no burn piles, no separate debris removal, and no herbicides</strong> &mdash; and a final inspection walk with you.</p>
+            <p>We keep our scope honest: we handle surface vegetation removal and light site prep clearing, not finish grading, house pad prep, or foundation excavation; we do not offer invasive species or kudzu eradication programs; and we never apply herbicides or chemical treatments. Everything we do is 100% mechanical cutting and mulching.</p>""",
     "figures": [
         (
             "ctl-mulcher-mountain-clearing",
@@ -218,8 +219,8 @@ FORESTRY_PILLAR_DATA = {
             "Yes. As soon as we finish, you can walk the property, ride an ATV or side-by-side along the new trails, or let surveyors and fence crews right in.",
         ),
         (
-            "How do I get an exact price for forestry mulching in Gastonia?",
-            "Call (704) 397-3652 or fill out the estimate form on this page. We will come walk your Gastonia property with you at no cost and give you a firm written number.",
+            "How do I get a free quote for forestry mulching in Gastonia?",
+            "Call (704) 397-3652 or fill out the estimate form on this page. We will come walk your Gastonia property with you at no cost and give you a firm written quote.",
         ),
     ],
     "cta_h2": "Ready to reclaim your overgrown woods in Gastonia?",

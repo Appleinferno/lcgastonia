@@ -43,7 +43,10 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "LocalBusiness",
+        "@type": [
+          "LocalBusiness",
+          "HomeAndConstructionBusiness"
+        ],
         "@id": "https://landclearinggastonia.com/#business",
         "name": "Land Clearing Gastonia",
         "url": "https://landclearinggastonia.com/",
@@ -56,6 +59,9 @@
             "@type": "AdministrativeArea",
             "name": "Gaston County, North Carolina"
           }
+        },
+        "parentOrganization": {
+          "@id": "https://landclearinggastonia.com/#organization"
         }
       }
     ]
@@ -194,7 +200,7 @@
         <button type="button" class="nav-drawer__row" data-nav-panel="nav-panel-land" aria-controls="nav-panel-land" aria-expanded="false">
           <span class="nav-drawer__badge" style="border-bottom-color:#B5532E" aria-hidden="true">LC</span>
           <span class="nav-drawer__row-text">
-            <strong>Land Clearing</strong>
+            <span class="ui-strong">Land Clearing</span>
             <span class="nav-drawer__row-sub">Lots, acreage, driveways & stumps (5)</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
@@ -202,7 +208,7 @@
         <button type="button" class="nav-drawer__row" data-nav-panel="nav-panel-forestry" aria-controls="nav-panel-forestry" aria-expanded="false">
           <span class="nav-drawer__badge" style="border-bottom-color:#1F3A2B" aria-hidden="true">FM</span>
           <span class="nav-drawer__row-text">
-            <strong>Forestry Mulching</strong>
+            <span class="ui-strong">Forestry Mulching</span>
             <span class="nav-drawer__row-sub">Underbrush, pastures, trails & woods (3)</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
@@ -210,7 +216,7 @@
         <button type="button" class="nav-drawer__row" data-nav-panel="nav-panel-brush" aria-controls="nav-panel-brush" aria-expanded="false">
           <span class="nav-drawer__badge" style="border-bottom-color:#C98A2B" aria-hidden="true">BC</span>
           <span class="nav-drawer__row-text">
-            <strong>Brush Clearing</strong>
+            <span class="ui-strong">Brush Clearing</span>
             <span class="nav-drawer__row-sub">Overgrown lots, briars, ponds & storm (2)</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
@@ -240,17 +246,17 @@
         </div>
         <button type="button" class="nav-drawer__row" data-nav-panel="nav-panel-areas" aria-controls="nav-panel-areas" aria-expanded="false">
           <span class="nav-drawer__row-text">
-            <strong>Service Areas <span class="nav-drawer__row-inline-sub">(Gastonia + 6 Towns)</span></strong>
+            <span class="ui-strong">Service Areas <span class="nav-drawer__row-inline-sub">(Gastonia + 6 Towns)</span></span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </button>
         <div class="nav-drawer__section-label">HELPFUL LINKS</div>
         <a class="nav-drawer__row" href="../#estimate-form">
-          <span class="nav-drawer__row-text"><strong>Request Free On-Site Estimate</strong></span>
+          <span class="nav-drawer__row-text"><span class="ui-strong">Request Free On-Site Estimate</span></span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>
         <a class="nav-drawer__row" href="tel:7043973652">
-          <span class="nav-drawer__row-text"><strong>Call Owner: (704) 397-3652</strong></span>
+          <span class="nav-drawer__row-text"><span class="ui-strong">Call Owner: (704) 397-3652</span></span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>
       </div>
@@ -323,49 +329,49 @@
         <div class="nav-drawer__section-label">GASTONIA &amp; GASTON COUNTY</div>
         <a class="nav-drawer__row" href="../land-clearing-gastonia-nc/">
           <span class="nav-drawer__row-text">
-            <strong>Gastonia, NC</strong>
+            <span class="ui-strong">Gastonia, NC</span>
             <span class="nav-drawer__row-sub">Gaston County</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>
         <a class="nav-drawer__row" href="../land-clearing-belmont-nc/">
           <span class="nav-drawer__row-text">
-            <strong>Belmont, NC</strong>
+            <span class="ui-strong">Belmont, NC</span>
             <span class="nav-drawer__row-sub">East Gaston · Catawba River</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>
         <a class="nav-drawer__row" href="../land-clearing-mount-holly-nc/">
           <span class="nav-drawer__row-text">
-            <strong>Mount Holly, NC</strong>
+            <span class="ui-strong">Mount Holly, NC</span>
             <span class="nav-drawer__row-sub">Northeast Gaston · Catawba River</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>
         <a class="nav-drawer__row" href="../land-clearing-dallas-nc/">
           <span class="nav-drawer__row-text">
-            <strong>Dallas, NC</strong>
+            <span class="ui-strong">Dallas, NC</span>
             <span class="nav-drawer__row-sub">North of Gastonia</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>
         <a class="nav-drawer__row" href="../land-clearing-cramerton-nc/">
           <span class="nav-drawer__row-text">
-            <strong>Cramerton, NC</strong>
+            <span class="ui-strong">Cramerton, NC</span>
             <span class="nav-drawer__row-sub">South Fork River</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>
         <a class="nav-drawer__row" href="../land-clearing-bessemer-city-nc/">
           <span class="nav-drawer__row-text">
-            <strong>Bessemer City, NC</strong>
+            <span class="ui-strong">Bessemer City, NC</span>
             <span class="nav-drawer__row-sub">West of Gastonia</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>
         <a class="nav-drawer__row" href="../land-clearing-lowell-nc/">
           <span class="nav-drawer__row-text">
-            <strong>Lowell, NC</strong>
+            <span class="ui-strong">Lowell, NC</span>
             <span class="nav-drawer__row-sub">East of Gastonia · South Fork</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
@@ -404,8 +410,8 @@
           <img class="site-footer__logo" src="../images/logo-footer.avif" alt="Land Clearing Gastonia" width="211" height="75" loading="lazy">
           <p class="site-footer__blurb">Owner-operated land clearing, forestry mulching, and brush clearing across Gastonia and Gaston County, NC. Fully insured.</p>
           <p class="site-footer__meta">
-            <strong>Service Area:</strong> Gastonia &amp; Gaston County, NC<br>
-            <strong>Hours:</strong> Mon - Sat: 7:00 AM - 6:30 PM
+            <span class="ui-strong">Service Area:</span> Gastonia &amp; Gaston County, NC<br>
+            <span class="ui-strong">Hours:</span> Mon - Sat: 7:00 AM - 6:30 PM
           </p>
         </div>
 

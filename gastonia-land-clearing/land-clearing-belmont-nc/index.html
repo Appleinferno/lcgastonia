@@ -42,7 +42,37 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "LocalBusiness",
+        "@type": "Organization",
+        "@id": "https://landclearinggastonia.com/#organization",
+        "name": "Land Clearing Gastonia",
+        "url": "https://landclearinggastonia.com/",
+        "telephone": "+1-704-397-3652",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://landclearinggastonia.com/#logo",
+          "url": "https://landclearinggastonia.com/images/logo-header.avif",
+          "width": 148,
+          "height": 80
+        },
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Gaston County, North Carolina"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://landclearinggastonia.com/#website",
+        "url": "https://landclearinggastonia.com/",
+        "name": "Land Clearing Gastonia",
+        "publisher": {
+          "@id": "https://landclearinggastonia.com/#organization"
+        }
+      },
+      {
+        "@type": [
+          "LocalBusiness",
+          "HomeAndConstructionBusiness"
+        ],
         "@id": "https://landclearinggastonia.com/#business",
         "name": "Land Clearing Gastonia",
         "url": "https://landclearinggastonia.com/",
@@ -55,6 +85,36 @@
             "@type": "AdministrativeArea",
             "name": "Gaston County, North Carolina"
           }
+        },
+        "parentOrganization": {
+          "@id": "https://landclearinggastonia.com/#organization"
+        }
+      },
+      {
+        "@type": "ImageObject",
+        "@id": "https://landclearinggastonia.com/land-clearing-belmont-nc/#primaryimage",
+        "url": "https://landclearinggastonia.com/images/full-lot-clearing.jpg",
+        "width": 1600,
+        "height": 1200,
+        "caption": "Land Clearing in Belmont, NC — Land Clearing Gastonia"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://landclearinggastonia.com/land-clearing-belmont-nc/#webpage",
+        "url": "https://landclearinggastonia.com/land-clearing-belmont-nc/",
+        "name": "Land Clearing in Belmont, NC | Call (704) 397-3652",
+        "description": "Owner-operated land clearing in Belmont, NC along South Point Rd, Lake Wylie coves & the Catawba River. 15 min from Gastonia. Free estimates: (704) 397-3652.",
+        "isPartOf": {
+          "@id": "https://landclearinggastonia.com/#website"
+        },
+        "about": {
+          "@id": "https://landclearinggastonia.com/#business"
+        },
+        "primaryImageOfPage": {
+          "@id": "https://landclearinggastonia.com/land-clearing-belmont-nc/#primaryimage"
+        },
+        "breadcrumb": {
+          "@id": "https://landclearinggastonia.com/land-clearing-belmont-nc/#breadcrumb"
         }
       },
       {
@@ -95,7 +155,8 @@
             "name": "Land Clearing in Belmont, NC",
             "item": "https://landclearinggastonia.com/land-clearing-belmont-nc/"
           }
-        ]
+        ],
+        "@id": "https://landclearinggastonia.com/land-clearing-belmont-nc/#breadcrumb"
       },
       {
         "@type": "FAQPage",
@@ -310,7 +371,7 @@
         <button type="button" class="nav-drawer__row" data-nav-panel="nav-panel-land" aria-controls="nav-panel-land" aria-expanded="false">
           <span class="nav-drawer__badge" style="border-bottom-color:#B5532E" aria-hidden="true">LC</span>
           <span class="nav-drawer__row-text">
-            <strong>Land Clearing</strong>
+            <span class="ui-strong">Land Clearing</span>
             <span class="nav-drawer__row-sub">Lots, acreage, driveways & stumps (5)</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
@@ -318,7 +379,7 @@
         <button type="button" class="nav-drawer__row" data-nav-panel="nav-panel-forestry" aria-controls="nav-panel-forestry" aria-expanded="false">
           <span class="nav-drawer__badge" style="border-bottom-color:#1F3A2B" aria-hidden="true">FM</span>
           <span class="nav-drawer__row-text">
-            <strong>Forestry Mulching</strong>
+            <span class="ui-strong">Forestry Mulching</span>
             <span class="nav-drawer__row-sub">Underbrush, pastures, trails & woods (3)</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
@@ -326,7 +387,7 @@
         <button type="button" class="nav-drawer__row" data-nav-panel="nav-panel-brush" aria-controls="nav-panel-brush" aria-expanded="false">
           <span class="nav-drawer__badge" style="border-bottom-color:#C98A2B" aria-hidden="true">BC</span>
           <span class="nav-drawer__row-text">
-            <strong>Brush Clearing</strong>
+            <span class="ui-strong">Brush Clearing</span>
             <span class="nav-drawer__row-sub">Overgrown lots, briars, ponds & storm (2)</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
@@ -356,17 +417,17 @@
         </div>
         <button type="button" class="nav-drawer__row" data-nav-panel="nav-panel-areas" aria-controls="nav-panel-areas" aria-expanded="false">
           <span class="nav-drawer__row-text">
-            <strong>Service Areas <span class="nav-drawer__row-inline-sub">(Gastonia + 6 Towns)</span></strong>
+            <span class="ui-strong">Service Areas <span class="nav-drawer__row-inline-sub">(Gastonia + 6 Towns)</span></span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </button>
         <div class="nav-drawer__section-label">HELPFUL LINKS</div>
         <a class="nav-drawer__row" href="#estimate">
-          <span class="nav-drawer__row-text"><strong>Request Free On-Site Estimate</strong></span>
+          <span class="nav-drawer__row-text"><span class="ui-strong">Request Free On-Site Estimate</span></span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>
         <a class="nav-drawer__row" href="tel:7043973652">
-          <span class="nav-drawer__row-text"><strong>Call Owner: (704) 397-3652</strong></span>
+          <span class="nav-drawer__row-text"><span class="ui-strong">Call Owner: (704) 397-3652</span></span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>
       </div>
@@ -439,49 +500,49 @@
         <div class="nav-drawer__section-label">GASTONIA &amp; GASTON COUNTY</div>
         <a class="nav-drawer__row" href="../land-clearing-gastonia-nc/">
           <span class="nav-drawer__row-text">
-            <strong>Gastonia, NC</strong>
+            <span class="ui-strong">Gastonia, NC</span>
             <span class="nav-drawer__row-sub">Gaston County</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>
         <a class="nav-drawer__row" href="../land-clearing-belmont-nc/" aria-current="page">
           <span class="nav-drawer__row-text">
-            <strong>Belmont, NC</strong>
+            <span class="ui-strong">Belmont, NC</span>
             <span class="nav-drawer__row-sub">East Gaston · Catawba River</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>
         <a class="nav-drawer__row" href="../land-clearing-mount-holly-nc/">
           <span class="nav-drawer__row-text">
-            <strong>Mount Holly, NC</strong>
+            <span class="ui-strong">Mount Holly, NC</span>
             <span class="nav-drawer__row-sub">Northeast Gaston · Catawba River</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>
         <a class="nav-drawer__row" href="../land-clearing-dallas-nc/">
           <span class="nav-drawer__row-text">
-            <strong>Dallas, NC</strong>
+            <span class="ui-strong">Dallas, NC</span>
             <span class="nav-drawer__row-sub">North of Gastonia</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>
         <a class="nav-drawer__row" href="../land-clearing-cramerton-nc/">
           <span class="nav-drawer__row-text">
-            <strong>Cramerton, NC</strong>
+            <span class="ui-strong">Cramerton, NC</span>
             <span class="nav-drawer__row-sub">South Fork River</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>
         <a class="nav-drawer__row" href="../land-clearing-bessemer-city-nc/">
           <span class="nav-drawer__row-text">
-            <strong>Bessemer City, NC</strong>
+            <span class="ui-strong">Bessemer City, NC</span>
             <span class="nav-drawer__row-sub">West of Gastonia</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>
         <a class="nav-drawer__row" href="../land-clearing-lowell-nc/">
           <span class="nav-drawer__row-text">
-            <strong>Lowell, NC</strong>
+            <span class="ui-strong">Lowell, NC</span>
             <span class="nav-drawer__row-sub">East of Gastonia · South Fork</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
@@ -594,28 +655,28 @@
         <li class="svc-trust__item">
           <svg class="svc-trust__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.9-3.9 4-6 7.5-6s6.6 2.1 7.5 6"/></svg>
           <div class="svc-trust__text">
-            <strong>Owner on Every Job</strong>
+            <span class="svc-trust__title">Owner on Every Job</span>
             <span>The person who walks it runs the machine</span>
           </div>
         </li>
         <li class="svc-trust__item">
           <svg class="svc-trust__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 2.8v5.4c0 4.4-3 8-7 9.8-4-1.8-7-5.4-7-9.8V5.8z"/><path d="M8.8 12.2l2.2 2.2 4.3-4.6"/></svg>
           <div class="svc-trust__text">
-            <strong>Licensed &amp; Insured</strong>
+            <span class="svc-trust__title">Licensed &amp; Insured</span>
             <span>COI provided before work starts</span>
           </div>
         </li>
         <li class="svc-trust__item">
           <svg class="svc-trust__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="4.5" width="13" height="16" rx="2"/><path d="M9 4.5V3.5h6v1M8.8 11h6.4M8.8 15h4.4"/></svg>
           <div class="svc-trust__text">
-            <strong>Free On-Site Estimates</strong>
+            <span class="svc-trust__title">Free On-Site Estimates</span>
             <span>Straight written number after a boundary walk</span>
           </div>
         </li>
         <li class="svc-trust__item">
           <svg class="svc-trust__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-13.5 14-14-0.3 9-5.8 14-14 14z"/><path d="M5 19c3-4 6-6.5 9.5-8.5"/></svg>
           <div class="svc-trust__text">
-            <strong>Serving Belmont, NC</strong>
+            <span class="svc-trust__title">Serving Belmont, NC</span>
             <span>~15 min from Gastonia · Gaston County crew</span>
           </div>
         </li>
@@ -755,14 +816,14 @@
 <!-- SYNC:PRICE_CARD:START -->
             <div class="price-card" aria-label="Per-Acre Price Guide">
               <span class="price-card__badge">GASTON COUNTY PRICE GUIDE</span>
-              <strong class="price-card__amount">$2,000 - $8,000 <span>per acre</span></strong>
+              <span class="price-card__amount">$2,000 - $8,000 <span>per acre</span></span>
               <p class="price-card__sub">Planning range for full-acreage work across Gaston County. Stump grinding and full stump and root ball removal are quoted separately.</p>
               <span class="price-card__label">WHAT CHANGES THE PRICE:</span>
               <ul class="price-card__list">
-                <li><strong>Density &amp; tree size:</strong> Light saplings and brush vs. dense woodland or trees 8&Prime; and wider that require excavator removal and haul-off.</li>
-                <li><strong>Terrain &amp; slope:</strong> Flat pasture vs. steep South Fork bluffs, gullies, or foothill ridges.</li>
-                <li><strong>Equipment access:</strong> Wide gate or road frontage vs. tight backyard or infill lot entry.</li>
-                <li><strong>Rocks &amp; obstacles:</strong> Piedmont granite outcrops, wet bottoms, fences, or outbuildings to work around.</li>
+                <li><span class="ui-strong">Density &amp; tree size:</span> Light saplings and brush vs. dense woodland or trees 8&Prime; and wider that require excavator removal and haul-off.</li>
+                <li><span class="ui-strong">Terrain &amp; slope:</span> Flat pasture vs. steep South Fork bluffs, gullies, or foothill ridges.</li>
+                <li><span class="ui-strong">Equipment access:</span> Wide gate or road frontage vs. tight backyard or infill lot entry.</li>
+                <li><span class="ui-strong">Rocks &amp; obstacles:</span> Piedmont granite outcrops, wet bottoms, fences, or outbuildings to work around.</li>
               </ul>
               <p class="price-card__small-note">Clearing a quarter-acre backyard, fence line, trail, or private easement? Smaller jobs and narrow corridors are welcome and are priced by equipment access, travel distance, and any slopes, surface rock, or tight obstacles.</p>
               <div class="price-card__cta price-card__cta--proposed" data-href="../land-clearing-cost-calculator/">Cost Calculator (Coming Soon)</div>
@@ -1012,8 +1073,8 @@
           <img class="site-footer__logo" src="../images/logo-footer.avif" alt="Land Clearing Gastonia" width="211" height="75" loading="lazy">
           <p class="site-footer__blurb">Owner-operated land clearing, forestry mulching, and brush clearing across Gastonia and Gaston County, NC. Fully insured.</p>
           <p class="site-footer__meta">
-            <strong>Service Area:</strong> Gastonia &amp; Gaston County, NC<br>
-            <strong>Hours:</strong> Mon - Sat: 7:00 AM - 6:30 PM
+            <span class="ui-strong">Service Area:</span> Gastonia &amp; Gaston County, NC<br>
+            <span class="ui-strong">Hours:</span> Mon - Sat: 7:00 AM - 6:30 PM
           </p>
         </div>
 

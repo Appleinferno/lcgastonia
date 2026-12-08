@@ -1451,7 +1451,12 @@ input, select, textarea, button {
   gap: 3px;
 }
 
-.svc-trust__text strong {
+.ui-strong {
+  font-weight: 700;
+}
+
+.svc-trust__text strong,
+.svc-trust__text .svc-trust__title {
   font-family: var(--font-display);
   font-weight: 600;
   font-size: 18px;

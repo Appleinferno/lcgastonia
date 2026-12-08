@@ -154,7 +154,7 @@ def render_header(page_slug, has_estimate_id=True):
         drawer_silo_rows.append(f'''        <button type="button" class="nav-drawer__row" data-nav-panel="nav-panel-{key}" aria-controls="nav-panel-{key}" aria-expanded="false">
           <span class="nav-drawer__badge" style="border-bottom-color:{silo["accent"]}" aria-hidden="true">{silo["abbr"]}</span>
           <span class="nav-drawer__row-text">
-            <strong>{silo["name"]}</strong>
+            <span class="ui-strong">{silo["name"]}</span>
             <span class="nav-drawer__row-sub">{silo["drawer_sub"]} ({n_built})</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
@@ -186,13 +186,13 @@ def render_header(page_slug, has_estimate_id=True):
     drawer_supporting = []
     if cfg.page_exists(calc_slug):
         drawer_supporting.append(f'''        <a class="nav-drawer__row" href="{prefix}{calc_slug}/"{aria_curr(calc_slug)}>
-          <span class="nav-drawer__row-text"><strong>Land Clearing Cost Calculator</strong></span>
+          <span class="nav-drawer__row-text"><span class="ui-strong">Land Clearing Cost Calculator</span></span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>''')
     if cfg.page_exists(tips_slug):
         t_curr = ' aria-current="page"' if (clean == tips_slug or clean.startswith(tips_slug + "/")) else ""
         drawer_supporting.append(f'''        <a class="nav-drawer__row" href="{prefix}{tips_slug}/"{t_curr}>
-          <span class="nav-drawer__row-text"><strong>Lot Clearing Tips &amp; Cost Guides</strong></span>
+          <span class="nav-drawer__row-text"><span class="ui-strong">Lot Clearing Tips &amp; Cost Guides</span></span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>''')
     drawer_supporting_html = ("\n" + "\n".join(drawer_supporting)) if drawer_supporting else ""
@@ -238,7 +238,7 @@ def render_header(page_slug, has_estimate_id=True):
     if cfg.page_exists(land_p):
         area_rows.append(f'''        <a class="nav-drawer__row" href="{prefix}{land_p}/"{aria_curr(land_p)}>
           <span class="nav-drawer__row-text">
-            <strong>{cfg.MAIN_CITY["name"]}, {cfg.MAIN_CITY["state"]}</strong>
+            <span class="ui-strong">{cfg.MAIN_CITY["name"]}, {cfg.MAIN_CITY["state"]}</span>
             <span class="nav-drawer__row-sub">{cfg.COUNTY}</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
@@ -246,7 +246,7 @@ def render_header(page_slug, has_estimate_id=True):
     for t, t_target in active_towns:
         area_rows.append(f'''        <a class="nav-drawer__row" href="{prefix}{t_target}/"{aria_curr(t_target)}>
           <span class="nav-drawer__row-text">
-            <strong>{t["name"]}, {cfg.MAIN_CITY["state"]}</strong>
+            <span class="ui-strong">{t["name"]}, {cfg.MAIN_CITY["state"]}</span>
             <span class="nav-drawer__row-sub">{t["card_meta"]}</span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
@@ -331,17 +331,17 @@ def render_header(page_slug, has_estimate_id=True):
 {drawer_silo_rows_html}{most_req_html}
         <button type="button" class="nav-drawer__row" data-nav-panel="nav-panel-areas" aria-controls="nav-panel-areas" aria-expanded="false">
           <span class="nav-drawer__row-text">
-            <strong>Service Areas <span class="nav-drawer__row-inline-sub">{areas_sub_label}</span></strong>
+            <span class="ui-strong">Service Areas <span class="nav-drawer__row-inline-sub">{areas_sub_label}</span></span>
           </span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </button>{drawer_supporting_html}
         <div class="nav-drawer__section-label">HELPFUL LINKS</div>
         <a class="nav-drawer__row" href="{est_href}">
-          <span class="nav-drawer__row-text"><strong>Request Free On-Site Estimate</strong></span>
+          <span class="nav-drawer__row-text"><span class="ui-strong">Request Free On-Site Estimate</span></span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>
         <a class="nav-drawer__row" href="{cfg.PHONE_TEL}">
-          <span class="nav-drawer__row-text"><strong>Call Owner: {cfg.PHONE_DISPLAY}</strong></span>
+          <span class="nav-drawer__row-text"><span class="ui-strong">Call Owner: {cfg.PHONE_DISPLAY}</span></span>
           <span class="nav-drawer__chev" aria-hidden="true">&rsaquo;</span>
         </a>
       </div>
@@ -420,8 +420,8 @@ def render_footer(page_slug, has_estimate_id=True):
           <img class="site-footer__logo" src="{prefix}images/logo-footer.avif" alt="{cfg.BRAND}" width="211" height="75" loading="lazy">
           <p class="site-footer__blurb">Owner-operated land clearing, forestry mulching, and brush clearing across {cfg.MAIN_CITY["name"]} and {cfg.COUNTY}, NC. Fully insured.</p>
           <p class="site-footer__meta">
-            <strong>Service Area:</strong> {cfg.MAIN_CITY["name"]} &amp; {cfg.COUNTY}, NC<br>
-            <strong>Hours:</strong> {cfg.HOURS_DISPLAY}
+            <span class="ui-strong">Service Area:</span> {cfg.MAIN_CITY["name"]} &amp; {cfg.COUNTY}, NC<br>
+            <span class="ui-strong">Hours:</span> {cfg.HOURS_DISPLAY}
           </p>
         </div>
 
@@ -469,8 +469,72 @@ def render_footer(page_slug, has_estimate_id=True):
   </aside>'''
 
 
+def ld_organization():
+    """Build sitewide Organization JSON-LD node (no physical address per §8)."""
+    return {
+        "@type": "Organization",
+        "@id": f"{cfg.BASE_URL}/#organization",
+        "name": cfg.BRAND,
+        "url": f"{cfg.BASE_URL}/",
+        "telephone": cfg.PHONE_SCHEMA,
+        "logo": {
+            "@type": "ImageObject",
+            "@id": f"{cfg.BASE_URL}/#logo",
+            "url": f"{cfg.BASE_URL}/images/logo-header.avif",
+            "width": 148,
+            "height": 80,
+        },
+        "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "Gaston County, North Carolina",
+        },
+    }
+
+
+def ld_website():
+    """Build sitewide WebSite JSON-LD node linked to Organization."""
+    return {
+        "@type": "WebSite",
+        "@id": f"{cfg.BASE_URL}/#website",
+        "url": f"{cfg.BASE_URL}/",
+        "name": cfg.BRAND,
+        "publisher": {"@id": f"{cfg.BASE_URL}/#organization"},
+    }
+
+
+def ld_image(page_url, img_name, caption):
+    """Build ImageObject JSON-LD node for a page's primary hero/feature photo."""
+    w, h = cfg.IMG_SIZES.get(img_name, (1600, 900))
+    return {
+        "@type": "ImageObject",
+        "@id": f"{page_url}#primaryimage",
+        "url": f"{cfg.BASE_URL}/images/{img_name}.jpg",
+        "width": w,
+        "height": h,
+        "caption": strip_tags(caption),
+    }
+
+
+def ld_webpage(page_url, name, description, breadcrumb_id=None, has_primary_image=True):
+    """Build WebPage JSON-LD node linked to WebSite and business."""
+    node = {
+        "@type": "WebPage",
+        "@id": f"{page_url}#webpage",
+        "url": page_url,
+        "name": strip_tags(name),
+        "description": strip_tags(description),
+        "isPartOf": {"@id": f"{cfg.BASE_URL}/#website"},
+        "about": {"@id": f"{cfg.BASE_URL}/#business"},
+    }
+    if has_primary_image:
+        node["primaryImageOfPage"] = {"@id": f"{page_url}#primaryimage"}
+    if breadcrumb_id:
+        node["breadcrumb"] = {"@id": breadcrumb_id}
+    return node
+
+
 def ld_business(city=None, all_cities=False):
-    """Build LocalBusiness JSON-LD node (no address anywhere per §8)."""
+    """Build LocalBusiness / HomeAndConstructionBusiness JSON-LD node (no address anywhere per §8)."""
     if all_cities:
         places = [{"@type": "City", "name": cfg.MAIN_CITY["name"], "containedInPlace": {"@type": "AdministrativeArea", "name": "Gaston County, North Carolina"}}]
         for t in cfg.WAVE_1_TOWNS:
@@ -484,13 +548,14 @@ def ld_business(city=None, all_cities=False):
             "containedInPlace": {"@type": "AdministrativeArea", "name": "Gaston County, North Carolina"},
         }
     return {
-        "@type": "LocalBusiness",
+        "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
         "@id": f"{cfg.BASE_URL}/#business",
         "name": cfg.BRAND,
         "url": f"{cfg.BASE_URL}/",
         "telephone": cfg.PHONE_SCHEMA,
         "openingHours": cfg.HOURS_SCHEMA,
         "areaServed": area_served,
+        "parentOrganization": {"@id": f"{cfg.BASE_URL}/#organization"},
     }
 
 
@@ -749,14 +814,14 @@ def render_price_card(prefix="../", small_lot_note="Clearing a quarter-acre back
     return f'''<!-- SYNC:PRICE_CARD:START -->
             <div class="price-card" aria-label="Per-Acre Price Guide">
               <span class="price-card__badge">GASTON COUNTY PRICE GUIDE</span>
-              <strong class="price-card__amount">$2,000 - $8,000 <span>per acre</span></strong>
+              <span class="price-card__amount">$2,000 - $8,000 <span>per acre</span></span>
               <p class="price-card__sub">Planning range for full-acreage work across Gaston County. Stump grinding and full stump and root ball removal are quoted separately.</p>
               <span class="price-card__label">WHAT CHANGES THE PRICE:</span>
               <ul class="price-card__list">
-                <li><strong>Density &amp; tree size:</strong> Light saplings and brush vs. dense woodland or trees 8&Prime; and wider that require excavator removal and haul-off.</li>
-                <li><strong>Terrain &amp; slope:</strong> Flat pasture vs. steep South Fork bluffs, gullies, or foothill ridges.</li>
-                <li><strong>Equipment access:</strong> Wide gate or road frontage vs. tight backyard or infill lot entry.</li>
-                <li><strong>Rocks &amp; obstacles:</strong> Piedmont granite outcrops, wet bottoms, fences, or outbuildings to work around.</li>
+                <li><span class="ui-strong">Density &amp; tree size:</span> Light saplings and brush vs. dense woodland or trees 8&Prime; and wider that require excavator removal and haul-off.</li>
+                <li><span class="ui-strong">Terrain &amp; slope:</span> Flat pasture vs. steep South Fork bluffs, gullies, or foothill ridges.</li>
+                <li><span class="ui-strong">Equipment access:</span> Wide gate or road frontage vs. tight backyard or infill lot entry.</li>
+                <li><span class="ui-strong">Rocks &amp; obstacles:</span> Piedmont granite outcrops, wet bottoms, fences, or outbuildings to work around.</li>
               </ul>
               <p class="price-card__small-note">{small_lot_note}</p>
               {cta_html}
@@ -986,10 +1051,20 @@ def render_service_page(d):
         c_url = f"{cfg.BASE_URL}/" if c_slug == "" else f"{cfg.BASE_URL}/{c_slug.strip('/')}/"
         crumb_ld_items.append((label, c_url))
 
+    page_url = f"{cfg.BASE_URL}/{slug}/"
+    og_img = d.get("og_image", d.get("hero_image", "full-lot-clearing"))
+    og_alt = d.get("og_image_alt", f"{service_name} in {city}, NC — {cfg.BRAND}")
+    bc_node = ld_breadcrumbs(crumb_ld_items)
+    bc_node["@id"] = f"{page_url}#breadcrumb"
+
     ld_graph = [
+        ld_organization(),
+        ld_website(),
         ld_business(city=city, all_cities=False),
+        ld_image(page_url=page_url, img_name=og_img, caption=og_alt),
+        ld_webpage(page_url=page_url, name=d["title"], description=d["meta_desc"], breadcrumb_id=bc_node["@id"]),
         ld_service(service_name=service_name, city=city, slug=slug),
-        ld_breadcrumbs(crumb_ld_items),
+        bc_node,
         ld_faq(d["faqs"]),
     ]
 
@@ -1033,7 +1108,7 @@ def render_service_page(d):
         f'''        <li class="svc-trust__item">
           {trust_icon(i)}
           <div class="svc-trust__text">
-            <strong>{st}</strong>
+            <span class="svc-trust__title">{st}</span>
             <span>{sb}</span>
           </div>
         </li>'''
