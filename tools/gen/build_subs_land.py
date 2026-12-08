@@ -15,9 +15,9 @@ LOT_CLEARING_DATA = {
     "city_slug": "gastonia-nc",
     "silo_key": "land",
     "form_option": "Land Clearing",
-    "title": "Residential Lot Clearing in Gastonia, NC | Home Sites & Backyards",
+    "title": "Lot Clearing Gastonia NC | Home Sites, Lot Prep & Brush Removal",
     "meta_desc": (
-        "Residential lot clearing in Gastonia, NC for new home sites, infill lots & backyard expansions. "
+        "Residential lot clearing, lot prep & brush removal in Gastonia, NC for home sites & backyards. "
         "Keeper trees saved, stumps pulled. Free estimates: (704) 397-3652."
     ),
     "og_image": "full-lot-clearing",
@@ -28,49 +28,48 @@ LOT_CLEARING_DATA = {
         ("Residential Lot Clearing in Gastonia, NC", "lot-clearing-gastonia-nc"),
     ],
     "eyebrow": "HOME SITES, INFILL LOTS & BACKYARDS",
-    "h1": "Residential Lot Clearing in Gastonia, NC",
+    "h1": "Lot Clearing Gastonia NC",
     "hero_lead": [
-        "Buying a wooded residential lot in Gastonia or reclaiming the back half of your yard starts with turning a tangle of pines, sweetgums, and briars into a clean, buildable home site. We clear single-family lots across Gastonia — from established streets near Gardner Park, Robinwood, and Kendrick Road to tight mill-village infill parcels in West Gastonia and Loray.",
-        "Before we unload a machine, we walk the property pins with you, flag every shade tree you want standing around your future porch or yard, and clear the building envelope, septic area, and driveway footprint so your grading contractor or custom builder can step right in.",
+        "Buying a wooded lot in Gastonia or opening up the back half of your yard starts with turning thick brush, volunteer saplings, and tangled vines into clean, usable land. We handle professional land clearing, lot prep, and brush removal across Gastonia — from streets near Gardner Park, Robinwood, and Kendrick Road to tight lots in West Gastonia and Loray.",
+        "Before we unload our compact track loader, Josh meets you on site (a quick photo ahead of time helps, never required). You call the shots on what stays and what goes, and we leave your home site clean and ready for your builder or family.",
     ],
     "hero_checks": [
-        "Stumps & root balls pulled across the house footprint",
-        "Shade oaks & dogwoods flagged and protected",
-        "Tight infill & backyard access handled cleanly",
-        "100% mechanical clearing — ready for your grader",
+        "Stumps & root balls pulled cleanly across the house site",
+        "Big shade oaks & dogwoods flagged and protected",
+        "Tight neighborhood & backyard lots handled carefully",
+        "Josh walks your lot first for a straight written quote",
     ],
-    "form_title": "Get a Free Residential Lot Clearing Estimate",
-    "form_sub": "Tell us where your residential lot or backyard is in Gastonia. The operator will call you back to schedule a walk-through.",
+    "form_title": "Get a Free Lot Clearing Quote",
+    "form_sub": "Tell us where your lot or backyard is in Gastonia. Josh will meet you on site and give you a straight written quote.",
     "notes_label": "Tell us about your residential lot",
-    "notes_ph": "New home build, backyard expansion, septic footprint, trees to keep, lot size...",
-    "trust_fourth": ("Home-Site Ready Finish", "Root balls removed under future footers"),
-    "process_eyebrow": "HOW RESIDENTIAL LOT CLEARING WORKS",
-    "process_h2": "What Our Residential Lot Clearing Process Is",
+    "notes_ph": "New home build, backyard cleanup, septic area, big trees to keep, lot size...",
+    "trust_fourth": ("Home-Site Ready Finish", "Root balls removed cleanly where you build"),
+    "process_eyebrow": "HOW LOT CLEARING WORKS",
+    "process_h2": "What Our Lot Clearing Process Is",
     "process_intro": (
-        "Clearing a home lot in a residential neighborhood takes more care than stripping open farm ground. "
-        "Our four-step process protects your neighbors, your street, and the trees you bought the lot for."
+        "Clearing a home lot in a Gastonia neighborhood takes care around your neighbors, your street, "
+        "and the big trees that made you love the land."
     ),
     "steps": [
         (
-            "Stake & Keeper-Tree Walk",
-            "We walk the lot with you (or your builder) in Gastonia to find the corner pins, mark the house envelope and septic repair area, and tie bright ribbon around every hardwood you want to save.",
+            "Walk the Lot With Josh",
+            "Josh meets you on your Gastonia lot wherever works best for you. Together you check your pins, look over your house and septic layout, and tie bright ribbon around every shade tree you want to keep.",
         ),
         (
-            "Itemized Written Quote",
-            "You get a firm written price showing the clearing footprint, how underbrush vs. trees 8 inches and wider will be handled, and separate line items for stump removal or haul-off.",
+            "Straight Written Quote",
+            "You get a clear written quote for your lot prep job, showing brush removal, trees 8 inches and wider, and any stump removal or debris removal needed.",
         ),
         (
-            "Selective Mulching & Stump Extraction",
-            "We mulch the brush and smaller saplings along your perimeter buffers, and bring an excavator into the house and driveway footprint to take down 8-inch-plus timber, pull root balls, and haul off logs.",
+            "CAT Forestry Mulching & Stump Removal",
+            "Our compact track loader and CAT forestry mulcher clears brush along your edges, while our excavator takes down 8-inch-plus trees in the house zone, pulls root balls out of the dirt, and hauls logs off.",
         ),
         (
-            "Builder Hand-Off Walk",
-            "We walk the cleared home site with you so you can verify that every root ball is out of the building zone and the ground is ready for your grading contractor.",
+            "Final Walk-Through",
+            "We walk the open lot with you before we load up so you can see the clean ground and make sure it is ready for your next step.",
         ),
     ],
     "process_after": (
-        "Most half-acre to two-acre residential lots in Gastonia are cleared in one to three days. "
-        "We coordinate directly with your custom builder, surveyor, or septic installer so you never lose a week waiting between trades."
+        "Most half-acre to two-acre lot clearing jobs in Gastonia wrap up in one to three days."
     ),
     "areas_eyebrow": "GASTON COUNTY RESIDENTIAL LOT CLEARING",
     "areas_h2": "Where We Serve",
@@ -78,36 +77,36 @@ LOT_CLEARING_DATA = {
         "View our main Gastonia land clearing guide or explore residential lot clearing across neighboring Gaston County towns."
     ),
     "where_we_serve_cards": lib.sub_pillar_wws_cards("land", "lot-clearing", "Residential Lot Clearing"),
-    "depth_eyebrow": "GASTONIA HOME-SITE CLEARING DETAILS",
-    "depth_h2": "Clearing Single-Family Lots & Backyards in Gastonia Without Ruining the Yard",
-    "depth_prose_html": """            <h3>Why Building Lots Need Two Different Clearing Methods</h3>
-            <p>When you clear a residential lot in Gastonia for a new house, not every square foot of the parcel should be treated the same way. Inside the structural building envelope &mdash; where your foundation footers, garage slab, concrete driveway, and front walk will sit &mdash; wood cannot stay buried in the soil. If stumps are merely cut flush or ground shallow under a future slab, the remaining root flare will rot over five to ten years, leaving voids in the red clay that crack concrete and settle porches. Across that structural zone, we use an excavator to uproot trees 8 inches and wider whole, pop the root balls out of the clay, and haul the timber off the site.</p>
-            <p>Outside the house pad &mdash; along your side setbacks, rear buffer, and shaded lawn edges &mdash; pulling every small root ball with an excavator is unnecessary and strips away good topsoil. In those buffer zones, our tracked forestry mulcher grinds sweetgum saplings, privet, and briars down to ground level while leaving the soil structure and your mature oaks undisturbed. Combining both methods on the same residential lot saves you haul-off money and leaves a much better-looking yard.</p>
+    "depth_eyebrow": "GASTONIA LOT CLEARING & SITE PREP GUIDE",
+    "depth_h2": "Clean Lot Prep & Brush Removal Without Wrecking Your Yard",
+    "depth_prose_html": """            <h3>Why a Building Lot Needs Two Different Clearing Methods</h3>
+            <p>When you clear a residential lot in Gastonia for a new house, not every foot of your land should be treated the same way. Right where your house, garage slab, and driveway will sit, buried wood cannot stay in the dirt. If stumps rot under concrete years later, the ground settles and cracks. In that build zone, we use an excavator for heavy tree removal, pull the root balls out of the clay, and haul the logs away.</p>
+            <p>Outside the house spot &mdash; along your side lines, back woods, and shade edges &mdash; digging up every small root strips away good topsoil. Along those edges, our compact track loader and CAT forestry mulcher handles brush removal in one clean sweep. It keeps your big oaks safe, saves you debris removal money, and leaves your yard looking great.</p>
 
-            <h3>Working on Tight Infill Lots &amp; Established Gastonia Streets</h3>
-            <p>Clearing a quarter-acre infill parcel near downtown Gastonia, York Chester, or Highland is a very different job from clearing five open acres off Union Road. On established streets, neighbors&rsquo; fences sit inches from the property line, overhead power and fiber drops cross the frontage, and city sidewalks or asphalt edges have to be protected when unloading tracked equipment.</p>
-            <p>You do not need a wide pre-cleared entrance for us to get onto a tight residential lot. Our compact tracked mulcher and excavator cut their own entry lane straight from the curb cut or alley, working inward so falling timber always drops into the center of your parcel and never toward a neighbor&rsquo;s roof or fence.</p>
+            <h3>Working on Tight Gastonia Streets &amp; Neighborhood Lots</h3>
+            <p>Clearing a quarter-acre lot near downtown Gastonia, York Chester, or Highland takes extra care compared to open country land. Neighbor fences sit right on the line, power drops hang low, and city sidewalks have to stay clean and unbroken.</p>
+            <p>You do not need a wide gate or cleared lane for us to start work. Our compact tracked machines cut their own way in from the street and drop trees safely inward away from every neighbor&rsquo;s house and fence.</p>
 
-            <h3>Saving Shade Hardwoods Without Damaging Their Roots</h3>
-            <p>Many buyers choose wooded lots in southeast Gastonia, Robinwood, and along New Hope Road specifically for the mature white oaks, southern red oaks, hickories, and dogwoods. The biggest threat to those keeper trees during lot clearing is not a saw blade &mdash; it is root-zone compaction and bark scrapes from careless equipment operators. Roughly eighty percent of a Piedmont hardwood&rsquo;s feeder roots sit in the top eighteen inches of clay, extending out to the tree&rsquo;s drip line.</p>
-            <p>During our initial walk-through, we establish a clear no-traffic buffer around your flagged keeper trees. Instead of parking heavy iron under their canopy or ripping roots at the trunk flare, we mulch the surrounding brush lightly on wide rubber tracks and pull outward when removing nearby pines near the drip line.</p>
+            <h3>Keeping Your Big Shade Trees Healthy</h3>
+            <p>Most folks buy a wooded lot in southeast Gastonia, Robinwood, or off New Hope Road because they love the big white oaks, red oaks, and dogwoods. The biggest risk to those trees during lot prep is heavy iron packing down their shallow roots or scraping their bark.</p>
+            <p>During our walk with Josh, we mark a clean safe zone around every tree you want to keep. We stay off their roots, mulch surrounding brush lightly on wide rubber tracks, and leave your shade canopy healthy for decades.</p>
 
-            <h3>Clearing for Septic Fields, Well Sites &amp; Backyard Expansions</h3>
-            <p>On residential parcels outside city water and sewer service &mdash; such as lots south of Chapel Grove, off Robinson Road, or north toward Dallas &mdash; your clearing plan has to account for the Gaston County Environmental Health septic layout. Septic nitrification lines and repair areas have strict rules: you need the trees and brush removed, but you must avoid deep rutting or heavy compaction of the native soil horizon where drain lines will percolate. We work closely with your staked septic permit and wait for dry ground conditions so your perc zone stays intact.</p>
-            <p>We also handle residential backyard reclaiming for homeowners who already live on the property. If the back half of your one-acre lot has been lost to volunteer loblolly pines, sweetgum sprouts, and thorny thickets, we can push the woods line back fifty or a hundred feet in a single day so your kids, dogs, or fence crew have clean ground.</p>
+            <h3>Septic Areas &amp; Reclaiming Your Backyard</h3>
+            <p>On lots outside city sewer &mdash; down near Chapel Grove, off Robinson Road, or up toward Dallas &mdash; your site prep has to respect your septic layout. We stay careful around staked septic zones and wait for dry ground so we do not pack down the dirt.</p>
+            <p>We also help families who already live on the land take back their deep backyard. If the back half of your lot is choked with pines, brush, and vines, we can open it up in a single day so your family can walk, play, or put up a fence.</p>
 
-            <h3>Permits, Setbacks &amp; Utility Locates on Residential Lots (Confirm Locally)</h3>
-            <p>Before clearing a residential lot in Gastonia, keep these local guidelines in mind and always confirm exact rules with the city or county:</p>
+            <h3>Local Permits, Buffers &amp; Utility Checks (Confirm Locally)</h3>
+            <p>Before starting a lot clearing job in Gastonia, always confirm local permit rules with the city or county:</p>
             <ul>
-              <li><strong>Under vs. Over One Acre:</strong> Single-family lots disturbing less than one acre generally do not require a standalone state <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a> erosion and sedimentation control plan, though standard silt fencing and building-permit erosion measures through the <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a> or <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a> still apply once construction starts. If total disturbance exceeds one acre, an approved plan is required.</li>
-              <li><strong>Creek &amp; Lake Buffers:</strong> If the back of your lot drops down to Duharts Creek, Catawba Creek, Crowders Creek, or the South Fork Catawba River, stream buffer rules restrict clearing inside the riparian zone. Shoreline lots on Catawba lakes must also follow <a href="https://www.duke-energy.com/community/lakes/services" target="_blank" rel="noopener">Duke Energy Lake Services</a> rules.</li>
-              <li><strong>No Open Burning in Neighborhoods:</strong> Burning brush piles inside city residential neighborhoods is restricted and creates smoke problems for neighbors. We mulch underbrush in place and haul off heavy 8-inch-plus timber so nothing is burned on your lot.</li>
-              <li><strong>NC 811 Locate Before Stump Work:</strong> Always contact <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> at least three business days before we pull stumps near the street right-of-way so water, gas, electric, and fiber lines are marked.</li>
+              <li><span class="ui-strong">Under vs. Over One Acre:</span> Clearing under one acre of bare dirt usually does not need a state <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a> erosion plan, though normal <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a> or <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a> building permit rules still apply. Over one acre requires an approved plan.</li>
+              <li><span class="ui-strong">Creek &amp; Lake Buffers:</span> If your lot touches Duharts Creek, Catawba Creek, Crowders Creek, or the South Fork Catawba River, stream buffers and <a href="https://www.duke-energy.com/community/lakes/services" target="_blank" rel="noopener">Duke Energy Lake Services</a> rules apply near the water.</li>
+              <li><span class="ui-strong">No Burning in Neighborhoods:</span> Burning brush piles inside city limits is restricted and bothers neighbors. We mulch brush in place and haul off heavy 8-inch-plus logs so nothing is burned.</li>
+              <li><span class="ui-strong">Call NC 811 First:</span> Call <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> at least three business days before pulling stumps near the street so buried gas, water, and power lines are marked.</li>
             </ul>
 
-            <h3>What Is Included &mdash; and What We Do Not Do</h3>
-            <p>Our residential lot clearing scope includes the on-site boundary and tree-flagging walk, tracked mulching of underbrush and saplings under 8 inches, excavator felling and root-ball extraction for trees 8 inches and wider where itemized, log haul-off, and a final walk-through with you or your builder.</p>
-            <p>We do not perform house pads, finish grading, or foundation excavation; we do not offer kudzu, vine, or invasive species removal; and we never apply herbicides or chemical treatments. <strong>We clear the lot cleanly and hand it off to your grading contractor.</strong></p>""",
+            <h3>What Is Included in Your Lot Clearing Quote</h3>
+            <p>Every written quote covers Josh walking your lot and flagging keeper trees, CAT forestry mulching for brush and saplings under 8 inches, excavator tree removal and root-ball removal for 8-inch-plus timber where listed, log haul-off, and a final walk-through.</p>
+            <p>We keep our scope plain and honest: we do not build house pads, do finish grading, or dig foundations; we do not offer kudzu or invasive species spray programs; and we never use herbicides. <strong>We clear your lot cleanly and hand it off ready for your builder.</strong></p>""",
     "figures": [
         (
             "ctl-mulcher-cleared-lot-excavator",
@@ -196,9 +195,9 @@ ACREAGE_CLEARING_DATA = {
     "city_slug": "gastonia-nc",
     "silo_key": "land",
     "form_option": "Land Clearing",
-    "title": "Acreage Clearing in Gastonia, NC | Homesteads, Timber & Pastures",
+    "title": "Acreage Clearing Gastonia NC | Land Clearing & Site Prep",
     "meta_desc": (
-        "Multi-acre land clearing & woodland mulching in Gastonia and Gaston County, NC for homesteads, farms & rural tracts. "
+        "Multi-acre land clearing, site prep & woodland mulching in Gastonia and Gaston County, NC for homesteads & rural tracts. "
         "Free estimates: (704) 397-3652."
     ),
     "og_image": "ctl-mulcher-cleared-lot-excavator",
@@ -209,49 +208,49 @@ ACREAGE_CLEARING_DATA = {
         ("Acreage Clearing in Gastonia, NC", "acreage-clearing-gastonia-nc"),
     ],
     "eyebrow": "MULTI-ACRE TRACTS, HOMESTEADS & RURAL LAND",
-    "h1": "Acreage Clearing in Gastonia, NC",
+    "h1": "Acreage Clearing Gastonia NC",
     "hero_lead": [
-        "When you buy five, ten, or forty acres around Gastonia — out toward Crowders Creek, south of Chapel Grove, up US-321 toward Dallas, or along the western ridges toward Bessemer City — you need a clearing plan that opens up the property without blowing your budget or washing your red-clay hills into the creek.",
-        "We walk large tracts with you before a machine is unloaded, helping you phase the job cleanly: full tree and stump clearing where your homestead, barn, and driveway will sit, combined with high-production forestry mulching and woodland thinning across the surrounding acres.",
+        "When you own five, ten, or forty wooded acres in Gastonia or Gaston County, North Carolina — out toward Crowders Creek, south of Chapel Grove, up US-321 toward Dallas, or west toward Bessemer City — you want a smart land clearing plan that opens up your land without stripping it bare or blowing your budget.",
+        "We care about land preservation and sustainable site prep. Josh meets you on site to walk your tract (a quick photo ahead of time helps, never required) and map out your zones: clean building sites where you need them, and CAT forestry mulching across the woods and pastures you want to enjoy.",
     ],
     "hero_checks": [
-        "Phased clearing plans for 2 to 40+ acre tracts",
-        "Excavator timber removal for 8\"+ trees & home sites",
-        "High-flow mulching to hold sloped Piedmont red clay",
-        "Direct owner-operator on site every day",
+        "Smart phased land clearing plans for 2 to 40+ acres",
+        "Keep your forest & big oaks while opening usable land",
+        "Excavator timber removal for 8\"+ trees on home sites",
+        "Josh walks your acreage first for a straight written quote",
     ],
-    "form_title": "Get a Free Acreage Clearing Estimate",
-    "form_sub": "Tell us where your acreage is in Gastonia or Gaston County and how many acres you want cleared.",
-    "notes_label": "Tell us about your tract & goals",
-    "notes_ph": "Total acreage, how many acres to clear, home site + pasture + trails, timber size...",
-    "trust_fourth": ("Multi-Acre Phased Plans", "Combine bare-dirt prep with woodland mulching"),
+    "form_title": "Get a Free Acreage Clearing Quote",
+    "form_sub": "Tell us where your land is in Gastonia or Gaston County. Josh will walk the acreage with you and give you a clear written quote.",
+    "notes_label": "Tell us about your acreage & plans",
+    "notes_ph": "Total acres, home site + pasture + trails, family or business use, timber size...",
+    "trust_fourth": ("Smart Zoned Clearing", "Protect your forest while clearing what you need"),
     "process_eyebrow": "HOW MULTI-ACRE CLEARING WORKS",
     "process_h2": "What Our Acreage Clearing Process Is",
     "process_intro": (
-        "Large tracts in Gaston County are rarely uniform from one boundary pin to the next. "
-        "We break acreage clearing into four practical steps so every acre gets the right finish."
+        "Big tracts in Gaston County are rarely the same from one end to the other. "
+        "Here is how we plan and clear multi-acre land cleanly."
     ),
     "steps": [
         (
-            "Full-Tract Walk & Zoning by Use",
-            "We walk or ride the tract with you in Gastonia to divide the acreage into zones: bare-earth building and barn sites, pasture reclamation areas, shaded hardwood buffers, and trail or driveway corridors.",
+            "Walk the Tract With Josh",
+            "Josh meets you on site wherever works best for you. Together you divide your land into clear zones: building sites, open pastures, shaded woods to keep, and driveway or trail routes.",
         ),
         (
-            "Per-Acre & Phase Written Proposal",
-            "You receive a clear written quote broken down by zone and acreage so you can clear everything at once or tackle Phase 1 (access road and home site) first.",
+            "Zone-by-Zone Written Quote",
+            "You get a straight written quote broken down by zone so you can clear everything at once or start with Phase 1 (your driveway and home site) first.",
         ),
         (
-            "Production Mulching & Excavator Clearing",
-            "We cut our own access in from the road, run high-flow tracked mulchers through underbrush and young pine stands, and use an excavator to remove and haul off trees 8 inches and wider in structural zones.",
+            "CAT Forestry Mulching & Heavy Clearing",
+            "Our compact track loader and CAT forestry mulcher cuts its own way in and clears brush and saplings, while our excavator removes 8-inch-plus trees and roots in your building zones.",
         ),
         (
-            "Acreage Walk-Through & Hand-Off",
-            "We walk the finished zones with you to confirm every boundary buffer, creek crossing, and building site matches our agreement.",
+            "Final Acreage Walk-Through",
+            "We walk the finished zones with you before loading up to make sure every buffer, creek edge, and building site matches what you asked for.",
         ),
     ],
     "process_after": (
-        "On multi-acre jobs around Gastonia, phasing the work lets your well driller, septic contractor, and home builder get started on the house site "
-        "while we continue opening up trails, pastures, and back woodland."
+        "Phasing your acreage clearing lets your builder start on the house site right away "
+        "while we open up your pastures, trails, and back woods."
     ),
     "areas_eyebrow": "GASTON COUNTY ACREAGE CLEARING",
     "areas_h2": "Where We Serve",
@@ -260,36 +259,36 @@ ACREAGE_CLEARING_DATA = {
     ),
     "where_we_serve_cards": lib.sub_pillar_wws_cards("land", "acreage-clearing", "Acreage Clearing"),
     "depth_eyebrow": "MULTI-ACRE LAND CLEARING FIELD GUIDE",
-    "depth_h2": "Smart Acreage Clearing for Gaston County Homesteads, Cutover Timber & Pastures",
-    "depth_prose_html": """            <h3>Why You Should Rarely Clear-Cut an Entire Tract</h3>
-            <p>The fastest way to overspend on a ten-acre or twenty-acre parcel in Gaston County is to hire a crew to bulldoze the entire tract down to bare red clay. Not only does full-tract stripping cost far more in haul-off and erosion control, it also destroys the mature white oaks, poplars, and hickories that give rural Piedmont land its shade, privacy, and resale value.</p>
-            <p>Instead, we help Gastonia acreage owners divide their land into practical zones during our initial walk-through:</p>
+    "depth_h2": "Smart Acreage Clearing & Site Prep for Gaston County Land",
+    "depth_prose_html": """            <h3>Why You Rarely Need to Strip an Entire Tract Bare</h3>
+            <p>The fastest way to overspend on ten or twenty acres in North Carolina is bulldozing the whole piece down to bare red clay. Stripping everything costs way more in debris removal and erosion work, and it wipes out the big oaks and hickories that give your land its beauty, shade, and privacy.</p>
+            <p>We believe in sustainable clearing and land preservation. During your walk with Josh, we help you split your acreage into simple zones so every acre works for your family or future business plans:</p>
             <ul>
-              <li><strong>Zone 1 &mdash; Structural Envelopes (Full Clearing &amp; Stumping):</strong> Your one-to-two-acre home site, detached shop or barn footprint, septic field, and main driveway corridor. Here we remove all brush and trees (using an excavator for timber 8 inches and wider), pull the root balls, and leave clean ground for your grading contractor.</li>
-              <li><strong>Zone 2 &mdash; Pasture &amp; Open Ground (Mulching &amp; Reclamation):</strong> Old fields or cutover pine flats where you want grass, livestock, orchards, or open views. We grind the saplings and thickets down to ground level so you can transition the land into mowable pasture.</li>
-              <li><strong>Zone 3 &mdash; Perimeter Buffers &amp; Woods (Selective Thinning):</strong> Road frontage and side boundaries where mulching out the thorny understory while keeping the mature tree canopy gives you a park-like buffer that blocks highway noise and neighbors&rsquo; views.</li>
+              <li><span class="ui-strong">Zone 1 &mdash; Building Sites &amp; Driveways (Full Clearing):</span> Your one-to-two-acre house spot, barn site, septic zone, and driveway. Here our services include full clearing and pulling root balls so your builder has solid ground.</li>
+              <li><span class="ui-strong">Zone 2 &mdash; Pastures &amp; Open Ground (Mulching):</span> Old fields or flat open land where you want grass, views, or grazing. Our CAT forestry mulcher grinds brush and saplings flush so you can keep it mowed easily.</li>
+              <li><span class="ui-strong">Zone 3 &mdash; Woods &amp; Borders (Understory Thinning):</span> Road frontage and forest edges where mulching thick brush while keeping your big trees gives you a clean, park-like woods you can walk and camp in.</li>
             </ul>
 
-            <h3>Reclaiming Cutover Timber Land Around Gastonia</h3>
-            <p>Many five-to-fifty-acre tracts sold around southwest Gastonia, Crowders Creek, and north toward Dallas and Stanley were timbered ten to twenty years ago and never replanted. Left to nature, cutover Piedmont land explodes into a nearly solid wall of volunteer loblolly pine, sweetgum, winged sumac, blackberry canes, and old logging slash. Often you cannot walk thirty feet off the road without hitting a wall of briars and hidden stump holes.</p>
-            <p>You do not need a pre-cleared road for us to open up a cutover tract. First, our tracked forestry mulcher cuts a clean exploratory trail from the road entrance to the high ground and back corners so you can actually see the topography you bought. Once you see where the ridge crests, rock outcrops, and spring heads sit, we lock in the exact placement for your driveway and building envelope.</p>
+            <h3>Opening Up Overgrown &amp; Cutover Timber Land</h3>
+            <p>Many five-to-fifty-acre tracts around southwest Gastonia, Crowders Creek, and north toward Dallas were cut for timber years ago and grew back thick with volunteer pines, sweetgum, and briars. Often you cannot even walk thirty feet off the road to see what you own.</p>
+            <p>You do not need a cleared road for us to start work. Our compact track loader cuts a clean walking trail from the road to your high spots and back corners first. Once you can see the ridges, creeks, and best oak trees, we lock in the right spot for your home site and driveway.</p>
 
-            <h3>Handling Heavy Timber 8 Inches and Wider vs. Sapling Thickets</h3>
-            <p>On rural acreage, tree diameter varies wildly between old fence rows, creek bottoms, and pine flats. Everything under 8 inches in diameter &mdash; dense pine thickets, sweetgum poles, cedar, and brush &mdash; is mulched in place by our high-flow tracked mulcher, turning the unwanted growth into a protective ground cover that keeps your soil from washing away.</p>
-            <p>Where your acreage clearing plan calls for removing <strong>trees 8 inches in diameter and wider</strong> &mdash; such as clearing mature pines off a two-acre house site or widening a farm road for concrete trucks &mdash; we bring in an excavator to fell the heavy trees, extract the root systems, and haul the logs off the property. All work is 100% mechanical with zero herbicides.</p>
+            <h3>Handling Saplings vs. Big Timber 8 Inches and Wider</h3>
+            <p>On big rural land, tree sizes change from one corner to the next. Everything under 8 inches wide &mdash; pine thickets, sweetgum poles, cedar, and thick brush &mdash; gets mulched right in place by our CAT forestry mulcher. That fresh wood mulch covers red clay slopes and helps stop erosion with zero burn piles.</p>
+            <p>Where your site preparation calls for removing <strong>trees 8 inches in diameter and wider</strong> &mdash; like clearing big pines off a future home site or concrete pad &mdash; we bring in an excavator to fell those trees, pull the root balls, and haul the logs off cleanly.</p>
 
-            <h3>One-Acre Erosion Rules, Creek Buffers &amp; Burn Bans on Large Tracts (Confirm Locally)</h3>
-            <p>Multi-acre projects in Gastonia and unincorporated Gaston County cross regulatory thresholds that small residential lots rarely touch. Always confirm specific requirements with the city or county before starting:</p>
+            <h3>One-Acre Erosion Rules, Creek Buffers &amp; Permits (Confirm Locally)</h3>
+            <p>Multi-acre jobs in Gastonia and Gaston County follow state and county rules. Always check local requirements with the city or county before clearing starts:</p>
             <ul>
-              <li><strong>NC One-Acre Sedimentation &amp; Erosion Control Plan:</strong> Under <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a> regulations, any project that disturbs one acre or more of bare earth (such as grubbing stumps and grading across more than an acre) requires an approved Erosion and Sedimentation Control Plan prior to land disturbance. Keeping surrounding acres in forestry-mulched ground cover while limiting bare-earth stump grubbing to your immediate building envelope often simplifies compliance &mdash; confirm with <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a> or the <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a>.</li>
-              <li><strong>Blue-Line Streams &amp; Catawba Basin Buffers:</strong> Many multi-acre tracts in Gaston County are crossed by intermittent or perennial creeks feeding Crowders Creek, Long Creek, Duharts Creek, or the South Fork Catawba River. Protected riparian buffers apply along regulated waterways and <a href="https://www.duke-energy.com/community/lakes/services" target="_blank" rel="noopener">Duke Energy Lake Services</a> shorelines.</li>
-              <li><strong>Avoiding Multi-Week Burn Piles:</strong> Burning ten acres of piled brush requires <a href="https://www.ncforestservice.gov/" target="_blank" rel="noopener">NC Forest Service</a> permits, ideal wind conditions, and constant tending to prevent escaped wildfire near Crowders Mountain or neighboring timber. Mulching in place and hauling heavy logs eliminates open burning completely.</li>
-              <li><strong>Underground Pipelines &amp; Utilities:</strong> Rural acreage near I-85 and US-321 occasionally carries gas transmission or fiber easements. Always call <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> before any excavation or stump work.</li>
+              <li><span class="ui-strong">One-Acre Erosion Plan:</span> Under <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a> rules, bare-dirt clearing over one acre requires an erosion plan before work starts. Keeping surrounding acres mulched while limiting bare-dirt stumping to your building zone often keeps things simpler &mdash; confirm with <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a> or the <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a>.</li>
+              <li><span class="ui-strong">Creek &amp; River Buffers:</span> Tracts crossed by Crowders Creek, Long Creek, Duharts Creek, or the South Fork Catawba River must follow stream buffer rules and <a href="https://www.duke-energy.com/community/lakes/services" target="_blank" rel="noopener">Duke Energy Lake Services</a> rules where they apply.</li>
+              <li><span class="ui-strong">No Multi-Week Burn Piles:</span> Burning ten acres of piled brush requires <a href="https://www.ncforestservice.gov/" target="_blank" rel="noopener">NC Forest Service</a> permits and brings wildfire risk. Mulching in place and hauling heavy logs skips burning altogether.</li>
+              <li><span class="ui-strong">Underground Lines:</span> Rural tracts near I-85 and US-321 can carry buried gas or fiber lines. Always call <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> before any stump work starts.</li>
             </ul>
 
-            <h3>What Is Included &mdash; and What We Do Not Do</h3>
-            <p>Our acreage clearing proposals cover our on-site tract walk, zone planning, equipment mobilization, 100% mechanical mulching and excavator tree removal per your written scope, and a final walk-through across the property.</p>
-            <p>We do not offer finish grading, house pad compaction, pond digging, or foundation excavation; we do not perform kudzu, vine, or invasive species eradication; and we never spray herbicides or chemicals. <strong>We clear your acreage cleanly and hand the building zones off to your grading contractor.</strong></p>""",
+            <h3>What Is Included in Your Acreage Clearing Quote</h3>
+            <p>Every written quote covers Josh walking your tract with you, zone planning, bringing our equipment on site, 100% mechanical mulching and heavy tree removal per your plan, and a final walk-through across your newly opened land.</p>
+            <p>We keep our services honest: we do not do finish grading, house pad compaction, pond digging, or foundation excavation; we do not offer kudzu or invasive species spray programs; and we never use herbicides. <strong>We clear your acreage cleanly and hand your building sites off ready for your builder.</strong></p>""",
     "figures": [
         (
             "ctl-mulcher-mountain-clearing",
@@ -557,9 +556,9 @@ DRIVEWAY_CLEARING_DATA = {
     "city_slug": "gastonia-nc",
     "silo_key": "land",
     "form_option": "Land Clearing",
-    "title": "Driveway & Access Road Clearing in Gastonia, NC | New Driveways & Access Lanes",
+    "title": "Driveway Clearing Gastonia NC | Access Roads & Brush Cutting",
     "meta_desc": (
-        "Driveway & access road clearing in Gastonia, NC for new home builds, rural acreage & private easements. "
+        "Driveway clearing, access road clearing & brush cutting in Gastonia, NC for home sites & rural lanes. "
         "Stumps pulled, canopy opened. Free estimates: (704) 397-3652."
     ),
     "og_image": "work-in-progress",
@@ -570,48 +569,48 @@ DRIVEWAY_CLEARING_DATA = {
         ("Driveway & Access Road Clearing in Gastonia, NC", "driveway-clearing-gastonia-nc"),
     ],
     "eyebrow": "NEW DRIVEWAYS, FARM LANES & ACCESS EASEMENTS",
-    "h1": "Driveway & Access Road Clearing in Gastonia, NC",
+    "h1": "Driveway Clearing Gastonia NC",
     "hero_lead": [
-        "Before a well driller, concrete truck, or lumber delivery can reach your home site in Gastonia, you need a wide, stump-free driveway corridor with enough overhead and side clearance for heavy trucks. We clear new residential driveways, long rural access roads, and private easement lanes across Gastonia and Gaston County.",
-        "Whether you are punching a 150-foot driveway through thick pines off Union Road, opening a quarter-mile farm road south of Chapel Grove, or reclaiming an overgrown shared easement near Dallas, we walk the route with you first and clear it to the exact width and finish your grader needs.",
+        "Before a well driller, concrete truck, or lumber delivery can reach your land in the Gastonia area, you need a wide, stump-free driveway with plenty of room for big trucks. We handle new driveway clearing, rural access roads, and brush cutting along overgrown lanes across Gastonia and Gaston County.",
+        "Because driveway clearing cost varies a lot depending on slope and how thickly wooded the route is, Josh walks the centerline with you first (a quick photo ahead of time helps, never required) and gives you a straight written quote.",
     ],
     "hero_checks": [
         "Root balls pulled completely out of the roadbed",
-        "Cleared wide & high enough for dump trucks & drill rigs",
-        "No pre-cleared path needed — we cut from the road in",
-        "100% mechanical clearing — ready for stone & grading",
+        "Wide & tall enough for concrete trucks & drill rigs",
+        "No pre-cleared gap needed — we cut from the road in",
+        "Josh walks your route first for an honest written quote",
     ],
-    "form_title": "Get a Free Driveway Clearing Estimate",
-    "form_sub": "Tell us where your property is in Gastonia and roughly how long the driveway or access road will be.",
-    "notes_label": "Driveway length, width & current cover",
-    "notes_ph": "Approx. length in feet, new cut through woods vs. widening an old lane, trees to remove...",
-    "trust_fourth": ("Solid Roadbed Prep", "Root balls extracted so gravel & concrete won't sink"),
+    "form_title": "Get a Free Driveway Clearing Quote",
+    "form_sub": "Tell us where your property is in the Gastonia area. Josh will walk the driveway route with you and give you a straight written quote.",
+    "notes_label": "Driveway length, slope & current woods",
+    "notes_ph": "Approx. length in feet, new cut through woods vs. widening an old lane, slope...",
+    "trust_fourth": ("Solid Roadbed Prep", "Root balls pulled so your driveway won't sink"),
     "process_eyebrow": "HOW DRIVEWAY CLEARING WORKS",
-    "process_h2": "What Our Driveway & Access Road Clearing Process Is",
+    "process_h2": "What Our Driveway Clearing Process Is",
     "process_intro": (
-        "A good driveway starts with the right route and a roadbed free of buried wood. "
-        "Here is how we clear driveways and access lanes in Gastonia."
+        "Every wooded driveway is different based on hills and tree thickness. "
+        "Here is how we clear a clean, lasting driveway path for you."
     ),
     "steps": [
         (
-            "Walk & Flag the Centerline",
-            "We walk the proposed driveway route with you in Gastonia from the road frontage to the building site, checking sight distance at the entrance, side slopes, drainage swales, and trees worth curving around.",
+            "Walk the Route With Josh",
+            "Josh meets you at your Gastonia road frontage wherever works best for you. Together you flag the route from the street to your home site, checking hills, sightlines, and big trees worth curving around.",
         ),
         (
-            "Written Corridor Quote",
-            "You get a firm written price for the agreed length and width (including shoulder ditch room and overhead canopy clearance), plus root-ball extraction and log haul-off.",
+            "Clear Written Quote",
+            "You get a straight written quote covering your length, width, shoulder brush cutting, stump removal, and log hauling.",
         ),
         (
-            "Mulching, Tree Removal & Stump Grubbing",
-            "Our tracked mulcher opens the initial corridor from the road ditch in, and our excavator takes down trees 8 inches and wider, digs every root ball out of the travel lane, and hauls off the timber.",
+            "Mulching, Tree Removal & Stumping",
+            "Our compact track loader and CAT forestry mulcher opens the path from the road in, while our excavator takes down trees 8 inches and wider, pulls root balls out of the lane, and hauls off logs.",
         ),
         (
-            "Final Corridor Walk & Grader Hand-Off",
-            "We walk the opened roadbed with you to confirm width, turning radius, and stump removal so your grading contractor can immediately cut ditches and lay stone.",
+            "Final Walk & Contractor Hand-Off",
+            "We walk the cleared roadbed with you so you can see the width and clean dirt, ready for your stone or grading contractors.",
         ),
     ],
     "process_after": (
-        "Most residential driveway corridors in Gastonia (100 to 500 feet long) are cleared and stumped in one to two working days."
+        "Most residential driveway clearing jobs in the Gastonia area (100 to 500 feet long) wrap up in one to two days."
     ),
     "areas_eyebrow": "GASTON COUNTY DRIVEWAY CLEARING",
     "areas_h2": "Where We Serve",
@@ -619,31 +618,31 @@ DRIVEWAY_CLEARING_DATA = {
         "See our main Gastonia land clearing page or check driveway and access road clearing in neighboring Gaston County towns."
     ),
     "where_we_serve_cards": lib.sub_pillar_wws_cards("land", "driveway-clearing", "Driveway & Access Road Clearing"),
-    "depth_eyebrow": "DRIVEWAY CORRIDOR FIELD GUIDE",
-    "depth_h2": "Clearing New Driveways & Rural Access Lanes in Gastonia Without Future Soft Spots",
-    "depth_prose_html": """            <h3>Why You Cannot Leave Stumps Under a Driveway</h3>
-            <p>The most common mistake on a new rural driveway in Gaston County is cutting the trees flush with the dirt, spreading gravel on top, and calling it a road. That works for about two winters. As soon as the buried pine or sweetgum stumps start rotting beneath the stone base, Piedmont red clay saturates into the void and the first heavy delivery truck punches deep ruts right through your driveway.</p>
-            <p>When we clear a new driveway or permanent access road in Gastonia, we clear it for structural longevity. Underbrush and saplings along the outer shoulders can be forestry mulched to hold the side banks, but across the actual travel lane and ditch line, we use an excavator to uproot trees 8 inches and wider and dig out the entire root ball. Leaving a wood-free clay subgrade means your grading contractor can crown the roadbed and compact stone once instead of fixing sinkholes every spring.</p>
+    "depth_eyebrow": "DRIVEWAY CLEARING FIELD GUIDE",
+    "depth_h2": "Clearing New Driveways & Wooded Lanes in the Gastonia Area",
+    "depth_prose_html": """            <h3>Why You Cannot Leave Stumps Under a New Driveway</h3>
+            <p>The biggest mistake on a new rural driveway in Gaston County is cutting trees off flat, dumping stone on top, and calling it done. That holds up for about two winters. Once buried pine or sweetgum stumps start to rot under the rock, red clay turns soft and the first heavy delivery truck sinks deep ruts right through your driveway.</p>
+            <p>When we handle driveway clearing services while serving Gastonia, we build it to last. Brush and saplings along the outer banks get mulched with our CAT forestry mulcher to help stop erosion. Across the main travel lane, our excavator removes trees 8 inches and wider, pulls out the full root balls, and handles debris removal and log hauling so your next contractors have solid clay to work on.</p>
 
-            <h3>How Wide Should You Clear a New Driveway Corridor?</h3>
-            <p>A finished residential driveway surface in Gastonia is often ten to twelve feet wide, but clearing only twelve feet through the woods is never enough during construction. Concrete mixers, well-drilling rigs, truss trailers, and fire apparatus need side room for mirrors, ditching, and curves, plus fourteen feet or more of vertical canopy clearance so overhanging oak limbs do not rip exhaust stacks or cab roofs.</p>
-            <p>On most wooded parcels off Robinson Road, New Hope Road, and out toward Crowders Creek, we recommend clearing an eighteen-to-twenty-four-foot corridor: twelve feet for the roadbed plus three to six feet on each side for drainage swales, sunlight (so red clay dries out after rain), and utility trenching.</p>
+            <h3>How Wide Should You Clear a New Driveway?</h3>
+            <p>A finished home driveway is usually ten to twelve feet wide, but clearing only twelve feet through thick woods is too tight for building. Concrete trucks, well rigs, and delivery trailers need extra room on both sides plus plenty of overhead clearance so low limbs do not scratch trucks.</p>
+            <p>On most wooded lots off Robinson Road, New Hope Road, and out toward Crowders Creek, we suggest clearing an eighteen-to-twenty-four-foot path. That gives you room for the drive, side ditches, utility lines, and sunlight so red clay dries out fast after rain.</p>
 
-            <h3>Widening &amp; Reclaiming Overgrown Farm Lanes and Easements</h3>
-            <p>Not every driveway job is a brand-new cut through virgin timber. Across Gaston County, hundreds of existing gravel drives, shared private easements, and old logging roads have slowly narrowed over the years as sweetgum limbs, privet hedges, and briars lean inward from both sides. Eventually, brush scratches the paint on every truck that drives in, sunlight cannot reach the gravel, and mud holes never dry out.</p>
-            <p>For overgrown existing driveways and private access easements, our tracked forestry mulcher works down both shoulders &mdash; grinding back the encroaching brush and sapling wall four to eight feet on each side and opening the canopy without disturbing your existing gravel base.</p>
+            <h3>Widening Overgrown Farm Lanes, Pastures &amp; Easements</h3>
+            <p>Not every job is a brand-new cut through deep timber. Plenty of gravel drives, shared lanes, and roads along overgrown pastures across the Gastonia area slowly shrink as sweetgum limbs and briars lean in from both sides. Brush starts scratching truck paint and mud holes never dry out.</p>
+            <p>For overgrown lanes and private easements, our compact track loader and CAT forestry mulcher runs down both shoulders for clean brush cutting &mdash; pushing the brush back four to eight feet on each side without tearing up your existing gravel.</p>
 
-            <h3>Sight Distance, Culverts &amp; Utility Rules at the Road Entrance (Confirm Locally)</h3>
-            <p>Where your new driveway meets a public street in Gastonia or a state road in Gaston County, several local rules come into play. Always confirm requirements with the city, county, or NCDOT before work starts:</p>
+            <h3>Sightlines, Road Rules &amp; Utility Checks (Confirm Locally)</h3>
+            <p>Where your driveway meets a street in Gastonia or a state road in Gaston County, check local rules with the city, county, or NCDOT before work begins:</p>
             <ul>
-              <li><strong>Driveway Permits &amp; Sight Distance:</strong> Connecting a new driveway to a City of Gastonia street requires approval from the <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a>, while state-maintained secondary roads in <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a> fall under NCDOT driveway and culvert rules. Clearing brush along the road frontage to provide safe left-and-right sight distance is often step one.</li>
-              <li><strong>Ditches &amp; Stream Crossings:</strong> Roadside ditches usually require a properly sized driveway culvert installed by your grading contractor. If your access road crosses a blue-line creek or South Fork tributary, stream buffer rules under <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a> apply.</li>
-              <li><strong>Roadside Utility Lines:</strong> Water mains, gas lines, and buried fiber almost always run parallel to the road ditch right where your driveway entrance starts. Always call <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> before we dig out entrance stumps.</li>
+              <li><span class="ui-strong">Driveway Permits &amp; Sight Distance:</span> Connecting to a city street goes through the <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a>, while county secondary roads in <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a> follow NCDOT driveway rules. Clearing roadside brush so you can see oncoming traffic clearly is often step one.</li>
+              <li><span class="ui-strong">Ditches &amp; Creek Crossings:</span> Roadside ditches usually need a culvert pipe placed by your grading crew. If your lane crosses a creek, stream buffers under <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a> apply.</li>
+              <li><span class="ui-strong">Roadside Utilities:</span> Water, gas, and fiber lines usually run right along the road ditch. Always call <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> before pulling stumps near the entrance.</li>
             </ul>
 
-            <h3>What Is Included &mdash; and What We Do Not Do</h3>
-            <p>Our driveway clearing quote covers walking and flagging the route with you, cutting in from the road (no pre-cleared gap required), mulching shoulder brush, excavating and hauling off trees 8 inches and wider, pulling root balls from the roadbed, and a final walk-through.</p>
-            <p>We do not perform roadbed grading, ditch cutting, culvert pipe installation, gravel hauling/spreading, or asphalt/concrete paving; and we never apply herbicides. <strong>We clear and stump the corridor cleanly, then hand it off to your grading or paving contractor.</strong></p>""",
+            <h3>What Is Included in Your Driveway Clearing Quote</h3>
+            <p>Every written quote covers Josh walking and flagging the route with you, cutting in from the road, mulching shoulder brush, removing and hauling trees 8 inches and wider, pulling root balls from the drive lane, and a final walk-through. Cost depends on length, slope, and tree density, which is why we always walk it first.</p>
+            <p>We keep our scope honest: we do not grade roadbeds, put in culverts, haul gravel, or pave driveways; and we never use herbicides. <strong>We clear and stump your driveway path cleanly, then hand it off ready for your grading or stone contractors.</strong></p>""",
     "figures": [
         (
             "ctl-mulcher-cleared-lot-excavator",
