@@ -12,10 +12,10 @@ OVERGROWN_LOT_CLEANUP_DATA = {
     "city_slug": "gastonia-nc",
     "silo_key": "brush",
     "form_option": "Brush Clearing",
-    "title": "Overgrown Lot Cleanup in Gastonia, NC | Neglected Lots & Overgrown Yards",
+    "title": "Overgrown Lot Cleanup Gastonia NC | Brush & Property Cleanups",
     "meta_desc": (
-        "Overgrown lot cleanup & vacant lot clear out in Gastonia, NC. "
-        "Reclaim neglected yards, infill parcels & code-notice lots fast. Free estimates: (704) 397-3652."
+        "Overgrown lot cleanup & property cleanups in Gastonia, NC. "
+        "Fast CAT forestry mulching for thick brush & saplings. Free estimates: (704) 397-3652."
     ),
     "og_image": "before-land-clearing",
     "hero_image": "before-land-clearing",
@@ -25,48 +25,48 @@ OVERGROWN_LOT_CLEANUP_DATA = {
         ("Overgrown Lot Cleanup in Gastonia, NC", "overgrown-lot-cleanup-gastonia-nc"),
     ],
     "eyebrow": "VACANT LOTS, NEGLECTED YARDS & OVERGROWN PARCELS",
-    "h1": "Overgrown Lot Cleanup in Gastonia, NC",
+    "h1": "Overgrown Lot Cleanup Gastonia NC",
     "hero_lead": [
-        "When a vacant lot, inherited house parcel, or neglected backyard in Gastonia sits untended for a few seasons, Piedmont heat and rain turn it into a head-high jungle of briars, pokeweed, sweetgum sprouts, privet, and downed limbs. Before long, neighbors complain, code enforcement sends a letter, or prospective buyers refuse to step out of their car.",
-        "We provide fast, complete overgrown lot cleanup and clear-out service across Gastonia, NC — walking the parcel with you first to spot hidden fences, utilities, and keeper trees, then cutting and mulching the entire mess down to a clean, walkable finish.",
+        "When a lot or backyard in Gastonia, North Carolina sits untouched for a couple of summers, thick brush, volunteer saplings, and tangled vines take over fast. Most landowners are surprised by how much our compact track loader and CAT forestry mulcher can clear in a single day — faster, flatter, and cleaner than standard bush hogging.",
+        "We listen closely to what you actually want done with your property and deliver clean, professional results. Josh comes out to walk the lot with you (a quick photo ahead of time helps, though it is never required), lets you call the shots on where to meet and what stays, and gives you a straight written quote.",
     ],
     "hero_checks": [
-        "Turns unwalkable lots into clean, show-ready ground in 1–2 days",
-        "Resolves City of Gastonia overgrowth & nuisance notices fast",
-        "Hidden wire, meters, cleanouts & fences located before cutting",
+        "Clean, professional property cleanups in 1–2 days",
+        "Faster and more thorough than standard bush hogging",
+        "Josh walks your lot first to spot fences, meters & keeper trees",
         "100% mechanical cutting & mulching — no burn piles or chemicals",
     ],
     "form_title": "Get a Free Overgrown Lot Cleanup Estimate",
-    "form_sub": "Tell us where the overgrown lot or yard is in Gastonia. The operator will walk it with you and give you a firm written price.",
+    "form_sub": "Tell us where your lot is in Gastonia. Josh will meet you on site and give you a straight written quote.",
     "notes_label": "Tell us about the overgrown lot",
-    "notes_ph": "Vacant infill lot, overgrown backyard, code notice, preparing to sell, approximate lot size...",
+    "notes_ph": "Vacant lot, overgrown backyard, brush along the fence, approximate lot size...",
     "trust_fourth": ("One-Day Lot Reset", "Most city lots cleared & walkable in a single day"),
-    "process_eyebrow": "HOW OVERGROWN LOT CLEAR OUT WORKS",
+    "process_eyebrow": "HOW OVERGROWN LOT CLEANUPS WORK",
     "process_h2": "What Our Overgrown Lot Cleanup Process Is",
     "process_intro": (
-        "Overgrown city and suburban lots often hide old fences, concrete rubble, or utility risers under the weeds. "
-        "Our four-step process clears the lot safely."
+        "Overgrown lots often hide old wire fences, water meters, or rubble under the brush. "
+        "Here is how we clear your property safely and cleanly."
     ),
     "steps": [
         (
-            "On-Site Hazard & Boundary Walk",
-            "We meet you at the parcel in Gastonia to check corner pins, spot water meters, septic lids, old wire fences, or scrap metal hidden in the weeds, and flag any shade trees to keep.",
+            "Walk the Lot With Josh",
+            "Josh meets you at your Gastonia property wherever works best for you. You can send a photo ahead of time if it helps us get our bearings, though it is never required. Together you spot fences, meters, and big trees you want to keep.",
         ),
         (
-            "Flat Written Cleanup Price",
-            "You receive one firm written price to clear out the overgrowth across the lot, plus optional line items if you also need 8-inch-plus trees or stumps removed.",
+            "Straight Written Quote",
+            "You get one clear written quote for your lot cleanup. If you also need trees 8 inches or wider taken out, we price that clearly up front too.",
         ),
         (
-            "Mechanical Brush & Sapling Mulching",
-            "Our compact tracked mulcher cuts in from the street or alley, grinding tall weeds, briar thickets, saplings, and fallen branches into a neat, ground-level mulch layer.",
+            "CAT Forestry Mulching & Brush Cutting",
+            "Our compact track loader and CAT forestry mulcher cuts right in from the street or yard. It grinds tall weeds, briars, and saplings flat into neat wood mulch on the spot.",
         ),
         (
-            "Final Walk-Through & Inspection",
-            "We walk the freshly opened lot with you (or send photos if you are an out-of-town owner) so you can see the clean boundaries and curb appeal.",
+            "Final Walk-Through",
+            "We walk the open lot with you when we finish (or text photos if you live out of town) so you can see the clean lines and easy-to-mow ground.",
         ),
     ],
     "process_after": (
-        "Most quarter-acre to one-acre overgrown lots inside Gastonia city limits are completely cleared out in a single working day."
+        "Most quarter-acre to one-acre overgrown lot cleanups in Gastonia wrap up in a single day."
     ),
     "areas_eyebrow": "GASTON COUNTY OVERGROWN LOT CLEANUP",
     "areas_h2": "Where We Serve",
@@ -74,37 +74,37 @@ OVERGROWN_LOT_CLEANUP_DATA = {
         "Return to our main Gastonia brush clearing guide or view overgrown lot cleanup across neighboring Gaston County towns."
     ),
     "where_we_serve_cards": lib.sub_pillar_wws_cards("brush", "overgrown-lot-cleanup", "Overgrown Lot Cleanup"),
-    "depth_eyebrow": "OVERGROWN LOT CLEAR OUT FIELD GUIDE",
-    "depth_h2": "Resetting Neglected Lots, Inherited Properties & Overgrown Yards in Gastonia",
-    "depth_prose_html": """            <h3>Why Landscape Crews Walk Away From Severely Overgrown Lots</h3>
-            <p>Once a Gastonia lot goes more than a year or two without mowing, standard lawn care crews cannot touch it. Beneath the six-foot dogfennel and Johnson grass sits a woody understory of thumb-thick blackberry canes, greenbrier vines, sumac, privet, and two-to-six-inch sweetgum and pine saplings. Commercial zero-turn mowers and string trimmers simply bog down, snap belts, or leave ankle-breaking stobs sticking up everywhere.</p>
-            <p>Our overgrown lot clear-out service bridges the gap between a lawn crew and a heavy excavation company. Using compact, low-ground-pressure tracked forestry mulchers and heavy rotary cutters, we walk right through eight-foot briar walls and dense sapling thickets, shredding both the tall weeds and the woody stems down to ground level in one pass.</p>
+    "depth_eyebrow": "OVERGROWN LOT CLEANUP FIELD GUIDE",
+    "depth_h2": "Clean, Professional Property Cleanups Across Gastonia, North Carolina",
+    "depth_prose_html": """            <h3>Why Our CAT Forestry Mulcher Does More Than Most Landowners Expect</h3>
+            <p>Once a property in Gastonia, North Carolina goes a couple of summers without regular mowing, a standard lawn crew cannot touch it. Tall weeds hide thick blackberry canes, tangled vines, and woody saplings up to six inches wide. Push a regular mower into that mess and you bend blades or leave sharp stubs all over the yard.</p>
+            <p>Most landowners do not realize how capable a compact track loader with a CAT forestry mulcher really is. We can clear out thick brush, small trees, and heavy overgrowth much faster than a bush hogging crew. We leave the ground flatter, cleaner, and covered in neat wood mulch that helps stop erosion. You get clean, professional results without burn piles or dump trucks tearing up your street.</p>
 
-            <h3>Four Common Overgrown Lot Scenarios We Handle in Gastonia</h3>
-            <p>Every week we help property owners across Gastonia &mdash; from Loray, Highland, and York Chester to Garrison Boulevard, Robinwood, and Union Road &mdash; reclaim lots for four main reasons:</p>
+            <h3>Property Cleanups Built Around What You Actually Need</h3>
+            <p>We take the time to listen to what you want for your land across Gastonia &mdash; from Loray, Highland, and York Chester to Garrison Boulevard, Robinwood, and Union Road. Here are four common property cleanups we handle every week:</p>
             <ul>
-              <li><strong>Pre-Listing Real Estate &amp; Infill Lot Clear Outs:</strong> Nobody pays top dollar for a buildable lot they can only view from the asphalt road. Clearing out the underbrush and briars while leaving the best mature oaks standing lets buyers walk the parcel, see the topography, and picture their house on the land.</li>
-              <li><strong>Inherited, Estate &amp; Rental Property Turnarounds:</strong> When a family home or rental house sits vacant during probate or renovations, the yard and back fence line can get swallowed by brush in a single summer. We reset the entire lot so roofers, painters, and appraisers can work around the house.</li>
-              <li><strong>City of Gastonia Code &amp; Nuisance Notices:</strong> If you receive an overgrowth notice from the city for tall weeds, briars encroaching on a sidewalk or alley, or storm limbs piled on a vacant parcel, we can get a machine on site quickly and mulch the lot down to clean compliance without hauling or burning.</li>
-              <li><strong>Reclaiming Your Own Deep Backyard:</strong> Many Gastonia lots are deeper than the fenced lawn area. If the back hundred feet of your property behind the shed has turned into a snake-and-briar thicket, we clear it back to the rear survey pins so you get the full lot you pay taxes on.</li>
+              <li><span class="ui-strong">Backyard &amp; Yard Cleanup:</span> Many Gastonia lots go much deeper than the fenced grass. We clear out the tangled brush behind your yard so you can walk your full lot, invite family over, and keep up with easy mowing later.</li>
+              <li><span class="ui-strong">Vacant &amp; Buildable Lot Cleanups:</span> People want to see the lay of the land before they build or sell. We clear the thick brush while keeping the big shade trees that make a lot look great.</li>
+              <li><span class="ui-strong">Inherited &amp; Rental Property Cleanups:</span> When a family place sits empty for a season or two, overgrowth moves in fast. We reset the lot cleanly so you can plan your next step without stress.</li>
+              <li><span class="ui-strong">City Notice &amp; Perimeter Maintenance:</span> If tall brush is creeping over a fence, alley, or sidewalk, we knock it down flat in a single day so your property stays neat and easy to maintain.</li>
             </ul>
 
-            <h3>Dealing With Hidden Junk, Old Fences &amp; 8&Prime;+ Volunteer Trees</h3>
-            <p>Vacant and neglected lots inside older Gastonia mill villages and along highway corridors often hide things in the tall brush: collapsed chain-link fences, concrete blocks, old tires, clotheslines, or forgotten utility pedestals. Because our operator walks the lot ahead of the cutter drum and works methodically inward from the clean edge, we expose and avoid non-vegetative debris rather than flinging it across the neighborhood.</p>
-            <p>If your overgrown lot cleanup also requires taking down larger volunteer trees <strong>8 inches in diameter and wider</strong> &mdash; such as big pines leaning toward a house or dead hardwoods along the property line &mdash; we bring in an excavator to remove those trees, pull the root balls if you are preparing to build, and haul the logs off.</p>
+            <h3>Spotting Hidden Obstacles &amp; Trees 8 Inches and Wider</h3>
+            <p>Older lots in Gastonia and Gaston County often hide surprises in the tall brush. Old wire fencing, concrete blocks, clotheslines, or water meter boxes can sit buried under the vines. That is why Josh walks the lot with you first and we work carefully from the clean edge inward.</p>
+            <p>If your cleanup also has larger volunteer trees <strong>8 inches in diameter and wider</strong> that need to come out, we handle those differently. Instead of grinding huge trunks from the top, we either leave mature hardwoods standing for shade or bring in an excavator for heavy tree removal and haul-off.</p>
 
-            <h3>City Nuisance Rules, Burn Restrictions &amp; NC 811 (Confirm Locally)</h3>
-            <p>Clearing an overgrown parcel inside Gastonia involves several practical city and county rules. Always confirm specific requirements with the city or county before work starts:</p>
+            <h3>Local Gastonia Rules, Burn Limits &amp; Utility Checks (Confirm Locally)</h3>
+            <p>Cleaning up an overgrown lot in Gastonia, North Carolina is much simpler when you skip open burning. Always double-check local rules for your specific lot before work starts:</p>
             <ul>
-              <li><strong>City Overgrowth &amp; Nuisance Standards:</strong> Under <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a> code enforcement rules, uncontrolled weeds, brush, and debris on developed or vacant residential lots must be abated within the notice window. Mechanical mulching shreds the brush flat on site so there are no brush piles left violating city code.</li>
-              <li><strong>No Open Burning on City Lots:</strong> Burning brush piles on infill lots inside Gastonia is prohibited, and unincorporated <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a> parcels must follow air-quality and <a href="https://www.ncforestservice.gov/" target="_blank" rel="noopener">NC Forest Service</a> burn rules. Mulching in place avoids smoke and fire risk altogether.</li>
-              <li><strong>Erosion &amp; Creek Buffers:</strong> Leaving a shredded mulch layer on the lot instead of scraping bare red clay prevents mud from washing onto city streets or into regulated streams under <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a> rules.</li>
-              <li><strong>Utility Pedestals &amp; NC 811:</strong> Overgrown front corners often hide telecom pedestals, water meter boxes, and guy wires. Always call <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> if any stump digging is planned.</li>
+              <li><span class="ui-strong">City Overgrowth Rules:</span> Inside <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a> limits, tall weeds and heavy brush on vacant or residential lots can bring city notices. Mulching shreds everything flat on site with zero brush piles left behind.</li>
+              <li><span class="ui-strong">No Open Burning on City Lots:</span> Open burning is restricted inside city limits and follows <a href="https://www.ncforestservice.gov/" target="_blank" rel="noopener">NC Forest Service</a> rules in <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a>. Mechanical mulching skips fire and smoke altogether.</li>
+              <li><span class="ui-strong">Protecting Soil &amp; Creeks:</span> Leaving wood mulch on top of red clay keeps mud out of the street and away from creeks under <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a> rules.</li>
+              <li><span class="ui-strong">Utility Checks:</span> Overgrown corners can hide meter boxes and utility lines. Call <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> before any digging or stump work.</li>
             </ul>
 
             <h3>What Is Included &mdash; and What We Do Not Do</h3>
-            <p>Your written overgrown lot cleanup quote covers our pre-work hazard walk, equipment mobilization (no pre-cleared gate path required), 100% mechanical cutting and mulching of all brush, weeds, and saplings under 8 inches across the agreed area, and a final inspection walk.</p>
-            <p>Please note what we do not offer: we do not haul off household trash, tires, or demolition debris; we do not perform finish grading or lawn seeding; we do not offer kudzu, vine, or invasive species eradication programs; and we never apply herbicides or chemical sprays. Everything is 100% mechanical brush and tree clearing.</p>""",
+            <p>Every overgrown lot cleanup quote includes Josh walking the lot with you, flagging keeper trees, bringing our compact track loader on site (no pre-cleared gate path needed), and <strong>100% mechanical cutting and mulching</strong> of agreed brush and saplings under 8 inches. When we finish, we walk the open property with you to make sure it meets your expectations.</p>
+            <p>We keep our scope plain and honest. We do not haul household trash or demolition debris, we do not offer weekly lawn cutting or finish grading, we do not run kudzu or invasive species spray programs, and we never use herbicides. We give you a clean, mulched slate so regular mowing and property maintenance is easy going forward.</p>""",
     "figures": [
         (
             "forestry-mulcher-active",
@@ -117,10 +117,10 @@ OVERGROWN_LOT_CLEANUP_DATA = {
             "FIELD PHOTO · Same style of lot after mechanical mulching — open, clean, and walkable.",
         ),
     ],
-    "callout_title": "Need an overgrown Gastonia lot cleared out fast?",
+    "callout_title": "Need an overgrown Gastonia lot cleared out cleanly?",
     "callout_text": (
-        "Whether you are getting ready to list a parcel, cleaning up an estate lot, or answering a city notice, "
-        "call (704) 397-3652 and we will walk it with you."
+        "Call (704) 397-3652 and Josh will meet you on site to walk the lot, listen to what you need, "
+        "and give you a straight written quote."
     ),
     "why_eyebrow": "WHY LOT OWNERS & REALTORS CALL US",
     "why_h2": "Why Choose Us for Overgrown Lot Cleanup in Gastonia",

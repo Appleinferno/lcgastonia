@@ -190,10 +190,10 @@ PASTURE_CLEARING_DATA = {
     "city_slug": "gastonia-nc",
     "silo_key": "forestry",
     "form_option": "Forestry Mulching",
-    "title": "Pasture & Field Reclamation in Gastonia, NC | Overgrown Fields & Pastures",
+    "title": "Field Clearing Gastonia NC | Pasture Reclamation & Mulching",
     "meta_desc": (
-        "Pasture clearing & overgrown field reclamation in Gastonia and Gaston County, NC. "
-        "Reclaim encroached fields without losing topsoil. Free estimates: (704) 397-3652."
+        "Field clearing & pasture reclamation in Gastonia and Gaston County, NC. "
+        "Fair rates on flat pastures without losing topsoil. Free estimates: (704) 397-3652."
     ),
     "og_image": "ctl-mulcher-mountain-clearing",
     "hero_image": "ctl-mulcher-mountain-clearing",
@@ -203,48 +203,49 @@ PASTURE_CLEARING_DATA = {
         ("Pasture & Field Reclamation in Gastonia, NC", "pasture-clearing-gastonia-nc"),
     ],
     "eyebrow": "OVERGROWN PASTURES, PADDOCKS & OLD FARM FIELDS",
-    "h1": "Pasture & Field Reclamation in Gastonia, NC",
+    "h1": "Field Clearing Gastonia NC",
     "hero_lead": [
-        "Across rural Gastonia and Gaston County — south toward Chapel Grove and Crowders Creek, north toward Dallas and Pasour Mountain, and west toward Bessemer City — hundreds of acres of once-clean fescue pasture and hay ground have been slowly swallowed by sweetgum sprouts, loblolly pine saplings, eastern red cedar, sumac, and blackberry thickets.",
-        "When an old field has grown too thick and woody for a tractor and bush hog, our tracked forestry mulching and mechanical clearing crew reclaims your pasture back to its original fence lines without scraping away the dark topsoil you need to grow grass.",
+        "We actually cut our teeth on pasture and field clearing around Gastonia and Gaston County, North Carolina. Over the years we have reclaimed plenty of overgrown fields from Chapel Grove and Crowders Creek out toward Dallas, Pasour Mountain, and Bessemer City.",
+        "When volunteer pines, sweetgum saplings, cedar, and briars get too thick for a tractor and bush hog, our compact track loader and CAT forestry mulcher clears the land cleanly while keeping your good topsoil right where it belongs. Especially on flatter or gently rolling pastures, we can offer a very fair rate — call Josh for a free on-site walk-through and quote.",
     ],
     "hero_checks": [
-        "Topsoil stays on your field — never bladed into dirt piles",
-        "Encroaching pine, sweetgum, cedar & briars mulched flush",
-        "Overgrown perimeter fence rows opened back up",
-        "Excavator & haul-off available for 8\"+ field trees",
+        "We cut our teeth on pastures — fair rates on flat fields",
+        "Your good topsoil stays on the land, never pushed into piles",
+        "Faster and flatter finish than standard bush hogging",
+        "Josh walks the field with you for a straight written quote",
     ],
-    "form_title": "Get a Free Pasture Reclamation Estimate",
-    "form_sub": "Tell us where your pasture or old field is in Gastonia or Gaston County. We will walk the field with you and give you a firm written price.",
+    "form_title": "Get a Free Field & Pasture Clearing Quote",
+    "form_sub": "Tell us about your pasture or old field in Gastonia or Gaston County. Josh will walk the land with you and give you a fair written quote.",
     "notes_label": "Tell us about the field or pasture",
-    "notes_ph": "Approx. acres, years since last mowed, pine/sweetgum size, livestock or hay plans, fence lines...",
-    "trust_fourth": ("Topsoil-Preserving Method", "Mulch decomposes into organic matter for grass"),
-    "process_eyebrow": "HOW PASTURE RECLAMATION WORKS",
-    "process_h2": "What Our Pasture & Field Reclamation Process Is",
+    "notes_ph": "Approx. acres, flat or hilly, years since last mowed, fence lines, how you want to use the land...",
+    "trust_fourth": ("Fair Rates on Pastures", "We cut our teeth on Gaston County fields"),
+    "process_eyebrow": "HOW FIELD & PASTURE CLEARING WORKS",
+    "process_h2": "What Our Field & Pasture Clearing Process Is",
     "process_intro": (
-        "Taking back a neglected Gaston County pasture takes four straightforward steps."
+        "Taking back an overgrown Gaston County field does not have to be complicated. "
+        "Here is how we get your land open and usable again."
     ),
     "steps": [
         (
-            "Walk the Field & Old Fence Lines",
-            "We walk the overgrown field with you in Gastonia to spot buried wire fencing, old farm equipment, creek crossings, and large shade oaks you want kept for livestock.",
+            "Walk the Field With Josh",
+            "Josh meets you on site wherever works best for you (a quick photo beforehand helps, though it is never required). Together you check old fence wire, creek crossings, and shade trees you want to keep.",
         ),
         (
-            "Written Per-Acre or Field Price",
-            "You get a clear written quote for mulching the encroaching saplings and thickets, plus separate options if you want 8-inch-plus trees or stumps dug out.",
+            "Fair Written Quote",
+            "You get a clear written quote for your field clearing services. Flat and gently rolling pastures are right in our wheelhouse, and we price any 8-inch-plus trees or stumps separately if needed.",
         ),
         (
-            "High-Flow Mulching & Edge Push-Back",
-            "Our tracked mulcher grinds the volunteer pines, sweetgums, cedars, and briars down to ground level across the field and pushes the encroaching tree line back to your fence.",
+            "CAT Forestry Mulching & Edge Push-Back",
+            "Our compact track loader and CAT forestry mulcher grinds volunteer pines, sweetgum, cedars, and briars down flat and pushes the encroaching wood line back to your fence.",
         ),
         (
             "Final Field Walk-Through",
-            "We walk the reclaimed acreage with you so you can inspect the ground finish and plan your follow-up bush hogging, seeding, or fencing.",
+            "We walk the open field with you when we finish so you can see the clean, flat ground and plan your follow-up mowing, seeding, or fencing.",
         ),
     ],
     "process_after": (
-        "Once the woody saplings and briar walls are mulched down to the soil surface and the fine wood fibers weather in, "
-        "you can keep the field open with routine tractor rotary mowing."
+        "Once we mulch the woody saplings and briars down flat to the dirt, "
+        "you can easily keep the field open with normal tractor mowing."
     ),
     "areas_eyebrow": "GASTON COUNTY PASTURE RECLAMATION",
     "areas_h2": "Where We Serve",
@@ -252,38 +253,38 @@ PASTURE_CLEARING_DATA = {
         "View our main Gastonia forestry mulching guide or explore pasture and field reclamation in neighboring Gaston County towns."
     ),
     "where_we_serve_cards": lib.sub_pillar_wws_cards("forestry", "pasture-clearing", "Pasture & Field Reclamation"),
-    "depth_eyebrow": "GASTON COUNTY PASTURE RECLAMATION GUIDE",
-    "depth_h2": "Taking Back Overgrown Fields & Livestock Pastures Around Gastonia",
-    "depth_prose_html": """            <h3>How a Gaston County Pasture Gets Lost to the Woods</h3>
-            <p>If you stop bush hogging a Piedmont pasture for just three to five years, the surrounding tree line marches inward fast. Windblown loblolly pine seeds and sweetgum burrs sprout by the thousands in the sunny grass; birds drop eastern red cedar, privet, and autumn olive seeds along every fence post; and thorny blackberry and greenbrier canes arch over the old woven wire. By year five or six, the saplings are three to six inches thick at the base &mdash; far too heavy for a farm tractor&rsquo;s rotary cutter or PTO driveline to survive.</p>
-            <p>At that stage, landowners often think their only option is hiring a bulldozer to push the whole field into giant dirt-and-brush windrows. The problem is that a dozer blade scrapes off the top four to six inches of fertile organic topsoil and leaves you with slick, acidic red-clay subsoil that takes years of lime and fertilizer just to grow thin fescue again.</p>
+    "depth_eyebrow": "GASTON COUNTY FIELD & PASTURE CLEARING GUIDE",
+    "depth_h2": "Fair Rates & Clean Results for Overgrown Pastures Around Gastonia",
+    "depth_prose_html": """            <h3>Why Pastures Are Right in Our Wheelhouse</h3>
+            <p>If a pasture in North Carolina goes three to five years without mowing, the woods move in fast. Volunteer pines and sweetgums sprout in the grass, cedars pop up along every fence post, and briars crawl over the wire. Before long, the saplings are three to six inches thick and too heavy for a regular farm tractor and bush hog.</p>
+            <p>Pasture clearing is actually where we cut our teeth. We have cleared a lot of fields across Gastonia and Gaston County over the years. If your field is flat or gently rolling, our compact track loader and CAT forestry mulcher moves through it quickly &mdash; which means we can give you a very fair quote. You do not need a bulldozer scraping off your dark topsoil and leaving bare red clay behind.</p>
 
-            <h3>Why Forestry Mulching Saves Your Pasture Topsoil</h3>
-            <p>Forestry mulching reclaims neglected fields from the top down without turning the soil profile upside down. Our high-flow tracked mulcher cuts and shreds the standing pines, sweetgums, cedars, and briar thickets right in place, grinding the stems flush with the dirt and spreading a fine layer of wood mulch across the field.</p>
-            <p>Every ounce of your existing topsoil stays exactly where it belongs, and the shredded wood blanket protects sloped ground from washing out during hard summer thunderstorms while decomposing into humus over the following seasons. Where mature white oaks or hickories stand out in the middle of the pasture, we mulch cleanly around their drip lines so your cattle, horses, or goats keep their summer shade.</p>
+            <h3>Why Forestry Mulching Saves Your Field &amp; Topsoil</h3>
+            <p>Our field clearing services work from the top down so your soil stays intact. The CAT forestry mulcher cuts and grinds standing pines, sweetgum, cedars, and thick brush right in place. It leaves the site flatter and cleaner than bush hogging, and spreads fine wood mulch across the dirt to help stop erosion during hard summer rains.</p>
+            <p>Every bit of your good topsoil stays right on the land. As the wood mulch breaks down, it feeds the ground instead of robbing it. If you have big shade oaks standing in the pasture, we mulch right around them so your cattle, horses, or family keep their shade.</p>
 
-            <h3>When to Mulch Flush vs. When to Pull Stumps in a Pasture</h3>
-            <p>Matching the clearing method to how you plan to use the field saves you thousands of dollars:</p>
+            <h3>When to Mulch Flush vs. Removing Trees and Stumps</h3>
+            <p>How you plan to use the land determines the best way to clear it &mdash; and saves you money:</p>
             <ul>
-              <li><strong>Broadcast Overseeding &amp; Rotary Mowing:</strong> If your goal is reclaiming open view acreage, meadow, or rough grazing pasture that you will maintain with a bush hog and broadcast seeder, forestry mulching saplings under 8 inches flush with the ground is the fastest, most cost-effective route.</li>
-              <li><strong>Plowing, Discing, or Horse Riding Arenas:</strong> If you plan to pull a bottom plow or heavy disc harrow through the dirt, or if you are building aworked equestrian riding ring where buried sapling roots or <strong>trees 8 inches and wider</strong> cannot remain in the soil, we bring in an excavator to uproot the larger timber, pull the root balls out of the clay, and haul the wood off.</li>
+              <li><span class="ui-strong">Open Meadows, Grazing &amp; Routine Mowing:</span> If you want open views, a clean field, or grazing ground you will maintain with a bush hog, mulching brush and saplings under 8 inches flush to the ground is the fastest, most affordable choice.</li>
+              <li><span class="ui-strong">Plowing, Riding Rings &amp; Heavy Timber:</span> If you plan to plow deep into the dirt, build a riding ring, or need larger <strong>trees 8 inches and wider</strong> and stumps pulled out completely, we bring in an excavator to remove the heavy timber and root balls and haul them off site.</li>
             </ul>
 
-            <h3>Pushing Back Encroaching Tree Lines &amp; Fence Rows</h3>
-            <p>Even on actively grazed Gaston County farms, the outer twenty to thirty feet of pasture along the woods line shrinks over time. Overhanging oak and sweetgum limbs shade out the grass along the fence, dropped branches crush the top wire, and briars grow out into the field where the tractor cab cannot reach. We run our tracked mulcher right along the inside of your perimeter to push the brush wall back, clear out old cross-fencing rows, and open wide perimeter lanes so you can set new corner braces and string tight wire.</p>
+            <h3>Pushing Back Overgrown Fence Rows &amp; Tree Lines</h3>
+            <p>Even on active Gaston County farms, the woods slowly creep twenty or thirty feet into the pasture edge. Low limbs shade out the grass and briars bury the wire where a tractor cannot reach. We run our tracked mulcher cleanly along your perimeter to push the brush back, open old fence rows, and give you room to fix posts and string tight wire.</p>
 
-            <h3>Creek Crossings, Farm Ponds &amp; Local Rules (Confirm Locally)</h3>
-            <p>Rural pastures around Gastonia almost always include spring heads, farm ponds, or creeks draining toward the South Fork Catawba River or Crowders Creek. Always confirm applicable regulations with the city or county before work begins:</p>
+            <h3>Creeks, Farm Ponds &amp; Local Rules (Confirm Locally)</h3>
+            <p>Rural fields around Gastonia often have spring heads, farm ponds, or creeks running toward the South Fork Catawba River or Crowders Creek. Always check local rules with the city or county before clearing work begins:</p>
             <ul>
-              <li><strong>Stream Buffers &amp; Watering Access:</strong> Regulated perennial and intermittent streams in the Catawba basin carry riparian buffer protections under <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a> rules. Leaving a vegetated buffer along creeks while opening designated crossings keeps red-clay sediment out of the water.</li>
-              <li><strong>One-Acre Bare-Earth Threshold:</strong> If your field reclamation involves bare-earth stump grubbing over more than one acre, verify with <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a>, the <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a>, or your local agricultural extension/soil conservation office whether an erosion plan or agricultural exemption applies.</li>
-              <li><strong>No Open Burning Near Hay &amp; Barns:</strong> Mulching eliminates the wildfire hazard and <a href="https://www.ncforestservice.gov/" target="_blank" rel="noopener">NC Forest Service</a> permit headaches of burning huge brush piles next to dry broomstraw fields and barns.</li>
-              <li><strong>NC 811 Before Pulling Posts or Stumps:</strong> Always call <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> before any subsurface digging near road frontages or buried farm water/electric lines.</li>
+              <li><span class="ui-strong">Stream Buffers:</span> Year-round creeks in the Catawba basin have buffer rules under <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a>. Leaving a green strip along creeks keeps red-clay mud out of the water.</li>
+              <li><span class="ui-strong">One-Acre Clearing Rules:</span> If your site work involves bare-dirt stump digging over one acre, check with <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a> or the <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a> on whether an erosion plan or farm exemption applies.</li>
+              <li><span class="ui-strong">No Open Burning Near Barns:</span> Mulching skips the fire risk and <a href="https://www.ncforestservice.gov/" target="_blank" rel="noopener">NC Forest Service</a> burn permits that come with burning big brush piles near dry fields and barns.</li>
+              <li><span class="ui-strong">Call NC 811 First:</span> Always call <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> before pulling old posts or digging stumps near road lines or buried farm water and power lines.</li>
             </ul>
 
-            <h3>What Is Included &mdash; and What We Do Not Do</h3>
-            <p>Our pasture reclamation price includes walking the field with you to spot hidden wire and hazards, mobilizing our tracked mulcher (and excavator if 8-inch-plus tree removal is included), 100% mechanical cutting and mulching to ground level, and a final inspection walk.</p>
-            <p>We do not perform finish grading, plowing, discing, lime/fertilizer application, grass seeding, or fence installation; we do not offer kudzu or invasive species eradication; and we never spray herbicides or pasture chemicals. Everything is 100% mechanical.</p>""",
+            <h3>What Is Included in Your Field Clearing Quote</h3>
+            <p>Every field clearing quote includes Josh walking the land with you to spot old wire and hazards, bringing our compact track loader on site, <strong>100% mechanical cutting and mulching</strong> down to ground level, and a final walk-through together. If we are teaming up with local contractors or clearing bigger acreage, we work closely with you to protect the land while clearing out what needs to go.</p>
+            <p>We keep our scope honest: we do not perform finish grading, plowing, seeding, or fence building; we do not offer kudzu or invasive species spray programs; and we never use herbicides or pasture chemicals. Everything we do is clean, mechanical clearing.</p>""",
     "figures": [
         (
             "forestry-mulcher-active",
@@ -372,9 +373,9 @@ TRAIL_CUTTING_DATA = {
     "city_slug": "gastonia-nc",
     "silo_key": "forestry",
     "form_option": "Forestry Mulching",
-    "title": "Trail Cutting in Gastonia, NC | Woodland, Walking & ATV Trails",
+    "title": "Trail Clearing Gastonia NC | Walking, ATV & Woods Trails",
     "meta_desc": (
-        "Woodland trail cutting & ATV/walking path mulching in Gastonia and Gaston County, NC. "
+        "Woodland trail clearing & ATV/walking path mulching in Gastonia and Gaston County, NC. "
         "Smooth, mulched trails with zero haul-off. Free estimates: (704) 397-3652."
     ),
     "og_image": "forestry-mulcher-active",
@@ -385,49 +386,48 @@ TRAIL_CUTTING_DATA = {
         ("Trail Cutting in Gastonia, NC", "trail-cutting-gastonia-nc"),
     ],
     "eyebrow": "WALKING PATHS, ATV/UTV TRAILS & PERIMETER LOOPS",
-    "h1": "Trail Cutting in Gastonia, NC",
+    "h1": "Trail Clearing Gastonia NC",
     "hero_lead": [
-        "Owning five, ten, or fifty wooded acres in Gastonia or Gaston County does not do you much good if you can only look at the outer tree line from your back porch. We use compact tracked forestry mulchers to cut clean, walkable, and rideable trail networks through thick Piedmont woods — opening access to your back boundary pins, creek banks, ridges, and deer stands.",
-        "Because our mulcher grinds saplings, briars, and downed logs right into the trail bed as it moves forward, your new trail is immediately covered in an erosion-resistant carpet of shredded wood mulch that sheds water and keeps red clay mud off your boots and tires.",
+        "Most folks who own wooded land in Gastonia or Gaston County, North Carolina want to keep their forest and their big trees — they just want to walk it, ride it, camp on it, or invite family out to enjoy it. Our compact track loader and CAT forestry mulcher cuts clean, smooth trails right through thick brush and saplings without tearing up the woods.",
+        "As our mulcher moves forward, it grinds brush and small trees right into the trail bed. You get a soft layer of wood mulch that helps keep red clay mud off your boots and tires. Because trail cost depends a lot on how thick the woods are, Josh comes out to walk the route with you first and gives you a straight written quote.",
     ],
     "hero_checks": [
-        "4 to 12+ foot wide trails for walking, ATVs, UTVs & horses",
-        "Shredded mulch base prevents red-clay mud & washouts",
-        "Winds smoothly around mature oaks, rock ledges & creeks",
-        "No pre-cleared entrance needed — we cut from the yard in",
+        "4 to 12+ foot wide trails for walking, camping, ATVs & horses",
+        "Fresh wood mulch keeps red clay mud off boots and tires",
+        "Curves cleanly around your big oaks, rock ledges & creeks",
+        "Josh walks the route with you for a straight written quote",
     ],
-    "form_title": "Get a Free Trail Cutting Estimate",
-    "form_sub": "Tell us about your wooded property in Gastonia and what kind of trail loop or access path you want cut.",
+    "form_title": "Get a Free Trail Clearing Quote",
+    "form_sub": "Tell us about your woods in Gastonia and the kind of trail you want. Josh will meet you on site to walk it.",
     "notes_label": "What kind of trails do you want to open?",
-    "notes_ph": "Walking paths, UTV/side-by-side trail, creek access, perimeter loop, approximate acreage...",
-    "trust_fourth": ("Mulch-Carpeted Trail Bed", "Walk or ride the trail the same afternoon"),
-    "process_eyebrow": "HOW WOODLAND TRAIL CUTTING WORKS",
-    "process_h2": "What Our Trail Cutting Process Is",
+    "notes_ph": "Walking paths, camp spot access, UTV/side-by-side trail, creek path, approximate acreage...",
+    "trust_fourth": ("Mulch-Carpeted Trail Bed", "Walk or ride your trail the same afternoon"),
+    "process_eyebrow": "HOW WOODLAND TRAIL CLEARING WORKS",
+    "process_h2": "What Our Trail Clearing Process Is",
     "process_intro": (
-        "Cutting a great woodland trail in Gaston County is part forestry mulching and part reading the lay of the land. "
-        "Here is how we build trails with you."
+        "Trail clearing cost varies a lot based on how thick the woods and brush are. "
+        "Here is how Josh and our crew lay out and cut a great trail with you."
     ),
     "steps": [
         (
-            "Walk & Flag the Trail Route",
-            "We walk the woods with you in Gastonia to flag a route that hits the landmarks you want to see — creek bends, big white oaks, ridge views — while following contours that won't wash out.",
+            "Walk & Flag the Route With Josh",
+            "Josh meets you on your Gastonia land wherever you choose (a quick photo beforehand helps, never required). Together you flag a path that hits the spots you love — big oaks, creek bends, or camp clearings.",
         ),
         (
-            "Written Price by Trail Scope",
-            "You get a firm written price based on the approximate trail length, width (single-track walking vs. wide UTV/tractor lane), and any deadfall or heavy timber work.",
+            "Written Quote Based on Your Woods",
+            "Because thick brush and steep hills take more work than open woods, Josh gives you a clear written quote based on your exact trail length, width, and timber density.",
         ),
         (
-            "Single-Pass Forestry Mulching",
-            "Our tracked mulcher cuts along the flagged ribbon, grinding saplings under 8 inches, briars, and downed logs flush with the dirt and leaving a smooth mulch treadway.",
+            "One-Pass CAT Forestry Mulching",
+            "Our compact track loader and CAT forestry mulcher follows your ribbon, grinding saplings under 8 inches, brush, and downed limbs flush into a smooth mulch bed.",
         ),
         (
             "Walk or Ride the Finished Loop",
-            "We walk or ride the completed trail network with you before loading up to make sure every turn, turnaround, and sightline feels right.",
+            "We walk or ride the new trail with you before we load up so you can check every turn and make sure it feels right.",
         ),
     ],
     "process_after": (
-        "Most residential and small-acreage trail systems in Gastonia (a quarter-mile to a mile of winding paths) "
-        "are cut and finished in just one to two days."
+        "Most residential and small-acreage trail clearing jobs in Gastonia wrap up in just one to two days."
     ),
     "areas_eyebrow": "GASTON COUNTY TRAIL CUTTING",
     "areas_h2": "Where We Serve",
@@ -435,35 +435,35 @@ TRAIL_CUTTING_DATA = {
         "Return to our main Gastonia forestry mulching page or explore woodland trail cutting across nearby Gaston County towns."
     ),
     "where_we_serve_cards": lib.sub_pillar_wws_cards("forestry", "trail-cutting", "Trail Cutting"),
-    "depth_eyebrow": "GASTONIA TRAIL CUTTING FIELD GUIDE",
-    "depth_h2": "Designing & Mulching Woodland Trails Across Gaston County Terrain",
-    "depth_prose_html": """            <h3>Why Forestry Mulching Is the Best Way to Cut a Woods Trail</h3>
-            <p>If you cut a trail through Gaston County woods with a chainsaw and drag the brush to the side, you end up with two walls of tangled limbs lining the path and ratusan of ankle-turning stobbs sticking out of the leaves. If you push a trail with a bulldozer blade, you scrape a sunken trench into the red clay that turns into a creek channel every time it rains.</p>
-            <p>A tracked forestry mulcher solves both problems in a single pass. As the machine moves along your flagged route, the rotary drum cuts saplings and brush off right at ground level and blends the shredded wood fibers across the trail surface. Instead of a sunken dirt trench, the trail stays level with the surrounding forest floor and is topped with a three-inch cushion of coarse wood mulch that absorbs boot and tire traffic without turning into slick red mud.</p>
+    "depth_eyebrow": "GASTONIA TRAIL CLEARING FIELD GUIDE",
+    "depth_h2": "Opening Smooth, Mulched Woods Trails Across Gaston County",
+    "depth_prose_html": """            <h3>Why Forestry Mulching Is the Best Way to Clear a Woods Trail</h3>
+            <p>Cut a trail through Gaston County woods with a chainsaw and you end up dragging brush into ugly walls on both sides, leaving hundreds of sharp stubs sticking out of the leaves. Push a trail with a bulldozer and you scrape a bare dirt trench that turns into a muddy creek every time it rains.</p>
+            <p>Our compact track loader and CAT forestry mulcher solves both problems in one pass. As we move along your flagged path, the mulcher handles all the brush removal right at ground level and spreads wood chips across the trail. Instead of bare mud, your trail stays level with the forest floor and feels solid under boots, paws, and tires the very same day.</p>
 
-            <h3>Matching Trail Width &amp; Geometry to How You Use Your Land</h3>
-            <p>Before we start cutting on a wooded parcel in Gastonia &mdash; whether off Robinson Road, Union Road, New Hope Road, or out toward Crowders Mountain and Bessemer City &mdash; we help you pick the right width and turning radius for your equipment:</p>
+            <h3>Picking the Right Trail Width for How You Use Your Land</h3>
+            <p>Before we start work on a wooded site in Gastonia &mdash; whether off Robinson Road, Union Road, New Hope Road, or out toward Crowders Mountain and Bessemer City &mdash; we help you pick the right width so your family can enjoy the land:</p>
             <ul>
-              <li><strong>Walking, Running &amp; Dog-Walking Paths (6 to 8 feet wide):</strong> Narrow enough to stay shaded under the hardwood canopy, with gentle S-curves that wind between mature oaks, beech trees, and rock outcrops down to the creek.</li>
-              <li><strong>ATV, Side-by-Side (UTV) &amp; Golf Cart Trails (8 to 10 feet wide):</strong> Built with wider sweeping turns, ten-foot overhead limb clearance, and turnaround loops so you can haul firewood, tools, or family members to the back of the property.</li>
-              <li><strong>Tractor, Bush-Hog &amp; Fire-Access Lanes (12+ feet wide):</strong> Wide perimeter and centerline roads that let a farm tractor with a rotary cutter drive through twice a year to keep the trail clean in thirty minutes.</li>
+              <li><span class="ui-strong">Walking, Camping &amp; Dog Paths (6 to 8 feet wide):</span> Cozy, shaded trails that wind naturally between your big oaks, beeches, and rock ledges down to the creek or a quiet camp spot.</li>
+              <li><span class="ui-strong">ATV, Side-by-Side &amp; Golf Cart Trails (8 to 10 feet wide):</span> Wider turns, overhead limb clearance, and turnaround loops so you can haul firewood, gear, or family out to the back of your property.</li>
+              <li><span class="ui-strong">Tractor &amp; Property Maintenance Lanes (12+ feet wide):</span> Wide perimeter trails that let you drive a tractor or mower through a couple of times a year to keep the path clean in minutes.</li>
             </ul>
 
-            <h3>Routing Around Steep Red-Clay Slopes, Creek Ravines &amp; 8&Prime;+ Trees</h3>
-            <p>Gaston County topography has real relief &mdash; especially on parcels dropping toward the South Fork Catawba River, Crowders Creek, Catawba Creek, and Long Creek. Cutting a trail straight up and down a steep red-clay fall line invites runoff water to gain speed down the wheel tracks. Whenever the terrain allows, we route sloped trails diagonally across the contour or follow natural ridge spines where the soil stays drier and firmer year-round.</p>
-            <p>Trail cutting also works hand-in-hand with our 8-inch tree rule: instead of spending money excavating <strong>trees 8 inches in diameter and wider</strong>, a woodland trail simply curves around mature oaks, hickories, and pines &mdash; turning big trees into scenic trailside landmarks. If a large blown-down trunk blocks a narrow ridge or ravine pinch-point where the trail must go, we cut through or move the obstacle mechanically.</p>
+            <h3>Routing Around Steep Hills, Creeks &amp; Big Trees</h3>
+            <p>Land near the South Fork Catawba River, Crowders Creek, Catawba Creek, and Long Creek can get hilly fast. Cutting a trail straight up and down a steep red-clay hill invites rainwater to wash out wheel ruts. Whenever we can, we follow gentle slopes and higher ridge lines so your trail stays dry and firm year-round.</p>
+            <p>Trail clearing also fits right with our 8-inch tree rule. Instead of paying for heavy tree removal on <strong>trees 8 inches in diameter and wider</strong>, we simply curve the trail around your mature oaks, hickories, and pines so those big trees become the best sights along the walk. If a fallen trunk blocks a narrow spot where the trail has to go, we clear that obstacle mechanically.</p>
 
-            <h3>Stream Buffers, Property Lines &amp; Utility Easements (Confirm Locally)</h3>
-            <p>When laying out perimeter or creekside trails in Gastonia, keep these local considerations in mind and confirm specifics with the city or county:</p>
+            <h3>Stream Buffers, Property Lines &amp; Local Permits (Confirm Locally)</h3>
+            <p>When laying out creekside or boundary trails in Gastonia, North Carolina, it is always smart to check local permit and buffer rules with the city or county first:</p>
             <ul>
-              <li><strong>Riparian Creek &amp; Lake Buffers:</strong> Walking trails down to a creek or cove are a favorite feature on Gaston County land, but regulated perennial streams and Catawba River shorelines have buffer rules under <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a>, <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a>, <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a>, and <a href="https://www.duke-energy.com/community/lakes/services" target="_blank" rel="noopener">Duke Energy Lake Services</a>. Low-impact mulched paths that do not grade soil or cross regulated waterways are far easier on buffers, but always confirm what is allowed near the water&rsquo;s edge.</li>
-              <li><strong>Respecting Neighbor Boundaries:</strong> When cutting a perimeter security or fence-line trail, we stay comfortably inside your survey pins so neither our tracks nor mulched material cross onto a neighbor&rsquo;s parcel.</li>
-              <li><strong>Underground Lines:</strong> If your trail crosses a utility easement or requires any subsurface work, call <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> before digging.</li>
+              <li><span class="ui-strong">Creek &amp; Lake Buffers:</span> Walking trails down to a creek or cove are a favorite feature on Gaston County land, but year-round streams and Catawba River shorelines have buffer rules under <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a>, <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a>, <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a>, and <a href="https://www.duke-energy.com/community/lakes/services" target="_blank" rel="noopener">Duke Energy Lake Services</a>. Always check what permit or buffer rules apply near the water.</li>
+              <li><span class="ui-strong">Respecting Neighbor Lines:</span> On perimeter trails, we stay cleanly inside your boundary pins so neither our tracks nor mulch cross onto your neighbor&rsquo;s site.</li>
+              <li><span class="ui-strong">Underground Lines:</span> If your trail crosses a utility easement or involves any digging, call <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> first.</li>
             </ul>
 
-            <h3>What Is Included &mdash; and What We Do Not Do</h3>
-            <p>Every trail cutting estimate includes walking and ribbon-flagging the route with you, mobilizing our tracked forestry mulcher, 100% mechanical cutting and mulching of saplings and brush along the trail corridor, and a final walk or ride with you.</p>
-            <p>We do not build bridges, install stream culverts, haul gravel, or perform bulldozer bench-grading; we do not offer kudzu or invasive species eradication; and we never apply herbicides. Everything is 100% mechanical mulching.</p>""",
+            <h3>What Is Included in Your Trail Clearing Quote</h3>
+            <p>Every trail clearing quote includes Josh walking and flagging the route with you, bringing our CAT forestry mulcher on site, <strong>100% mechanical brush removal and mulching</strong> along the path, and a final walk or ride together. Because every woods is different, walking the land first is the only way to give you an honest, fair price.</p>
+            <p>We keep our scope plain: we do not build bridges, put in culverts, haul gravel, or run dozer grading; we do not offer kudzu or invasive species spray programs; and we never use herbicides. Everything is clean, mechanical mulching so you can enjoy your forest.</p>""",
     "figures": [
         (
             "ctl-mulcher-mountain-clearing",

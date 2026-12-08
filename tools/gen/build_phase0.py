@@ -256,7 +256,7 @@ def build_homepage():
           <div style="display:flex;flex-direction:column;gap:24px">
             <div class="eyebrow-group">
               <span class="eyebrow eyebrow--clay">FREE ON-SITE ESTIMATE</span>
-              <h2 class="section-title" id="quote-title">Tell us about the lot. We&rsquo;ll come walk it.</h2>
+              <h2 class="section-title" id="quote-title">Tell us about the lot. Josh will come walk it.</h2>
             </div>
             <p class="section-lead">Whether you need a residential lot cleared down to dirt for your grading contractor, underbrush mulched through the woods, or an overgrown fence line opened up, we price every job after seeing the ground in person.</p>
 {price_html}
@@ -297,7 +297,7 @@ def build_homepage():
           </li>
           <li class="svc-step">
             <span class="svc-step__num">02</span>
-            <h3 class="svc-step__title">We walk the lot with you</h3>
+            <h3 class="svc-step__title">Josh walks the lot with you</h3>
             <p class="svc-step__desc">We check boundary pins, flag the hardwood trees you want to keep, look at slopes and creeks, and plan where the equipment comes in.</p>
           </li>
           <li class="svc-step">

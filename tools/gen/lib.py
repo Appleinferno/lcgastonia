@@ -1099,9 +1099,9 @@ def render_service_page(d):
     # 3. Trust bar (3 fixed items + 1 service/town specific item + required HTML comment)
     t4_strong, t4_sub = d["trust_fourth"]
     trust_items = [
-        ("Owner on Every Job", "The person who walks it runs the machine"),
+        ("Josh Walks Every Lot", "He meets you on site for your written quote"),
         ("Licensed &amp; Insured", "COI provided before work starts"),
-        ("Free On-Site Estimates", "Straight written number after a boundary walk"),
+        ("Free On-Site Estimates", "Straight written quote after a boundary walk"),
         (t4_strong, t4_sub),
     ]
     trust_li = "\n".join(
@@ -1276,8 +1276,8 @@ def render_service_page(d):
 {price_html}
             <div class="svc-callout">
               <span class="eyebrow eyebrow--gold">FREE ON-SITE WALK-THROUGH</span>
-              <h3 class="svc-callout__title">{d.get("callout_title", f"Want us to walk your {city} lot?")}</h3>
-              <p class="svc-callout__text">{d.get("callout_text", "Tell us where the property is and what you want done. We'll walk the boundaries with you, mark keeper trees, and give you a straight written number.")}</p>
+              <h3 class="svc-callout__title">{d.get("callout_title", f"Want Josh to walk your {city} lot?")}</h3>
+              <p class="svc-callout__text">{d.get("callout_text", "Tell us where your property is and what you want done. A quick photo helps us get our bearings (never required), and Josh meets you where you choose to give a straight written quote.")}</p>
               <div class="svc-callout__actions">
                 <a class="btn btn--primary" href="#estimate">Get Free Estimate</a>
                 <a class="btn btn--ghost-light" href="{cfg.PHONE_TEL}">{cfg.PHONE_DISPLAY}</a>
@@ -1335,7 +1335,7 @@ def render_service_page(d):
         <div class="svc-cta__copy">
           <span class="eyebrow eyebrow--gold">DIRECT LINE TO THE OPERATOR</span>
           <h2 class="svc-cta__title">{d.get("cta_h2", f"Ready to clear your {city} property?")}</h2>
-          <p class="svc-cta__sub">{d.get("cta_sub", "We walk the lot with you first, agree on what stays and what goes, and give you a straight written price.")}</p>
+          <p class="svc-cta__sub">{d.get("cta_sub", "Josh walks the lot with you first, agrees on what stays and what goes, and gives you a straight written quote.")}</p>
         </div>
         <div class="svc-cta__actions">
           <a class="btn btn--primary btn--lg" href="#estimate">Request Free Estimate</a>
