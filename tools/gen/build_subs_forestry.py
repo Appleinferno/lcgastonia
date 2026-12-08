@@ -13,10 +13,10 @@ UNDERBRUSH_CLEARING_DATA = {
     "city_slug": "gastonia-nc",
     "silo_key": "forestry",
     "form_option": "Forestry Mulching",
-    "title": "Underbrush Clearing in Gastonia, NC | Wooded Lots & Understory Mulching",
+    "title": "Underbrush Clearing Gastonia NC | Land Clearing & Mulching",
     "meta_desc": (
-        "Underbrush clearing & understory forestry mulching beneath mature trees in Gastonia, NC. "
-        "Keep your oaks, lose the brush. Free estimates: (704) 397-3652."
+        "Underbrush clearing & undergrowth removal beneath mature trees in Gastonia, NC. "
+        "Keep your forest, lose the brush. Free estimates: (704) 397-3652."
     ),
     "og_image": "before-land-clearing",
     "hero_image": "before-land-clearing",
@@ -26,49 +26,49 @@ UNDERBRUSH_CLEARING_DATA = {
         ("Underbrush Clearing in Gastonia, NC", "underbrush-clearing-gastonia-nc"),
     ],
     "eyebrow": "UNDERSTORY MULCHING BENEATH MATURE CANOPIES",
-    "h1": "Underbrush Clearing in Gastonia, NC",
+    "h1": "Underbrush Clearing Gastonia NC",
     "hero_lead": [
-        "Most wooded lots in Gastonia have great mature white oaks, red oaks, hickories, and pines overhead — you just cannot see or walk between them because the understory is choked with sweetgum saplings, Chinese privet, American holly, and greenbrier. Underbrush clearing uses a compact tracked forestry mulcher to grind out that tangled mid-story beneath your tree canopy while leaving every keeper hardwood untouched.",
-        "From half-acre wooded backyards in Gardner Park, Robinwood, and off New Hope Road to multi-acre hardwood stands near Crowders Creek and the South Fork Catawba River, we walk the woods with you first, flag what stays, and turn an impenetrable thicket into an open, park-like forest floor.",
+        "Most property owners in Gastonia, North Carolina love their forest and want to keep their big oaks, hickories, and pines. They just want to clear out the thick undergrowth, volunteer saplings, and tangled vines so they can walk their land, camp on it, or invite family out to enjoy the woods.",
+        "Our land clearing crew offers forestry mulching with a compact track loader and CAT forestry mulcher. We weave right between your big shade trees for clean undergrowth removal — leaving a neat layer of wood mulch on the forest floor. Josh walks your woods with you first (a quick photo helps, never required) and gives you a straight written quote.",
     ],
     "hero_checks": [
-        "Clears beneath your tree canopy without harming mature oaks",
-        "Zero burn piles, zero haul-off trucks, zero bare mud",
-        "Low-ground-pressure rubber tracks protect feeder roots",
-        "100% mechanical understory mulching — no chemicals",
+        "Keep your big oaks & forest while clearing thick undergrowth",
+        "No burn piles, no dump trucks, no bare mud",
+        "Walk, camp & enjoy your wooded property the very same day",
+        "Josh walks the woods with you for a straight written quote",
     ],
-    "form_title": "Get a Free Underbrush Clearing Estimate",
-    "form_sub": "Tell us about your wooded lot or backyard in Gastonia. The operator will walk the canopy with you and give you a firm written price.",
-    "notes_label": "Describe the wooded area & underbrush",
-    "notes_ph": "Wooded backyard, acreage under mature oaks, privet/sweetgum thickness, approximate size...",
-    "trust_fourth": ("Park-Like Canopy Finish", "Understory gone, mature shade trees kept healthy"),
-    "process_eyebrow": "HOW UNDERBRUSH MULCHING WORKS",
+    "form_title": "Get a Free Underbrush Clearing Quote",
+    "form_sub": "Tell us about your wooded lot or backyard in Gastonia. Josh will walk the woods with you and give you a straight written quote.",
+    "notes_label": "Describe your woods & what you want to do with the land",
+    "notes_ph": "Wooded backyard, acreage under big oaks, walking room, camp spot, approximate size...",
+    "trust_fourth": ("Keep Your Big Trees", "Undergrowth gone, mature shade trees kept healthy"),
+    "process_eyebrow": "HOW UNDERBRUSH CLEARING WORKS",
     "process_h2": "What Our Underbrush Clearing Process Is",
     "process_intro": (
-        "Working underneath a living hardwood canopy requires a lighter touch and better visibility than open-field clearing. "
-        "Here is how we clear underbrush in Gastonia."
+        "Clearing under a living forest takes a careful hand so your big trees stay healthy. "
+        "Here is how our land clearing services open up your woods in Gastonia."
     ),
     "steps": [
         (
-            "Walk the Woods & Flag Keeper Trees",
-            "We walk beneath the canopy with you in Gastonia to tie ribbon on any young dogwoods, redbuds, oaks, or ferny creek banks you want spared while identifying the scrub growth to mulch.",
+            "Walk the Woods With Josh",
+            "Josh meets you on your Gastonia property wherever works best for you. Together you flag the oaks, dogwoods, and big trees you want to keep while pointing out the undergrowth to clear.",
         ),
         (
-            "Straight Written Price",
-            "You get one firm written quote covering the exact wooded zone to be mulched and any deadfall or 8-inch-plus cull trees that need separate handling.",
+            "Straight Written Quote",
+            "You get one clear written quote covering the wooded area to be mulched, plus clear pricing if any dead or unwanted trees 8 inches and wider need separate removal.",
         ),
         (
-            "Selective Understory Mulching",
-            "Our compact tracked mulcher weaves between your mature tree trunks, grinding saplings, privet, and briars under 8 inches into a clean mulch carpet without scraping bark or compacting root flares.",
+            "CAT Forestry Mulching Under the Canopy",
+            "Our compact track loader and CAT forestry mulcher weaves cleanly between your mature trunks, grinding saplings, brush, and vines under 8 inches into neat wood mulch without scraping bark.",
         ),
         (
-            "Final Canopy Walk-Through",
-            "We walk the opened woods with you so you can check the sightlines from your house or porch all the way to the back boundary pins.",
+            "Final Walk-Through",
+            "We walk the newly opened woods with you so you can enjoy the view from your back porch all the way to your back property pins.",
         ),
     ],
     "process_after": (
-        "On most wooded residential lots in Gastonia, one day of selective underbrush mulching opens up views and yard space "
-        "you have not been able to see in ten or twenty years."
+        "On most wooded lots in Gastonia, North Carolina, one day of underbrush clearing opens up land "
+        "your family has not been able to walk in years."
     ),
     "areas_eyebrow": "GASTON COUNTY UNDERBRUSH CLEARING",
     "areas_h2": "Where We Serve",
@@ -76,32 +76,32 @@ UNDERBRUSH_CLEARING_DATA = {
         "Return to our main Gastonia forestry mulching guide or explore underbrush clearing across surrounding Gaston County towns."
     ),
     "where_we_serve_cards": lib.sub_pillar_wws_cards("forestry", "underbrush-clearing", "Underbrush Clearing"),
-    "depth_eyebrow": "UNDERSTORY CLEARING FIELD GUIDE",
-    "depth_h2": "Opening Up Wooded Lots in Gastonia While Protecting Mature Hardwoods",
-    "depth_prose_html": """            <h3>Underbrush Clearing vs. Open-Ground Brush Clearing</h3>
-            <p>In Piedmont North Carolina, people use the word &ldquo;brush&rdquo; for two very different property problems. Open-ground brush clearing deals with sun-baked briar patches, overgrown fields, and ditch banks where there are no big trees overhead. <strong>Underbrush clearing</strong> is specifically about the shaded understory <em>beneath</em> an existing forest canopy: the five-to-twenty-foot-tall layer of shade-tolerant sweetgum poles, privet, scrub pine, wild cherry, and tangled smilax that fills the space between the ground and the crowns of your mature trees.</p>
-            <p>When that mid-story closes in on a wooded lot in Gastonia &mdash; whether off Garrison Boulevard, Union Road, or Robinson Road &mdash; air stops moving through the woods, mosquitoes and ticks multiply in the damp shade, dead limbs hang up in the vines, and you cannot see fifty feet behind your back deck. Clearing that understory mechanically lets sunlight and breeze filter through the big oaks while keeping the high shade canopy that cools your yard in July.</p>
+    "depth_eyebrow": "UNDERBRUSH & LAND CLEARING FIELD GUIDE",
+    "depth_h2": "Open Up Your Gastonia Forest While Protecting Big Mature Trees",
+    "depth_prose_html": """            <h3>Underbrush Clearing vs. Full Land Clearing in North Carolina</h3>
+            <p>Property owners across North Carolina use &ldquo;land clearing&rdquo; for two very different jobs. Full site clearing removes all trees and stumps for a building site or driveway. <strong>Underbrush clearing</strong> is about keeping your forest while clearing the choked-up undergrowth underneath &mdash; the thick layer of sweetgum saplings, privet, scrub pine, and tangled vines filling the space between the dirt and your big tree crowns.</p>
+            <p>When that undergrowth closes in on a wooded property in Gastonia &mdash; whether off Garrison Boulevard, Union Road, or Robinson Road &mdash; air stops moving, bugs move in, and you cannot even walk behind your house. Our clearing services open that forest floor right back up so sunlight and breeze filter through your big oaks while you keep all the shade.</p>
 
-            <h3>How We Protect Shallow Hardwood Roots in Piedmont Red Clay</h3>
-            <p>Why not hire a bulldozer or backhoe to push the underbrush out from under your trees? Because in Gaston County&rsquo;s dense Cecil red clay, mature white oaks, northern red oaks, tulip poplars, and beech trees spread their fine feeder roots right near the surface across the entire drip line. A dozer blade or root rake gouging six inches into the forest floor severs those feeder roots and peels bark off the root flares. Often the big oaks look fine that summer, then die back from the top down two or three years later.</p>
-            <p>Our tracked forestry mulcher works above the soil horizon. Mounted on wide rubber tracks with low ground pressure, the machine cuts saplings off flush with the forest floor and lays down a protective cushion of shredded wood chips as it moves. The native leaf litter, topsoil, and tree roots stay intact in the ground, and we maintain a careful buffer around the base of every keeper trunk so the cutter drum never nicks the bark.</p>
+            <h3>How Our Land Clearing Service Protects Big Oak Roots</h3>
+            <p>Why not hire a bulldozer to push undergrowth out from under your trees? In Gaston County red clay, mature oaks, poplars, and beeches spread their shallow roots right near the surface. A dozer blade scrapes right through those roots and skins the bark off trunks. Often the big trees look okay that first summer, then start dying back a couple of years later.</p>
+            <p>Our compact track loader and CAT forestry mulcher works above the soil. Wide rubber tracks go easy on the ground while the mulcher grinds saplings flush to the forest floor and lays down a soft blanket of wood chips. Your topsoil and tree roots stay safe, and we give every keeper trunk plenty of breathing room.</p>
 
-            <h3>What Gets Mulched &mdash; and How We Handle Trees 8 Inches and Wider</h3>
-            <p>During an underbrush clearing job in Gastonia, our mulching head targets everything under 8 inches in diameter that does not belong in a healthy park-like woodland: dense Chinese privet thickets along creek bottoms, spindly sweetgum and red maple sprouts, volunteer loblolly pines crowding hardwood crowns, thorny greenbrier curtains, and rotting storm deadfall on the ground.</p>
-            <p><strong>Trees 8 inches in diameter and wider get a different approach.</strong> In most understory jobs, your 8-inch-plus oaks, hickories, and mature pines are the exact canopy trees we are saving and working around. If there are leaning, dead, or unwanted cull trees 8 inches and wider that you also want removed, we bring in an excavator to take those trees down selectively and haul the logs out rather than trying to grind large trunks with a mulcher.</p>
+            <h3>Undergrowth Removal &amp; Unwanted Trees 8 Inches and Wider</h3>
+            <p>During an underbrush clearing job in Gastonia, our CAT forestry mulcher handles undergrowth removal on everything under 8 inches wide: thick brush, volunteer pines, sweetgum sprouts, tangled vines, and fallen limbs. Clearing out that low deadfall also helps with basic fire mitigation around rural homes and barns, though no clearing method can promise fire protection.</p>
+            <p><strong>Trees 8 inches in diameter and wider get a different approach.</strong> On most wooded lots, those big 8-inch-plus oaks and hickories are the exact trees you want to keep. If you also have dead or unwanted trees 8 inches and wider that need to come out, we bring in an excavator for clean tree removal and log haul-off instead of trying to grind huge trunks from the top.</p>
 
-            <h3>Slope Stability, Creek Buffers &amp; Burn Rules in Wooded Neighborhoods (Confirm Locally)</h3>
-            <p>Wooded lots in Gastonia frequently slope down toward neighborhood creeks, ravines, or the South Fork Catawba River. Always confirm any local rules for your parcel with the city or county before work starts:</p>
+            <h3>Land Clearing Rules, Creek Buffers &amp; Slopes (Confirm Locally)</h3>
+            <p>Many wooded properties in Gastonia, North Carolina slope down toward neighborhood creeks or the South Fork Catawba River. Always confirm local rules with the city or county before clearing starts:</p>
             <ul>
-              <li><strong>Zero Bare Dirt on Wooded Slopes:</strong> Because underbrush mulching leaves tree roots alive in the clay and covers the forest floor with coarse shredded wood, rainwater soaks in rather than cutting erosion gullies. For parcels over one acre, always confirm whether your planned work triggers any <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a> or local <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a> / <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a> erosion permits.</li>
-              <li><strong>Riparian Stream &amp; Lake Buffers:</strong> Many Gastonia backyards back up to tributaries of Duharts Creek, Catawba Creek, Crowders Creek, or the South Fork. Regulated riparian buffers and <a href="https://www.duke-energy.com/community/lakes/services" target="_blank" rel="noopener">Duke Energy Lake Services</a> shoreline zones restrict vegetation removal near water &mdash; we stop at your required buffer line.</li>
-              <li><strong>No Smoke Under the Canopy:</strong> Piling and burning brush underneath living oak trees scorches overhanging limbs and violates city open-burning restrictions. Forestry mulching turns the brush into beneficial mulch on the spot with zero fire risk.</li>
-              <li><strong>Underground Lines:</strong> If your job includes any stump grinding or ground disturbance near easements, call <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> beforehand.</li>
+              <li><span class="ui-strong">No Bare Mud on Slopes:</span> Because underbrush mulching leaves tree roots alive and covers red clay with wood mulch, rainwater soaks in instead of washing out gullies. On jobs over one acre, check whether your site clearing triggers any <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a>, <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a>, or <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a> erosion rules.</li>
+              <li><span class="ui-strong">Creek &amp; Lake Buffers:</span> Lots bordering Duharts Creek, Catawba Creek, Crowders Creek, or the South Fork follow stream buffer rules and <a href="https://www.duke-energy.com/community/lakes/services" target="_blank" rel="noopener">Duke Energy Lake Services</a> rules. We stop cleanly at your buffer line.</li>
+              <li><span class="ui-strong">No Burning Under Big Trees:</span> Burning brush piles under living oaks scorches branches and breaks city burn rules. Forestry mulching turns brush into clean wood mulch right on the forest floor.</li>
+              <li><span class="ui-strong">Underground Lines:</span> If your site work includes any digging or stump work near easements, call <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> first.</li>
             </ul>
 
-            <h3>What Is Included &mdash; and What We Do Not Do</h3>
-            <p>Every underbrush clearing price includes walking the woods with you to flag keeper trees, mobilizing our tracked mulcher (we cut our own path in &mdash; no pre-cleared lane needed), 100% mechanical understory mulching to ground level, and a final walk-through.</p>
-            <p>We do not perform finish grading, lawn seeding, or excavation; we do not offer invasive species or kudzu eradication guarantees; and we never spray herbicides or chemicals around your trees. Everything is 100% mechanical cutting and mulching.</p>""",
+            <h3>What Is Included in Your Underbrush &amp; Land Clearing Quote</h3>
+            <p>Every written quote covers Josh walking your woods with you to flag keeper trees, bringing our CAT forestry mulcher on site (we cut our own way in), 100% mechanical undergrowth removal down to ground level, and a final walk-through so you can see how much bigger and cleaner your property feels.</p>
+            <p>We keep our clearing services plain and honest: we do not perform finish grading, lawn seeding, or excavation; we do not offer invasive species or kudzu eradication guarantees; and we never spray herbicides around your trees. Everything is clean, mechanical mulching.</p>""",
     "figures": [
         (
             "forestry-mulcher-active",

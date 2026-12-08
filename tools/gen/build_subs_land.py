@@ -378,10 +378,10 @@ COMMERCIAL_CLEARING_DATA = {
     "city_slug": "gastonia-nc",
     "silo_key": "land",
     "form_option": "Land Clearing",
-    "title": "Commercial Land Clearing in Gastonia, NC | Commercial Lot & Site Prep",
+    "title": "Commercial Land Clearing Gastonia NC | Site Prep & Lot Prep",
     "meta_desc": (
-        "Commercial land clearing & builder site prep in Gastonia, NC along I-85, US-321 & Franklin Blvd. "
-        "Insured, on schedule. Free estimates: (704) 397-3652."
+        "Commercial land clearing, lot prep & sustainable site prep in Gastonia, NC along I-85, US-321 & Franklin Blvd. "
+        "Insured local crew. Free estimates: (704) 397-3652."
     ),
     "og_image": "finished-site-prep",
     "hero_image": "finished-site-prep",
@@ -391,48 +391,48 @@ COMMERCIAL_CLEARING_DATA = {
         ("Commercial Land Clearing in Gastonia, NC", "commercial-land-clearing-gastonia-nc"),
     ],
     "eyebrow": "COMMERCIAL PARCELS, BUILDERS & DEVELOPERS",
-    "h1": "Commercial Land Clearing in Gastonia, NC",
+    "h1": "Commercial Land Clearing Gastonia NC",
     "hero_lead": [
-        "When you have a grading crew, surveyor, or concrete subcontractor scheduled on a commercial parcel in Gastonia, a clearing delay costs money down the entire critical path. We provide commercial land clearing, site-plan brush mulching, and timber removal for builders, general contractors, and commercial property owners across Gastonia and Gaston County.",
-        "From retail outparcels and industrial flex lots along Franklin Boulevard, Cox Road, and Wilkinson Boulevard to light-industrial and subdivision sites off US-321 and I-85, we clear strictly to your staked limits of disturbance and hand off a clean site.",
+        "When you have a larger wooded tract, a commercial lot, or a builder project in Gastonia, North Carolina, you want a crew that clears what needs to go without wrecking the rest of the property. We handle commercial land clearing, lot prep, and light site prep for local business owners, developers, and contractors across Gaston County.",
+        "We care about land preservation and sustainable clearing. From commercial corners along Franklin Boulevard, Cox Road, and Wilkinson Boulevard to larger wooded acreage off US-321 and I-85, Josh meets you on site to walk your staked lines and give you a straight written quote.",
     ],
     "hero_checks": [
-        "Cleared strictly to staked limits of disturbance",
-        "Tree-save zones & stream buffers respected",
-        "COI provided promptly for GCs & owners",
-        "Direct communication with the operator on site",
+        "Sustainable clearing that respects tree-save & buffer zones",
+        "Cleared strictly to your staked property & project lines",
+        "Insured local crew with COI ready for owners & contractors",
+        "Josh walks your site with you for a straight written quote",
     ],
-    "form_title": "Request a Commercial Land Clearing Bid",
-    "form_sub": "Send us your parcel location in Gastonia or site-plan details. We will walk the site and turn around a written proposal promptly.",
+    "form_title": "Request a Commercial Land Clearing Quote",
+    "form_sub": "Tell us where your commercial property is in Gastonia. Josh will walk the site with you and send a clear written quote.",
     "notes_label": "Project scope, parcel location & schedule",
-    "notes_ph": "Commercial outparcel, flex building lot, subdivision phase, acreage, target start date...",
-    "trust_fourth": ("Schedule-Driven Execution", "Clean hand-off to your grading & erosion crew"),
+    "notes_ph": "Commercial lot, large wooded acreage, business use, target start date...",
+    "trust_fourth": ("Sustainable Site Prep", "Protects the land while clearing what needs to go"),
     "process_eyebrow": "HOW COMMERCIAL CLEARING WORKS",
     "process_h2": "What Our Commercial Land Clearing Process Is",
     "process_intro": (
-        "We keep commercial clearing straightforward for project managers, superintendents, and commercial landowners in Gastonia."
+        "We keep commercial projects and large-acreage clear-outs simple for property owners and contractors in Gastonia."
     ),
     "steps": [
         (
-            "Site Walk & Plan Review",
-            "We meet you or your site superintendent on the parcel in Gastonia to walk the staked limits of disturbance (LOD), tree-save fencing, silt-fence lines, and construction entrance location.",
+            "Site Walk With Josh",
+            "Josh meets you or your builder on the property in Gastonia (a quick photo beforehand helps, never required). Together you walk your staked lines, buffer trees, and entry point.",
         ),
         (
-            "Firm Written Proposal & COI",
-            "We deliver a clear written bid broken down by clearing, excavator stump/timber removal, and haul-off, along with our certificate of insurance.",
+            "Clear Written Quote & COI",
+            "You get a straight written quote covering brush mulching, heavy timber removal, and haul-off if needed, along with our proof of insurance.",
         ),
         (
-            "Clearing to Staked Limits",
-            "We clear brush, saplings, and trees 8 inches and wider inside the LOD, pull root balls from structural and parking zones, and haul off timber so no debris piles block your grading crew.",
+            "Clean, Careful Clearing",
+            "Our compact track loader and CAT forestry mulcher clears brush and saplings inside your lines, while our excavator handles trees 8 inches and wider where full removal is needed.",
         ),
         (
-            "Superintendent Sign-Off Walk",
-            "We walk the parcel with your team prior to demobilization to verify that all clearing limits, buffers, and access lanes meet your spec.",
+            "Final Site Walk-Through",
+            "We walk the cleared property with you before we load up to make sure your buffers, boundaries, and access lanes look right.",
         ),
     ],
     "process_after": (
-        "We also clear overgrown commercial holding parcels in Gastonia for real estate brokers and developers who need civil engineers, "
-        "geotechnical drillers, and prospective buyers to see and access the site before final engineering."
+        "We also clear overgrown commercial holding lots in Gastonia so real estate agents, engineers, "
+        "and buyers can walk the land comfortably before site development starts."
     ),
     "areas_eyebrow": "GASTON COUNTY COMMERCIAL CLEARING",
     "areas_h2": "Where We Serve",
@@ -440,35 +440,35 @@ COMMERCIAL_CLEARING_DATA = {
         "View our main Gastonia land clearing page or explore commercial land clearing across surrounding Gaston County corridors."
     ),
     "where_we_serve_cards": lib.sub_pillar_wws_cards("land", "commercial-land-clearing", "Commercial Land Clearing"),
-    "depth_eyebrow": "COMMERCIAL SITE CLEARING IN GASTONIA",
-    "depth_h2": "Reliable Commercial Lot Clearing & Pre-Development Prep in Gastonia, NC",
-    "depth_prose_html": """            <h3>Clearing to Staked Limits Along Gastonia&rsquo;s Commercial Corridors</h3>
-            <p>Commercial parcels around Gastonia &mdash; whether along US-74 (Franklin Boulevard), N. New Hope Road, Bessemer City Road, or the US-321 and I-85 interchanges &mdash; rarely allow margin for sloppy work. Civil site plans specify exact limits of disturbance, street-yard tree preservation strips, stormwater detention footprints, and neighboring residential buffer zones. Crossing a flagged tree-save line by ten feet with a machine can trigger city landscaping penalties or delay a grading permit inspection.</p>
-            <p>Because our crew is owner-operated, the person who walks the staked site plan with your project manager is the same person sitting in the cab on clearing day. We verify every stake and ribbon before cutting, drop all timber inward away from rights-of-way and adjacent buildings, and leave perimeter buffer trees undamaged.</p>
+    "depth_eyebrow": "COMMERCIAL LAND CLEARING IN GASTONIA",
+    "depth_h2": "Sustainable Commercial Projects, Lot Prep & Large-Acreage Clearing",
+    "depth_prose_html": """            <h3>Protecting the Land While Clearing Commercial Properties in Gastonia</h3>
+            <p>Whether you own a commercial lot along Franklin Boulevard, New Hope Road, or Bessemer City Road, or a large wooded tract near US-321 and I-85, good site prep starts with respect for the land. Most commercial jobs in Gastonia, North Carolina have strict tree-save zones, street buffers, and neighbor lines. Knocking down trees outside your stakes can bring city fines or slow down your whole project.</p>
+            <p>We care about land preservation. We work closely with business owners, landowners, and local contractors on bigger acreage and commercial projects to clear what needs to go in a clean, sustainable way. Josh walks every stake and ribbon with you first so the trees you want to keep stay safe and undamaged.</p>
 
-            <h3>Pre-Engineering &amp; Geotechnical Access Clearing</h3>
-            <p>Long before a grading permit is issued on a wooded commercial tract in Gaston County, civil engineers, wetland delineators, boundary surveyors, and geotech boring rigs have to get onto the property. If a four-acre commercial corner is choked with ten-foot briars, privet, and young pine, survey crews lose days hacking sightlines by hand and drill rigs cannot reach test-pit locations.</p>
-            <p>For pre-development and brokerage parcels, we use low-ground-pressure tracked forestry mulchers to open clean access grids, boundary lines, and understory sightlines without uprooting stumps or disturbing the soil horizon. That lets your engineering team finish topos and borings fast &mdash; and lets commercial buyers walk the tract in street shoes &mdash; before you trigger bare-earth grading permits.</p>
+            <h3>Pre-Development Access &amp; Lot Prep Before Building</h3>
+            <p>Long before building starts on a wooded property in Gaston County, surveyors, engineers, and buyers need to walk the ground. When a commercial tract is choked with thick brush, tangled vines, and volunteer pines, crews lose days fighting through the woods just to see the land.</p>
+            <p>For early lot prep and site development, our compact track loader and CAT forestry mulcher opens clean paths, boundary lines, and clear views without ripping up the soil. The wood mulch stays on the forest floor to help stop erosion, and buyers or crews can walk the property right away.</p>
 
-            <h3>Full Structural Clearing for Pads, Parking Lots &amp; Detention Basins</h3>
-            <p>Once your commercial site is permitted and ready for earthwork, surface mulching is replaced by full structural clearing. Across future building pads, asphalt parking lots, truck courts, and stormwater basin embankments, all standing timber and root systems must be removed so your earthwork contractor can cut and compact clean subgrades.</p>
-            <p>We handle light brush and saplings under 8 inches mechanically and bring in an excavator for <strong>trees 8 inches in diameter and wider</strong> &mdash; felling the timber safely, digging out the root balls, and hauling logs and woody debris off the site. Because open burning is prohibited or impractical along busy Gastonia commercial corridors, hauling heavy timber and mulching perimeter brush keeps your jobsite smoke-free and compliant.</p>
+            <h3>Full Clearing for Building Sites, Parking Areas &amp; Larger Acreage</h3>
+            <p>When a commercial job is ready for full construction, surface mulching is only part of the work. Under future buildings, parking lots, and driveways, standing trees and buried roots have to come out cleanly so your next contractor has solid ground to work with.</p>
+            <p>We clear brush and saplings under 8 inches with our CAT forestry mulcher and bring in an excavator for <strong>trees 8 inches in diameter and wider</strong>. We take down heavy timber safely, pull root balls where needed, and haul logs off the property. That keeps your job smoke-free with zero burn piles along busy Gastonia roads or near a neighboring home.</p>
 
-            <h3>Right-of-Way &amp; Subcontractor Coordination</h3>
-            <p>On private commercial access roads, shared commercial driveways, and internal site easements, we contract directly with the property owner, developer, or general contractor. For public utility, municipal water and sewer, or pipeline corridor clearing in Gaston County, we work strictly as a specialized clearing subcontractor under the prime utility or civil contractor.</p>
+            <h3>Working With Local Contractors &amp; Business Owners</h3>
+            <p>Whether you are opening up family-owned land for a future business use, clearing a commercial lot, or teaming up as a contractor on a big wooded tract in North Carolina, we are glad to take on the work. For private commercial drives and easements we work straight for the owner or builder; on public utility corridors we work as a clearing subcontractor under the prime crew.</p>
 
-            <h3>Commercial Permits, Tree Buffers &amp; Erosion Compliance (Confirm Locally)</h3>
-            <p>Commercial land disturbance in Gastonia involves coordinated city, county, and state oversight. Always confirm your project&rsquo;s specific permit conditions with the city or county before clearing starts:</p>
+            <h3>Local Permits, Tree Buffers &amp; Utility Checks (Confirm Locally)</h3>
+            <p>Commercial projects in Gastonia and Gaston County follow city, county, and state rules. Always confirm the exact rules for your job before clearing starts:</p>
             <ul>
-              <li><strong>Erosion &amp; Sedimentation Control Permits:</strong> Commercial land disturbance over one acre requires an approved erosion and sedimentation control plan through <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a> or the local delegated program. Typically, the construction entrance and perimeter silt fence must be staked or installed per the approved sequence before full bare-earth grubbing begins.</li>
-              <li><strong>City of Gastonia UDO Buffers &amp; Street Trees:</strong> Commercial developments inside <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a> jurisdiction or <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a> often earn credit for preserving existing healthy canopy trees in street yards and residential transitional buffers. We protect those designated save areas with zero-intrusion clearing.</li>
-              <li><strong>Watershed &amp; Stream Buffers:</strong> Commercial tracts draining to the South Fork Catawba River, Catawba mainstem, or local water-supply watersheds must maintain undisturbed riparian buffers per state and <a href="https://www.duke-energy.com/community/lakes/services" target="_blank" rel="noopener">Duke Energy Lake Services</a> rules.</li>
-              <li><strong>Underground Utility Locates:</strong> Commercial corridors along Franklin Boulevard, Cox Road, and US-321 contain dense fiber, gas, water, and three-phase power infrastructure. Confirm all <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> and private utility locates before any stump extraction.</li>
+              <li><span class="ui-strong">One-Acre Erosion Rules:</span> Bare-earth clearing over one acre in North Carolina usually requires an erosion plan through <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a> or the local office. Make sure silt fencing and entry lanes are set per your plan before stump work starts.</li>
+              <li><span class="ui-strong">City Tree Buffers:</span> Projects inside <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a> limits or <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a> often save healthy trees along streets and near a neighboring home. We keep our tracks completely out of those save zones.</li>
+              <li><span class="ui-strong">Creek &amp; River Buffers:</span> Tracts draining toward the South Fork Catawba River or local creeks must keep required green buffers under state and <a href="https://www.duke-energy.com/community/lakes/services" target="_blank" rel="noopener">Duke Energy Lake Services</a> rules.</li>
+              <li><span class="ui-strong">Utility Locates:</span> Busy roads like Franklin Boulevard, Cox Road, and US-321 carry buried gas, water, fiber, and power lines. Always confirm <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> locates before any digging or stump removal.</li>
             </ul>
 
-            <h3>What Is Included &mdash; and What We Do Not Do</h3>
-            <p>Our commercial land clearing proposals include the pre-work site walk, insurance documentation, equipment mobilization, mechanical brush and timber clearing within staked limits, root-ball removal and haul-off where specified, and a completion walk with your superintendent.</p>
-            <p>To keep trade boundaries crystal clear: we do not perform mass grading, building pad compaction, import/export dirt hauling, curb/gutter, or foundation excavation; we do not offer invasive species or kudzu eradication; and we never apply herbicides. <strong>We clear the parcel and hand it off ready for your grading contractor.</strong></p>""",
+            <h3>What Is Included in Your Commercial Clearing Quote</h3>
+            <p>Every commercial quote covers Josh walking the property with you, proof of insurance, bringing our compact track loader on site, clean mechanical brush and timber clearing inside your staked lines, stump removal and haul-off where needed, and a final walk-through together.</p>
+            <p>We keep our scope plain and honest: we do not do mass grading, dirt hauling, paving, or foundation excavation; we do not offer invasive species or kudzu spray programs; and we never use herbicides. <strong>We clear your commercial property cleanly and hand it off ready for your next crew.</strong></p>""",
     "figures": [
         (
             "work-in-progress",
@@ -732,10 +732,10 @@ OUTBUILDING_CLEARING_DATA = {
     "city_slug": "gastonia-nc",
     "silo_key": "land",
     "form_option": "Land Clearing",
-    "title": "Clearing for Pools, Barns & Outbuildings in Gastonia, NC | Pool, Shop & Barn Sites",
+    "title": "Site Clearing Gastonia NC | Pools, Barns & Outbuildings",
     "meta_desc": (
-        "Site clearing for pools, pole barns, detached garages & workshops in Gastonia, NC. "
-        "Trees & root balls removed cleanly. Free estimates: (704) 397-3652."
+        "Site clearing & lot prep in Gastonia, NC for pools, barns, shops & detached garages. "
+        "Careful work around your home & yard. Free estimates: (704) 397-3652."
     ),
     "og_image": "ctl-mulcher-mountain-clearing-haul-off",
     "hero_image": "ctl-mulcher-mountain-clearing-haul-off",
@@ -745,47 +745,47 @@ OUTBUILDING_CLEARING_DATA = {
         ("Clearing for Pools, Barns & Outbuildings in Gastonia, NC", "outbuilding-site-clearing-gastonia-nc"),
     ],
     "eyebrow": "POOLS, SHOPS, POLE BARNS & DETACHED GARAGES",
-    "h1": "Clearing for Pools, Barns & Outbuildings in Gastonia, NC",
+    "h1": "Site Clearing Gastonia NC",
     "hero_lead": [
-        "Adding an in-ground pool, metal workshop, detached garage, or horse barn on a Gastonia property often means pushing back the backyard woods line or clearing a wooded corner of your acreage. You need the trees, brush, and underground root balls completely gone from the project footprint — without wrecking your existing lawn, driveway, or septic system on the way in.",
-        "We clear dedicated footprints for pools, barns, sheds, and accessory buildings across Gastonia and Gaston County, walking the staked layout with you first and leaving bare, root-free ground ready for your pool builder or concrete crew.",
+        "Adding a swimming pool, metal workshop, detached garage, or barn on your Gastonia home property often means pushing back the backyard woods line or clearing a wooded corner of your rural land. You want the brush, trees, and roots cleanly cleared out of your building site without tearing up your yard, driveway, or septic system.",
+        "We offer careful site clearing services and lot prep for pools, barns, sheds, and shops across Gastonia and Gaston County. Josh meets you on site to walk your staked corners (a quick photo ahead of time helps, never required) and gives you a straight written quote.",
     ],
     "hero_checks": [
-        "Complete stump & root-ball removal under slabs & pools",
-        "Overhanging pine & oak limbs cleared back from roofs & water",
-        "Low-ground-pressure tracks protect existing lawns",
-        "100% mechanical clearing — ready for your builder",
+        "Complete stump & root removal under slabs, barns & pools",
+        "Clean woodland edge finished with our CAT forestry mulcher",
+        "Careful around your existing house, lawn & septic lines",
+        "Josh walks your building site first for a clear quote",
     ],
-    "form_title": "Get a Free Pool or Outbuilding Clearing Estimate",
-    "form_sub": "Tell us what you are building on your Gastonia property. We will walk the footprint with you and give you a firm written price.",
+    "form_title": "Get a Free Site Clearing Quote",
+    "form_sub": "Tell us what you are planning on your Gastonia property. Josh will walk the spot with you and give you a straight written quote.",
     "notes_label": "What are you building & what needs to be cleared?",
-    "notes_ph": "In-ground pool, 30x40 shop, pole barn, pushing back backyard tree line, approximate size...",
-    "trust_fourth": ("Careful Around Existing Homes", "Lawn-friendly access & precise footprint clearing"),
-    "process_eyebrow": "HOW OUTBUILDING & POOL CLEARING WORKS",
-    "process_h2": "What Our Pool, Barn & Outbuilding Clearing Process Is",
+    "notes_ph": "In-ground pool, 30x40 shop, pole barn, pushing back backyard woods, approximate size...",
+    "trust_fourth": ("Careful Around Your Home", "Lawn-friendly access & clean building site prep"),
+    "process_eyebrow": "HOW OUTBUILDING & POOL SITE CLEARING WORKS",
+    "process_h2": "What Our Site Clearing Process Is",
     "process_intro": (
-        "When you already live on the property in Gastonia, clearing for a backyard pool or detached shop requires surgical care around your yard and utilities."
+        "When you already live in the house, clearing a spot for a pool, barn, or shop takes extra care around your yard and utilities."
     ),
     "steps": [
         (
-            "Footprint & Access Walk",
-            "We meet you in your Gastonia yard or pasture to check the staked pool or barn corners, plan the cleanest entry path from the street, and mark septic tanks, drainfields, and keeper trees.",
+            "Walk the Building Site With Josh",
+            "Josh meets you at your Gastonia home wherever works best for you. Together you look over your staked corners, pick the cleanest path from the street, and mark septic lines and keeper trees.",
         ),
         (
-            "Written Project Price",
-            "You receive one firm written price covering the building footprint, any sunlight or roof-clearance buffer around it, root-ball extraction, and timber haul-off.",
+            "Straight Written Quote",
+            "You get one clear written quote for your site services covering the building footprint, brush removal along the edge, root removal, and log haul-off.",
         ),
         (
-            "Tree Removal, Stumping & Perimeter Mulching",
-            "We fell trees 8 inches and wider with an excavator, pull every root ball out of the slab or pool zone, haul off the logs, and mulch the new woods edge into a neat transition.",
+            "Clearing, Stumping & Edge Mulching",
+            "We handle trees 8 inches and wider with an excavator, pull root balls out of the building zone, haul logs away, and use our CAT forestry mulcher to leave the new wood line neat.",
         ),
         (
-            "Final Inspection Walk",
-            "We walk the cleared pad area with you to make sure the footprint is clean, wide enough for your builder's machines, and ready for excavation or grading.",
+            "Final Walk-Through",
+            "We walk the cleared building site with you to make sure there is plenty of room for your pool builder or concrete crew to get to work.",
         ),
     ],
     "process_after": (
-        "Most backyard pool clearings, workshop footprints, and barn sites in Gastonia are completed in one to two days."
+        "Most backyard pool sites, shop spots, and barn clearings in Gastonia wrap up in one to two days."
     ),
     "areas_eyebrow": "GASTON COUNTY OUTBUILDING & POOL CLEARING",
     "areas_h2": "Where We Serve",
@@ -793,31 +793,31 @@ OUTBUILDING_CLEARING_DATA = {
         "Return to our main Gastonia land clearing guide or view pool, barn, and outbuilding site clearing in neighboring Gaston County towns."
     ),
     "where_we_serve_cards": lib.sub_pillar_wws_cards("land", "outbuilding-site-clearing", "Clearing for Pools, Barns & Outbuildings"),
-    "depth_eyebrow": "POOL, SHOP & BARN CLEARING GUIDE",
-    "depth_h2": "Preparing Pool Envelopes, Workshop Pads & Barn Sites in Gastonia",
-    "depth_prose_html": """            <h3>Clearing for In-Ground Swimming Pools in Gastonia Backyards</h3>
-            <p>When a pool builder stakes out an in-ground fiberglass or gunite pool in a wooded Gastonia backyard &mdash; whether in Gardner Park, Robinwood, or off New Hope Road &mdash; clearing just the twenty-by-forty-foot water footprint is never enough. First, the pool excavator and concrete trucks need a working apron around the shell plus room for patio decking, equipment pads, and required safety fencing. Second, if tall loblolly pines or sweetgums are left leaning right over the pool fence, pine needles and gumballs will clog your skimmers year-round and invasive roots will push up under concrete pool decks.</p>
-            <p>We help homeowners clear a smart sunlight and maintenance envelope around the pool: using an excavator to remove trees 8 inches and wider and extract all root balls across the pool and deck zone, pushing the woods line back far enough to let afternoon sun warm the water, and finishing the new woodland edge with our forestry mulcher so it looks neat from your back porch.</p>
+    "depth_eyebrow": "POOL, SHOP & BARN SITE CLEARING GUIDE",
+    "depth_h2": "Clean Building Site Prep for Pools, Workshops & Barns in Gastonia",
+    "depth_prose_html": """            <h3>Site Prep for Backyard Swimming Pools in Gastonia</h3>
+            <p>When you plan a new pool behind your house in Gardner Park, Robinwood, or off New Hope Road, clearing just the water shape is never enough. Your pool crew needs room around the edge for equipment, decking, and a fence. Plus, pushing tall pines and sweetgums back keeps needles out of your skimmer and lets warm afternoon sun hit the water.</p>
+            <p>Our site clearing services open up the exact footprint you need. We pull trees 8 inches and wider along with their roots out of the pool zone, haul the logs off, and use our compact track loader and CAT forestry mulcher to clean up the new woods edge so your backyard looks great from the porch.</p>
 
-            <h3>Clearing for Detached Garages, Metal Shops &amp; Pole Barns</h3>
-            <p>Across the one-to-ten-acre properties off Union Road, Robinson Road, and south toward Chapel Grove and Crowders Creek, detached 30&times;40 or 40&times;60 metal workshops, RV garages, and horse barns are among the most popular upgrades. Often the flattest, most practical spot for a new shop sits just inside the tree line at the edge of the yard, where decades of saplings, briars, and mature pines have taken over.</p>
-            <p>For concrete-slab shops and post-frame barns, we clear both the building pad and the gravel approach lane leading to the roll-up doors. Every stump and root ball inside the slab and apron area is dug out completely with our excavator and hauled off so your concrete or grading contractor is not fighting buried pine roots when setting forms or drilling post holes.</p>
+            <h3>Lot Prep for Detached Garages, Metal Shops &amp; Rural Barns</h3>
+            <p>Across the one-to-ten-acre rural lots off Union Road, Robinson Road, and south toward Chapel Grove and Crowders Creek, metal shops, garages, and barns are a favorite upgrade. Often the flattest spot sits right inside the woods line where brush, saplings, and pines have grown up over the years.</p>
+            <p>For concrete slabs and pole barns, good site preparation means clearing both the building site and the drive leading to the doors. We pull stumps and roots out of the slab area so your concrete crew is not fighting buried wood when they start work. If you also want trail clearing or brush removal into the woods behind the barn, we can handle that on the same visit.</p>
 
-            <h3>Protecting Your Existing Lawn, Driveway &amp; Septic System</h3>
-            <p>Clearing a raw vacant lot is one thing; bringing clearing equipment onto a property where you already have a finished home, asphalt driveway, irrigation lines, and a septic drainfield is another. One careless turn on wet grass or driving heavy iron over a shallow septic lateral can cause thousands of dollars in yard damage.</p>
-            <p>Before we unload at your Gastonia home, we walk the exact travel path from the street to the backyard project area. We locate septic tanks and nitrification lines so our tracks never cross them, run compact rubber-tracked equipment that distributes weight gently, and wait for dry weather windows so we leave your lawn and driveway intact.</p>
+            <h3>Protecting Your House, Yard &amp; Septic System</h3>
+            <p>Working on a lot where you already live is very different from clearing raw land. You have a finished house, a driveway, grass, and a septic field to protect. One bad turn on wet ground or driving heavy iron over septic lines can cause expensive damage.</p>
+            <p>Before we unload at your home, Josh walks the exact path from the street to your backyard work area. We stay completely off your septic tank and drain lines, use rubber-tracked machines that go easy on grass, and wait for dry ground after heavy rain.</p>
 
-            <h3>Setbacks, Accessory Permits &amp; NC 811 Locates (Confirm Locally)</h3>
-            <p>Outbuildings and swimming pools have specific zoning and utility considerations in Gastonia. Always confirm the rules for your property with the city or county before clearing begins:</p>
+            <h3>Setbacks, Local Rules &amp; NC 811 Checks (Confirm Locally)</h3>
+            <p>Pools, barns, and detached shops follow local setback rules in Gastonia and Gaston County. Always check with the city or county before your clearing work starts:</p>
             <ul>
-              <li><strong>Side &amp; Rear Setbacks:</strong> Both the <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a> and <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a> enforce property-line setback rules for detached garages, barns, and swimming pools, as well as septic tank and well setback distances. Having your footprint staked before we clear ensures you do not clear inside a restricted setback or buffer.</li>
-              <li><strong>Watershed &amp; Impervious Limits:</strong> On parcels near water-supply watersheds or South Fork / Catawba tributaries, check impervious-surface and stream-buffer limits through local planning or <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a>.</li>
-              <li><strong>Private &amp; Public Underground Lines:</strong> Backyards frequently contain buried electric feeds to well houses, propane lines, irrigation pipes, and public utilities. Always call <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> before stump digging starts, and point out any private yard lines during our walk-through.</li>
+              <li><span class="ui-strong">Property Line Setbacks:</span> Both the <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a> and <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a> have rules on how close a pool, shop, or barn can sit to property lines, wells, and septic tanks. Staking your corners ahead of time keeps our work right where it belongs.</li>
+              <li><span class="ui-strong">Creek &amp; Watershed Rules:</span> If your land sits near a creek or the South Fork Catawba River, check local buffer rules through the county or <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a>.</li>
+              <li><span class="ui-strong">Buried Yard Lines:</span> Backyards often hide power lines to sheds, water lines, or gas lines. Call <a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a> before any stump work starts and point out any private lines during your walk with Josh.</li>
             </ul>
 
-            <h3>What Is Included &mdash; and What We Do Not Do</h3>
-            <p>Your written price covers our backyard or pasture walk-through, equipment mobilization, 100% mechanical brush mulching and tree removal (including excavator removal and haul-off for trees 8 inches and wider), full root-ball extraction under the future pool or building pad, and a final walk with you.</p>
-            <p>We do not dig swimming pool shells, pour concrete slabs, build house/barn pads, or perform finish grading; we do not offer kudzu or invasive species eradication; and we never apply herbicides. <strong>We clear the footprint cleanly and hand it off to your pool builder or grading contractor.</strong></p>""",
+            <h3>What Is Included in Your Site Clearing Quote</h3>
+            <p>Every written quote covers Josh walking your yard or rural site with you, bringing our equipment on site, 100% mechanical brush removal and mulching, excavator removal and haul-off for trees 8 inches and wider, stump removal in the building zone, and a final walk-through. Cost varies by tree count and access, which is why we always walk it first.</p>
+            <p>We keep our services honest: we do not dig swimming pools, pour concrete slabs, build house pads, or do finish grading; we do not offer kudzu or invasive species spray programs; and we never use herbicides. <strong>We clear your building site cleanly and hand it off ready for your builder.</strong></p>""",
     "figures": [
         (
             "full-lot-clearing",

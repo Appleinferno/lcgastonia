@@ -193,10 +193,10 @@ BUSH_HOGGING_DATA = {
     "city_slug": "gastonia-nc",
     "silo_key": "brush",
     "form_option": "Brush Clearing",
-    "title": "Bush Hogging in Gastonia, NC | Field, Pasture & Acreage Mowing",
+    "title": "Bush Hogging Gastonia NC | Brush Hogging & Field Clearing",
     "meta_desc": (
-        "Heavy-duty bush hogging, rotary field mowing & acreage cutting in Gastonia and Gaston County, NC. "
-        "Fields, pastures & vacant tracts. Free estimates: (704) 397-3652."
+        "Professional bush hogging, brush hogging & field clearing in Gastonia and Gaston County, NC. "
+        "Affordable rates on flat fields & pastures. Free estimates: (704) 397-3652."
     ),
     "og_image": "ctl-mulcher-mountain-clearing",
     "hero_image": "ctl-mulcher-mountain-clearing",
@@ -206,48 +206,48 @@ BUSH_HOGGING_DATA = {
         ("Bush Hogging in Gastonia, NC", "bush-hogging-gastonia-nc"),
     ],
     "eyebrow": "HEAVY ROTARY MOWING FOR FIELDS, PASTURES & ACREAGE",
-    "h1": "Bush Hogging in Gastonia, NC",
+    "h1": "Bush Hogging Gastonia NC",
     "hero_lead": [
-        "When an open field, rural pasture, vacant holding tract, or wide utility easement in Gastonia grows past knee-high into waist-deep fescue, broomstraw, dogfennel, blackberry briars, and young woody sprouts, a regular lawn mower is out of its league. Our heavy-duty bush hogging and tracked rotary cutting service knocks down tall fields and rough acreage quickly and cleanly.",
-        "From two-acre residential meadows off Union Road and Robinson Road to twenty-acre pastures and commercial holding parcels out toward Dallas, Bessemer City, and Crowders Creek, we walk the field first and bring the right machine for the thickness of your growth.",
+        "When an open pasture, vacant lot, or field in Gastonia, North Carolina grows waist-deep in fescue, broomstraw, briars, and young sprouts, a regular lawn mower cannot touch it. We actually cut our teeth on pasture and field clearing, so professional bush hogging and brush hogging is right in our wheelhouse.",
+        "Better yet, we also run a compact track loader with a CAT forestry mulcher. If parts of your property have grown thicker than a standard brush hog can handle, we can still clear the whole job faster, flatter, and cleaner — with affordable rates on flat fields. Call Josh for a free on-site walk-through and written quote.",
     ],
     "hero_checks": [
-        "Cuts tall grass, broomstraw, briars & young sprouts cleanly",
-        "Backed by tracked forestry mulchers if corners have thick saplings",
-        "Protects pastures, meadows & vacant tracts from turning into woods",
-        "Direct line to the local Gaston County operator",
+        "We cut our teeth on pastures — affordable rates on flat fields",
+        "Bush hogging + CAT forestry mulcher for thicker brush corners",
+        "Flatter, cleaner finish with mulch left to help stop erosion",
+        "Josh walks your property first for a straight written quote",
     ],
-    "form_title": "Get a Free Bush Hogging Estimate",
-    "form_sub": "Tell us where your field or acreage is in Gastonia and roughly how many acres need to be bush hogged.",
+    "form_title": "Get a Free Bush Hogging Quote",
+    "form_sub": "Tell us where your field or vacant lot is in Gastonia. Josh will walk your property and give you a fair written quote.",
     "notes_label": "Tell us about the field or lot",
-    "notes_ph": "Approx. acreage, height of grass/weeds, any saplings or briar corners, how long since last cut...",
-    "trust_fourth": ("Bush Hog + Mulcher Capability", "We handle both open grass & thick sapling edges"),
+    "notes_ph": "Approx. acres, flat or hilly, grass/brush height, any sapling edges...",
+    "trust_fourth": ("Bush Hog + CAT Mulcher", "Open grass & thick sapling edges handled in one visit"),
     "process_eyebrow": "HOW OUR BUSH HOGGING SERVICE WORKS",
     "process_h2": "What Our Bush Hogging Process Is",
     "process_intro": (
-        "Tall grass and broomstraw can hide ditches, rocks, and old fence wire. "
-        "Our four-step bush hogging process keeps your property safe and leaves an even cut."
+        "Tall grass and weeds can hide ditches, rocks, and old fence wire. "
+        "Here is how we keep your property safe and leave a clean, even cut."
     ),
     "steps": [
         (
-            "Field Walk & Obstacle Check",
-            "We walk the field edges and high spots with you in Gastonia to identify hidden ditches, rock outcrops, well heads, septic lids, or downed wire before mowing.",
+            "Walk the Field With Josh",
+            "Josh meets you on your Gastonia property wherever works best for you (a quick photo ahead of time helps, never required). Together you spot ditches, rocks, well heads, and old fence wire.",
         ),
         (
-            "Straight Written Price",
-            "You get one clear written price based on the acreage, grass/brush height, slope, and whether any heavy sapling edges also need mulching.",
+            "Fair Written Quote",
+            "You get one clear written quote based on your acreage, slope, and brush thickness. Flat pastures and open fields are fast work for us and priced very fairly.",
         ),
         (
-            "Heavy-Duty Rotary Cutting",
-            "We cut and shred the tall grass, weeds, briars, and light one-to-two-inch sprouts evenly across the field, working carefully around fence posts and shade trees.",
+            "Bush Hogging & Brush Mulching",
+            "We cut tall grass, weeds, and briars evenly across the field — and if corners have woody saplings, our CAT forestry mulcher knocks those back flat on the same trip.",
         ),
         (
             "Final Field Check",
-            "We inspect the finished cut with you so your pasture, meadow, or vacant tract is clean, walkable, and ready for the season.",
+            "We walk the finished field with you so your pasture, hunting land, or vacant lot is clean, walkable, and ready to enjoy.",
         ),
     ],
     "process_after": (
-        "Most two-to-ten-acre bush hogging jobs in Gastonia and Gaston County are completed in a single day."
+        "Most two-to-ten-acre bush hogging and brush hogging jobs in Gastonia finish in a single day."
     ),
     "areas_eyebrow": "GASTON COUNTY BUSH HOGGING",
     "areas_h2": "Where We Serve",
@@ -256,40 +256,40 @@ BUSH_HOGGING_DATA = {
     ),
     "where_we_serve_cards": lib.sub_pillar_wws_cards("brush", "bush-hogging", "Bush Hogging"),
     "depth_eyebrow": "GASTONIA BUSH HOGGING FIELD GUIDE",
-    "depth_h2": "Keeping Fields, Pastures & Vacant Acreage Open in Gastonia, NC",
-    "depth_prose_html": """            <h3>What Bush Hogging Does &mdash; and Why Timing Matters in Gaston County</h3>
-            <p>In the North Carolina Piedmont, an open field never stays static. Between April and October, unmowed fescue and clover give way to four-foot broomstraw, pokeweed, horseweed, goldenrod, and thorny blackberry runners. Right underneath that tall weed canopy, thousands of winged sweetgum, loblolly pine, and eastern red cedar seedlings germinate in the damp red clay. If you bush hog a field once or twice a year while those tree seedlings are still pencil-to-thumb thick, rotary blades slice them off cleanly and grass keeps dominating the ground.</p>
-            <p>If you let that same Gastonia field go four or five years without a cut, those seedlings turn into three-to-six-inch woody trees that will shatter a standard tractor gearbox &mdash; turning a routine bush hogging job into a full forestry mulching reclamation project. Regular bush hogging is the single best insurance policy for keeping open Gaston County land open.</p>
+    "depth_h2": "Affordable Bush Hogging & Land Management for Gastonia Fields",
+    "depth_prose_html": """            <h3>Why Regular Brush Hogging Keeps Your Land Open</h3>
+            <p>In North Carolina, an open field never stays still for long. Between spring and fall, unmowed fescue gives way to tall broomstraw, weeds, and thorny briars. Right underneath that tall grass, thousands of sweetgum, pine, and cedar seedlings take root. Cut your field once or twice a year while those sprouts are still thin, and your grass stays healthy and open.</p>
+            <p>Let that same Gastonia field sit four or five years without cutting, and those sprouts grow into thick woody trees that will break a standard brush hog. Regular hogging services are the easiest, most affordable way to keep your pasture or vacant lot looking great.</p>
 
-            <h3>Bush Hogging vs. Forestry Mulching: Having Both on One Crew</h3>
-            <p>Many property owners around Gastonia call a tractor mowing guy only to be told, &ldquo;The back two acres and the fence line are too thick for my tractor.&rdquo; Because Land Clearing Gastonia runs both heavy-duty rotary brush cutting equipment and high-flow tracked forestry mulchers, you never get stuck with a half-finished field:</p>
+            <h3>Bush Hogging vs. Our CAT Forestry Mulcher</h3>
+            <p>A lot of landowners around Gastonia call a tractor guy only to hear, &ldquo;The back corner and fence row are too thick for my brush hog.&rdquo; Because we run both rotary cutting gear and a compact track loader with a CAT forestry mulcher, you get the whole job done cleanly in one visit:</p>
             <ul>
-              <li><strong>Bush Hogging (Open Grass, Weeds &amp; Light Sprouts):</strong> Ideal for open pastures, hay meadows, large residential lots, and commercial holding tracts where growth consists of tall grass, weeds, briars, and woody stems up to roughly 1 to 2 inches thick.</li>
-              <li><strong>Forestry Mulching (Woody Saplings 2&Prime; to 8&Prime; &amp; Heavy Edges):</strong> Where the perimeter woods line has crept thirty feet into your field or low wet corners have grown up in dense sweetgum and willow poles up to 8 inches thick, our tracked mulcher grinds the woody growth back to the fence line so the whole field is reclaimed at once.</li>
+              <li><span class="ui-strong">Bush Hogging &amp; Brush Hogging (Grass, Weeds &amp; Light Sprouts):</span> Great for open pastures, meadows, vacant lots, and fields with tall grass, briars, and sprouts up to 1 or 2 inches thick.</li>
+              <li><span class="ui-strong">CAT Forestry Mulching (Thick Brush &amp; Small Trees 2&Prime; to 8&Prime;):</span> Faster and more thorough than bush hogging when thick saplings have crept into your field. It leaves the ground flatter and spreads fresh wood mulch to help stop erosion.</li>
             </ul>
-            <p>And if you have deadfall or unwanted <strong>trees 8 inches in diameter and wider</strong> out in the field, we can bring an excavator to remove them and haul the logs away.</p>
+            <p>If you also have deadfall or unwanted <strong>trees 8 inches in diameter and wider</strong> out in the field, we can bring in an excavator for heavy tree removal and haul the logs away.</p>
 
-            <h3>Properties We Bush Hog Across Gastonia</h3>
-            <p>Our bush hogging service covers a wide range of rural, residential, and commercial land across Gaston County:</p>
+            <h3>Properties We Cut Across Gastonia &amp; Gaston County</h3>
+            <p>Our bush hogging and land management work helps all kinds of property owners around Gastonia, Belmont, Mount Holly, Dallas, Cramerton, Bessemer City, and Lowell:</p>
             <ul>
-              <li><strong>Rural Acreage &amp; Homestead Fields:</strong> Keeping two-to-thirty-acre fields mowed off Robinson Road, Union Road, Chapel Grove, and north toward Dallas so ticks, chiggers, and copperheads stay away from your house and barn.</li>
-              <li><strong>Horse Pastures &amp; Livestock Paddocks:</strong> Clipping tall, stemmy summer weeds and briar patches that horses and cattle graze around, helping palatable pasture grass thicken up.</li>
-              <li><strong>Vacant Buildable Lots &amp; Subdivision Tracts:</strong> Cutting down overgrown fields for landowners, builders, and Realtors along New Hope Road, Cox Road, and US-321 so surveyors, perc testers, and buyers can walk the property comfortably.</li>
-              <li><strong>Private Road Shoulders, Pond Banks &amp; Orchard Alleys:</strong> Knocking back tall summer growth along farm drives, earthen pond embankments, and perimeter fire lanes.</li>
-            </ul>
-
-            <h3>Hidden Piedmont Field Hazards, Wet Bottoms &amp; Local Rules (Confirm Locally)</h3>
-            <p>Cutting waist-high fields in Gaston County takes local caution. Always confirm any applicable city or county ordinances for your parcel:</p>
-            <ul>
-              <li><strong>Granite Outcrops &amp; Wet Creek Bottoms:</strong> Fields near Crowders Mountain and Bessemer City often hide shallow granite rocks in the tall grass, while fields along Crowders Creek, Long Creek, and Duharts Creek have soft spring seeps that will mire a wheeled tractor after a rain. Our low-ground-pressure tracked equipment handles soft ground safely, and we time our cuts for dry conditions.</li>
-              <li><strong>City Overgrowth Compliance:</strong> Inside <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a> limits, keeping vacant tracts and roadside frontages cut prevents municipal weed and nuisance citations.</li>
-              <li><strong>Stream Buffers:</strong> When bush hogging down to creeks or ponds in the Catawba basin, observe any required vegetative buffers under <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a>, <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a>, or <a href="https://www.duke-energy.com/community/lakes/services" target="_blank" rel="noopener">Duke Energy Lake Services</a> rules.</li>
-              <li><strong>Ground Stakes &amp; Utilities:</strong> Always let us know where survey stakes, septic cleanouts, or buried utility markers (<a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a>) sit in the grass before we start cutting.</li>
+              <li><span class="ui-strong">Pastures &amp; Homestead Fields:</span> We cut our teeth on pastures. Keeping two-to-thirty-acre fields mowed off Robinson Road, Union Road, and Chapel Grove keeps ticks and snakes down and gives your family open room to enjoy.</li>
+              <li><span class="ui-strong">Hunting Land &amp; Wildlife Habitat:</span> Smart seasonal brush hogging keeps food plots, shooting lanes, and wildlife habitat healthy and open without spraying chemicals.</li>
+              <li><span class="ui-strong">Vacant Lots &amp; Buildable Land:</span> Cutting overgrown vacant lots along New Hope Road, Cox Road, and US-321 lets buyers, surveyors, and builders walk your property easily.</li>
+              <li><span class="ui-strong">Farm Lanes, Pond Banks &amp; Edges:</span> Knocking back tall summer brush along driveways, pond banks, and fence lines keeps your property neat and accessible.</li>
             </ul>
 
-            <h3>What Is Included &mdash; and What We Do Not Do</h3>
-            <p>Your bush hogging quote includes our pre-cut field walk to check for hazards, equipment transport, 100% mechanical rotary cutting of the agreed field area, and a final inspection walk with you.</p>
-            <p>We do not offer finish manicure lawn mowing, residential grass bagging, finish grading, or chemical pasture spraying (no herbicides). Everything we do is heavy-duty mechanical rotary cutting and brush mulching.</p>""",
+            <h3>Hidden Field Hazards, Wet Bottoms &amp; Local Rules (Confirm Locally)</h3>
+            <p>Cutting waist-high fields in Gaston County takes local care. Always check city or county rules for your lot before work starts:</p>
+            <ul>
+              <li><span class="ui-strong">Rocks &amp; Wet Creek Bottoms:</span> Fields near Crowders Mountain and Bessemer City often hide shallow granite rocks, while low ground near Crowders Creek and Long Creek stays soft after rain. Our rubber-tracked equipment treads lightly, and we wait for dry ground.</li>
+              <li><span class="ui-strong">City Overgrowth Rules:</span> Inside <a href="https://www.gastonianc.gov/" target="_blank" rel="noopener">City of Gastonia</a> limits, keeping vacant lots and road edges cut avoids city weed notices.</li>
+              <li><span class="ui-strong">Creek Buffers:</span> When cutting near creeks or ponds, respect required green buffers under <a href="https://www.deq.nc.gov/" target="_blank" rel="noopener">NCDEQ</a>, <a href="https://www.gastongov.com/" target="_blank" rel="noopener">Gaston County</a>, or <a href="https://www.duke-energy.com/community/lakes/services" target="_blank" rel="noopener">Duke Energy Lake Services</a> rules.</li>
+              <li><span class="ui-strong">Stakes &amp; Utilities:</span> Point out any survey pins, septic lids, or utility markers (<a href="https://nc811.org/" target="_blank" rel="noopener">NC 811</a>) during your walk with Josh before we start cutting.</li>
+            </ul>
+
+            <h3>What Is Included in Your Bush Hogging Quote</h3>
+            <p>Every written quote includes Josh walking your property with you to spot wire and rocks, bringing our equipment on site, <strong>100% mechanical bush hogging or mulching</strong> across your agreed field area, and a final walk-through together.</p>
+            <p>We keep our scope plain: we do not offer weekly yard mowing, grass bagging, finish grading, or chemical spraying. Everything we do is clean, mechanical brush hogging and mulching.</p>""",
     "figures": [
         (
             "after-land-clearing",
